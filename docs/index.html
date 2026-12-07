@@ -14,34 +14,43 @@
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:#EEF3E2;color:#1F3A2C;font-family:Nunito,sans-serif}
 button{font-family:inherit;cursor:pointer}
-#app{max-width:520px;height:100%;margin:0 auto;display:flex;flex-direction:column;position:relative}
+#app{max-width:520px;height:100%;margin:0 auto;display:flex;flex-direction:column;position:relative;background:#FBF8E5 top center/100% auto no-repeat}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 header{flex-shrink:0;height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;padding-top:env(safe-area-inset-top);background:#1F4D3A;color:#FFF8E1;border-radius:0 0 28px 28px}
 .logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-size:26px;font-weight:700}
 .tag{font-size:13px;color:#CFE6C4}
-main{flex:1;overflow-y:auto;padding:20px 18px 90px}
+main{flex:1;overflow-y:auto;margin-top:calc(min(100vw,520px)*0.2 + env(safe-area-inset-top));padding:14px 18px 90px}
+h1,.lead,.sub,.back,.thead h1,.thead span{display:inline-block;background:rgba(251,248,229,.9);padding:3px 10px;border-radius:12px}
+.thead img{border-radius:10px}
 h1{margin:0 0 12px;font-family:Fraunces,serif;font-size:24px;color:#1F4D3A}
 .lead{margin:0 0 8px;font-size:14px;line-height:1.4;font-weight:700;color:#1F4D3A}
 .sub{margin:0 0 16px;font-size:14px;color:#3F5A48}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.tile{height:96px;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:6px;border:2px solid #CFE0C3;background:#fff;color:#1F4D3A;font-size:12px;font-weight:700;line-height:1.2}
-.tile.on{background:#1F4D3A;border-color:#1F4D3A;color:#FFF8E1}
-.big{position:relative;height:112px;font-size:14px}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:0;border:none;background:none;color:#1F4D3A;font-size:12px;font-weight:700;line-height:1.2;text-align:center}
+.tile img{width:100%;aspect-ratio:1;display:block;transition:transform .15s}
+.tile:active img{transform:scale(.95)}
+.tile span.lbl{padding:2px 8px;border-radius:10px;background:rgba(251,248,229,.85)}
+.tile.on span.lbl{background:#1F4D3A;color:#FFF8E1}
+.big{font-size:14px}
+.big .badge{top:2px;right:2px}
 .badge{position:absolute;top:8px;right:8px;min-width:26px;height:26px;padding:0 6px;border-radius:13px;background:#F2B632;color:#1F2A14;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
-.cta{margin-top:18px;width:100%;height:52px;border:none;border-radius:26px;background:#F2B632;color:#1F2A14;font-size:16px;font-weight:800}
+.cta{display:block;margin:18px auto 0;padding:0;border:none;background:none;width:min(100%,320px)}
+.cta img{width:100%;display:block}
 .back{border:none;background:none;padding:6px 0;font-size:14px;font-weight:700;color:#1F4D3A}
 .thead{display:flex;align-items:center;gap:10px;margin:6px 0 14px}
 .thead h1{margin:0;font-size:22px}
 .thead span{margin-left:auto;font-size:13px;font-weight:700;color:#3F5A48}
-.card{background:#fff;border-radius:20px;padding:16px;border:2px solid #CFE0C3;margin-bottom:12px;scroll-margin-top:12px}
+.card{background:rgba(255,255,255,.95);border-radius:20px;padding:16px;border:2px solid #CFE0C3;margin-bottom:12px;scroll-margin-top:12px}
 .card.read{opacity:.6}
 .new{display:inline-block;margin-bottom:8px;padding:2px 10px;border-radius:10px;background:#F2B632;color:#1F2A14;font-size:12px;font-weight:800}
 .card h2{margin:0 0 6px;font-size:16px;font-weight:800}
 .card p{margin:0 0 8px;font-size:14px;line-height:1.4;color:#3F5A48}
 .meta{font-size:12px;color:#5B6F60;margin-bottom:12px}
-.read-btn{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:20px;background:#1F4D3A;color:#FFF8E1;font-size:14px;font-weight:700;text-decoration:none}
+.read-btn{display:inline-block;vertical-align:middle}
+.read-btn img{height:48px;display:block}
 .flag{margin-left:6px;height:40px;padding:0 10px;border:none;background:none;color:#3F5A48;font-size:13px;font-weight:700;text-decoration:underline}
-.box{background:#fff;border-radius:20px;padding:16px;border:2px solid #CFE0C3;margin-bottom:14px}
+.box{background:rgba(255,255,255,.95);border-radius:20px;padding:16px;border:2px solid #CFE0C3;margin-bottom:14px}
 .box h2{margin:0 0 6px;font-size:16px;font-weight:800}
 .box p{margin:0 0 6px;font-size:14px}
 .ghost{height:44px;padding:0 18px;border:2px solid #1F4D3A;border-radius:22px;background:#fff;color:#1F4D3A;font-size:14px;font-weight:700}
@@ -49,18 +58,15 @@ h1{margin:0 0 12px;font-family:Fraunces,serif;font-size:24px;color:#1F4D3A}
 input{width:100%;height:44px;padding:0 14px;border:2px solid #CFE0C3;border-radius:14px;font-size:15px;font-family:inherit;margin-bottom:10px}
 .small{margin:12px 0 0;font-size:13px;line-height:1.4;color:#3F5A48}
 .up{position:absolute;right:16px;bottom:88px;width:52px;height:52px;border:none;border-radius:26px;background:#F2B632;color:#1F2A14;box-shadow:0 4px 12px rgba(31,77,58,.25);display:flex;align-items:center;justify-content:center}
-nav{position:absolute;left:0;right:0;bottom:0;height:72px;padding-bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border-top:1px solid #CFE0C3}
-nav button{border:none;background:#fff;font-size:14px;font-weight:800;color:#6B7F70}
+nav{position:absolute;left:0;right:0;bottom:0;height:72px;padding-bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:rgba(255,255,255,.94);border-top:1px solid #CFE0C3}
+nav button{border:none;background:none;font-size:14px;font-weight:800;color:#6B7F70}
 nav button.on{color:#1F4D3A;box-shadow:inset 0 4px 0 #F2B632}
 .hidden{display:none}
 </style>
 </head>
 <body>
 <div id="app">
-<header>
-<div class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F2B632" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>FilGood</div>
-<span class="tag">Que du bon</span>
-</header>
+<h1 class="sr">FilGood</h1>
 <main id="main"></main>
 <button id="up" class="up hidden" aria-label="Remonter en haut du fil"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5 M5 12l7-7 7 7"></path></svg></button>
 <nav>
@@ -114,7 +120,10 @@ function ago(iso) {
 function items(id) { return (news.themes[id] || []).filter(function (n) { return !st.hidden[n.id]; }); }
 function unread(id) { return items(id).filter(function (n) { return !st.read[n.id]; }).length; }
 
+var FOND = { choix: 'choisir', perso: 'themes', theme: 'themes', espace: 'espace' };
+function img(id, on) { return 'img/' + id + (on ? '-on' : '') + '.webp'; }
 function render() {
+  document.getElementById('app').style.backgroundImage = 'url(img/fond-' + FOND[screen] + '.webp)';
   document.querySelectorAll('nav button').forEach(function (b) {
     var g = b.getAttribute('data-go');
     b.className = (g === screen || (g === 'perso' && screen === 'theme')) ? 'on' : '';
@@ -125,9 +134,9 @@ function render() {
     h += '<h1>Choisis tes thèmes</h1><p class="lead">Des bonnes nouvelles qui protègent les humains, la faune et la flore.</p><p class="sub">Touche les thèmes qui te font envie.</p><div class="grid3">';
     THEMES.forEach(function (t) {
       var on = st.picked.indexOf(t.id) >= 0;
-      h += '<button class="tile' + (on ? ' on' : '') + '" data-toggle="' + t.id + '" aria-pressed="' + on + '">' + icon(t.d, 30) + '<span>' + esc(t.label) + '</span></button>';
+      h += '<button class="tile' + (on ? ' on' : '') + '" data-toggle="' + t.id + '" aria-pressed="' + on + '"><img src="' + img(t.id, on) + '" alt=""><span class="lbl">' + esc(t.label) + '</span></button>';
     });
-    h += '</div><button class="cta" data-go="perso">C\'est parti !</button>';
+    h += '</div><button class="cta" data-go="perso"><img src="img/btn-decouvrir.webp" alt="Découvrir mes news"></button>';
   } else if (screen === 'perso') {
     h += '<h1>Mes thèmes</h1>';
     if (!st.picked.length) h += '<p>Tu n\'as encore choisi aucun thème.</p>';
@@ -136,14 +145,14 @@ function render() {
     THEMES.forEach(function (t) {
       if (st.picked.indexOf(t.id) < 0) return;
       var n = unread(t.id);
-      h += '<button class="tile big" data-open="' + t.id + '">' + icon(t.d, 36) + '<span>' + esc(t.label) + '</span>' + (n ? '<span class="badge">' + n + '</span>' : '') + '</button>';
+      h += '<button class="tile big" data-open="' + t.id + '"><img src="' + img(t.id, false) + '" alt=""><span class="lbl">' + esc(t.label) + '</span>' + (n ? '<span class="badge">' + n + '</span>' : '') + '</button>';
     });
     h += '</div>';
   } else if (screen === 'theme') {
     var t = byId[current], list = items(current);
     var fresh = list.filter(function (n) { return !st.read[n.id]; });
     var old = list.filter(function (n) { return st.read[n.id]; }).sort(function (a, b) { return st.read[b.id] - st.read[a.id]; });
-    h += '<button class="back" data-go="perso">← Mes thèmes</button><div class="thead">' + icon(t.d, 32, '#1F4D3A') + '<h1>' + esc(t.label) + '</h1><span>' + fresh.length + ' non lues</span></div>';
+    h += '<button class="back" data-go="perso">← Mes thèmes</button><div class="thead"><img src="' + img(t.id, false) + '" alt="" width="44" height="44"><h1>' + esc(t.label) + '</h1><span>' + fresh.length + ' non lues</span></div>';
     if (!list.length) h += '<p>Pas encore de news ici. Reviens un peu plus tard.</p>';
     else if (!fresh.length) h += '<p>Tout est lu ! Reviens plus tard.</p>';
     fresh.concat(old).forEach(function (n) {
@@ -151,7 +160,7 @@ function render() {
       h += '<article class="card' + (r ? ' read' : '') + '" id="c-' + n.id + '">' + (r ? '' : '<span class="new">Nouveau</span>') +
         '<h2>' + esc(n.title) + '</h2>' + (n.summary ? '<p>' + esc(n.summary) + '</p>' : '') +
         '<div class="meta">' + esc(n.source) + ' · ' + ago(n.date) + '</div>' +
-        '<a class="read-btn" href="' + esc(n.link) + '" target="_blank" rel="noopener" data-read="' + n.id + '">' + (r ? 'Relire l\'article →' : 'Lire l\'article →') + '</a>' +
+        '<a class="read-btn" href="' + esc(n.link) + '" target="_blank" rel="noopener" data-read="' + n.id + '">' + '<img src="img/btn-lire.webp" alt="' + (r ? 'Relire l\'article' : 'Lire l\'article') + '"></a>' +
         '<button class="flag" data-flag="' + n.id + '">Pas si positive ?</button></article>';
     });
   } else if (screen === 'espace') {
