@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1F4D3A">
+<title>FilGood</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#EEF3E2;color:#1F3A2C;font-family:Nunito,sans-serif}
+button{font-family:inherit;cursor:pointer}
+#app{max-width:520px;height:100%;margin:0 auto;display:flex;flex-direction:column;position:relative}
+header{flex-shrink:0;height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;padding-top:env(safe-area-inset-top);background:#1F4D3A;color:#FFF8E1;border-radius:0 0 28px 28px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-size:26px;font-weight:700}
+.tag{font-size:13px;color:#CFE6C4}
+main{flex:1;overflow-y:auto;padding:20px 18px 90px}
+h1{margin:0 0 12px;font-family:Fraunces,serif;font-size:24px;color:#1F4D3A}
+.lead{margin:0 0 8px;font-size:14px;line-height:1.4;font-weight:700;color:#1F4D3A}
+.sub{margin:0 0 16px;font-size:14px;color:#3F5A48}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{height:96px;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:6px;border:2px solid #CFE0C3;background:#fff;color:#1F4D3A;font-size:12px;font-weight:700;line-height:1.2}
+.tile.on{background:#1F4D3A;border-color:#1F4D3A;color:#FFF8E1}
+.big{position:relative;height:112px;font-size:14px}
+.badge{position:absolute;top:8px;right:8px;min-width:26px;height:26px;padding:0 6px;border-radius:13px;background:#F2B632;color:#1F2A14;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.cta{margin-top:18px;width:100%;height:52px;border:none;border-radius:26px;background:#F2B632;color:#1F2A14;font-size:16px;font-weight:800}
+.back{border:none;background:none;padding:6px 0;font-size:14px;font-weight:700;color:#1F4D3A}
+.thead{display:flex;align-items:center;gap:10px;margin:6px 0 14px}
+.thead h1{margin:0;font-size:22px}
+.thead span{margin-left:auto;font-size:13px;font-weight:700;color:#3F5A48}
+.card{background:#fff;border-radius:20px;padding:16px;border:2px solid #CFE0C3;margin-bottom:12px;scroll-margin-top:12px}
+.card.read{opacity:.6}
+.new{display:inline-block;margin-bottom:8px;padding:2px 10px;border-radius:10px;background:#F2B632;color:#1F2A14;font-size:12px;font-weight:800}
+.card h2{margin:0 0 6px;font-size:16px;font-weight:800}
+.card p{margin:0 0 8px;font-size:14px;line-height:1.4;color:#3F5A48}
+.meta{font-size:12px;color:#5B6F60;margin-bottom:12px}
+.read-btn{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:20px;background:#1F4D3A;color:#FFF8E1;font-size:14px;font-weight:700;text-decoration:none}
+.flag{margin-left:6px;height:40px;padding:0 10px;border:none;background:none;color:#3F5A48;font-size:13px;font-weight:700;text-decoration:underline}
+.box{background:#fff;border-radius:20px;padding:16px;border:2px solid #CFE0C3;margin-bottom:14px}
+.box h2{margin:0 0 6px;font-size:16px;font-weight:800}
+.box p{margin:0 0 6px;font-size:14px}
+.ghost{height:44px;padding:0 18px;border:2px solid #1F4D3A;border-radius:22px;background:#fff;color:#1F4D3A;font-size:14px;font-weight:700}
+.gold{height:44px;padding:0 18px;border:none;border-radius:22px;background:#F2B632;color:#1F2A14;font-size:14px;font-weight:800}
+input{width:100%;height:44px;padding:0 14px;border:2px solid #CFE0C3;border-radius:14px;font-size:15px;font-family:inherit;margin-bottom:10px}
+.small{margin:12px 0 0;font-size:13px;line-height:1.4;color:#3F5A48}
+.up{position:absolute;right:16px;bottom:88px;width:52px;height:52px;border:none;border-radius:26px;background:#F2B632;color:#1F2A14;box-shadow:0 4px 12px rgba(31,77,58,.25);display:flex;align-items:center;justify-content:center}
+nav{position:absolute;left:0;right:0;bottom:0;height:72px;padding-bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border-top:1px solid #CFE0C3}
+nav button{border:none;background:#fff;font-size:14px;font-weight:800;color:#6B7F70}
+nav button.on{color:#1F4D3A;box-shadow:inset 0 4px 0 #F2B632}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+<div class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F2B632" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>FilGood</div>
+<span class="tag">Que du bon</span>
+</header>
+<main id="main"></main>
+<button id="up" class="up hidden" aria-label="Remonter en haut du fil"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5 M5 12l7-7 7 7"></path></svg></button>
+<nav>
+<button data-go="perso">Mes thèmes</button>
+<button data-go="choix">Choisir</button>
+<button data-go="espace">Mon espace</button>
+</nav>
+</div>
+<script>
+// Adresse mail qui reçoit les propositions de thèmes (à remplir par le créateur)
+var CONTACT_EMAIL = '';
+
+var THEMES = [
+ {id:'objets', label:'Objets tech sympas', d:'M7 3h10v18H7z M11 18h2'},
+ {id:'rech', label:'Tech & recherche', d:'M7 7h10v10H7z M9 3v4 M15 3v4 M9 17v4 M15 17v4 M3 9h4 M3 15h4 M17 9h4 M17 15h4'},
+ {id:'son', label:'Le son', d:'M3 10v4 M7 7v10 M11 4v16 M15 8v8 M19 11v2'},
+ {id:'series', label:'Séries & films', d:'M3 6h18v12H3z M10 9l5 3-5 3z'},
+ {id:'science', label:'Science', d:'M9 3h6 M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3'},
+ {id:'quant', label:'Quantique', d:'M10.5 12a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0 M3 12c0-3 4-5 9-5s9 2 9 5-4 5-9 5-9-2-9-5'},
+ {id:'espace', label:'Conquête spatiale', d:'M12 2c3 3 4 7 3 12H9C8 9 9 5 12 2z M9 14l-3 4h4 M15 14l3 4h-4 M12 18v3'},
+ {id:'ciel', label:'Ciel du jour', d:'M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z'},
+ {id:'animaux', label:'Animaux', d:'M6 9a2 2 0 1 0 4 0a2 2 0 1 0-4 0 M14 9a2 2 0 1 0 4 0a2 2 0 1 0-4 0 M7 17c0-3 2-5 5-5s5 2 5 5c0 2-2 3-5 3s-5-1-5-3z'},
+ {id:'eco', label:'Écologie', d:'M5 19c0-9 6-14 15-14 0 9-5 15-14 15 M5 19l8-8'},
+ {id:'sante', label:'Santé', d:'M12 20s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z'},
+ {id:'soli', label:'Solidarité', d:'M5 8a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M13 8a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M3 20c0-3 2-6 5-6s5 3 5 6 M11 20c0-3 2-6 5-6s5 3 5 6'},
+ {id:'lois', label:'Lois & avancées sociales', d:'M12 3v18 M7 21h10 M5 7h14 M5 7l-3 6a3 3 0 0 0 6 0z M19 7l-3 6a3 3 0 0 0 6 0z'},
+ {id:'archeo', label:'Archéologie', d:'M5 21h14 M6 21V9 M18 21V9 M10 21V9 M14 21V9 M4 9h16 M12 3l8 6H4z'},
+ {id:'art', label:'Art & culture', d:'M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.5-4-8-9-8z M8 10h.01 M12 7h.01 M16 10h.01'},
+ {id:'local', label:'Près de chez toi', d:'M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z M10 10a2 2 0 1 0 4 0a2 2 0 1 0-4 0'},
+ {id:'insolite', label:'Insolite', d:'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0 M8 14c1 2 2.5 3 4 3s3-1 4-3 M9 9h.01 M15 9h.01'}
+];
+var byId = {}; THEMES.forEach(function (t) { byId[t.id] = t; });
+
+var KEY = 'filgood-v1';
+var st = { picked: [], read: {}, hidden: {} };
+try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) st = Object.assign(st, saved); } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+
+var news = { updated: null, themes: {} };
+var screen = st.picked.length ? 'perso' : 'choix', current = null, sent = false;
+var main = document.getElementById('main'), up = document.getElementById('up');
+
+function esc(s) { return String(s || '').replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function icon(d, size, color) { return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24" fill="none" stroke="' + (color || 'currentColor') + '" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"></path></svg>'; }
+function ago(iso) {
+  var m = Math.round((Date.now() - Date.parse(iso)) / 60000);
+  if (m < 60) return 'il y a ' + Math.max(1, m) + ' min';
+  var h = Math.round(m / 60); if (h < 24) return 'il y a ' + h + ' h';
+  return 'il y a ' + Math.round(h / 24) + ' j';
+}
+function items(id) { return (news.themes[id] || []).filter(function (n) { return !st.hidden[n.id]; }); }
+function unread(id) { return items(id).filter(function (n) { return !st.read[n.id]; }).length; }
+
+function render() {
+  document.querySelectorAll('nav button').forEach(function (b) {
+    var g = b.getAttribute('data-go');
+    b.className = (g === screen || (g === 'perso' && screen === 'theme')) ? 'on' : '';
+  });
+  up.className = screen === 'theme' ? 'up' : 'up hidden';
+  var h = '';
+  if (screen === 'choix') {
+    h += '<h1>Choisis tes thèmes</h1><p class="lead">Des bonnes nouvelles qui protègent les humains, la faune et la flore.</p><p class="sub">Touche les thèmes qui te font envie.</p><div class="grid3">';
+    THEMES.forEach(function (t) {
+      var on = st.picked.indexOf(t.id) >= 0;
+      h += '<button class="tile' + (on ? ' on' : '') + '" data-toggle="' + t.id + '" aria-pressed="' + on + '">' + icon(t.d, 30) + '<span>' + esc(t.label) + '</span></button>';
+    });
+    h += '</div><button class="cta" data-go="perso">C\'est parti !</button>';
+  } else if (screen === 'perso') {
+    h += '<h1>Mes thèmes</h1>';
+    if (!st.picked.length) h += '<p>Tu n\'as encore choisi aucun thème.</p>';
+    if (news.updated) h += '<p class="sub">Mis à jour ' + ago(news.updated) + '</p>';
+    h += '<div class="grid2">';
+    THEMES.forEach(function (t) {
+      if (st.picked.indexOf(t.id) < 0) return;
+      var n = unread(t.id);
+      h += '<button class="tile big" data-open="' + t.id + '">' + icon(t.d, 36) + '<span>' + esc(t.label) + '</span>' + (n ? '<span class="badge">' + n + '</span>' : '') + '</button>';
+    });
+    h += '</div>';
+  } else if (screen === 'theme') {
+    var t = byId[current], list = items(current);
+    var fresh = list.filter(function (n) { return !st.read[n.id]; });
+    var old = list.filter(function (n) { return st.read[n.id]; }).sort(function (a, b) { return st.read[b.id] - st.read[a.id]; });
+    h += '<button class="back" data-go="perso">← Mes thèmes</button><div class="thead">' + icon(t.d, 32, '#1F4D3A') + '<h1>' + esc(t.label) + '</h1><span>' + fresh.length + ' non lues</span></div>';
+    if (!list.length) h += '<p>Pas encore de news ici. Reviens un peu plus tard.</p>';
+    else if (!fresh.length) h += '<p>Tout est lu ! Reviens plus tard.</p>';
+    fresh.concat(old).forEach(function (n) {
+      var r = !!st.read[n.id];
+      h += '<article class="card' + (r ? ' read' : '') + '" id="c-' + n.id + '">' + (r ? '' : '<span class="new">Nouveau</span>') +
+        '<h2>' + esc(n.title) + '</h2>' + (n.summary ? '<p>' + esc(n.summary) + '</p>' : '') +
+        '<div class="meta">' + esc(n.source) + ' · ' + ago(n.date) + '</div>' +
+        '<a class="read-btn" href="' + esc(n.link) + '" target="_blank" rel="noopener" data-read="' + n.id + '">' + (r ? 'Relire l\'article →' : 'Lire l\'article →') + '</a>' +
+        '<button class="flag" data-flag="' + n.id + '">Pas si positive ?</button></article>';
+    });
+  } else if (screen === 'espace') {
+    var nRead = Object.keys(st.read).length, kb = Math.max(1, Math.round(((localStorage.getItem(KEY) || '').length * 2) / 1024));
+    h += '<h1>Mon espace</h1><section class="box"><h2>Stockage</h2><p>News lues gardées : <b>' + nRead + '</b></p><p>Espace utilisé : <b>' + kb + ' Ko</b></p><button class="ghost" data-purge="1">Purger l\'historique</button></section>' +
+      '<section class="box"><h2>Proposer un thème</h2><label for="prop" class="sub" style="display:block;margin-bottom:8px">Une idée de thème ? On l\'ajoutera peut-être à la prochaine mise à jour.</label>' +
+      '<input id="prop" placeholder="Ex. : jardinage"><button class="gold" data-send="1">Envoyer</button>' +
+      (sent ? '<p class="small" style="font-weight:700;color:#1F4D3A">Merci, ta proposition est envoyée !</p>' : '') +
+      '<p class="small">Chaque idée est lue à la main par le créateur de FilGood. Seuls les thèmes positifs et adaptés à tous les publics seront retenus, et plus un thème est demandé, plus il a de chances d\'arriver. Et n\'oublie pas le guide !</p></section>';
+  }
+  main.innerHTML = h;
+}
+
+document.addEventListener('click', function (e) {
+  var el = e.target.closest('[data-go],[data-toggle],[data-open],[data-read],[data-flag],[data-purge],[data-send]');
+  if (!el) return;
+  if (el.dataset.go) { screen = el.dataset.go; sent = false; render(); main.scrollTop = 0; }
+  else if (el.dataset.toggle) { var i = st.picked.indexOf(el.dataset.toggle); if (i >= 0) st.picked.splice(i, 1); else st.picked.push(el.dataset.toggle); save(); render(); }
+  else if (el.dataset.open) { current = el.dataset.open; screen = 'theme'; render(); main.scrollTop = 0; }
+  else if (el.dataset.read) {
+    var id = el.dataset.read, list = items(current).filter(function (n) { return !st.read[n.id]; });
+    var pos = list.map(function (n) { return n.id; }).indexOf(id), next = pos >= 0 ? (list[pos + 1] || list[pos - 1]) : null;
+    st.read[id] = Date.now(); save();
+    setTimeout(function () { render(); if (next) { var c = document.getElementById('c-' + next.id); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }, 300);
+  }
+  else if (el.dataset.flag) { st.hidden[el.dataset.flag] = 1; save(); render(); }
+  else if (el.dataset.purge) { st.read = {}; save(); render(); }
+  else if (el.dataset.send) {
+    var v = document.getElementById('prop').value.trim(); if (!v) return;
+    if (CONTACT_EMAIL) location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Idée de thème FilGood') + '&body=' + encodeURIComponent(v);
+    sent = true; render();
+  }
+});
+up.addEventListener('click', function () { main.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+function load() {
+  fetch('news.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(function (j) { news = j; render(); }).catch(function () { render(); });
+}
+render(); load();
+document.addEventListener('visibilitychange', function () { if (!document.hidden) load(); });
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+</script>
+</body>
+</html>
