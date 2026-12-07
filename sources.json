@@ -1,30 +1,147 @@
 {
   "_info": "Chaque thème = une recherche Google Actualités (France, 7 derniers jours). Pour ajouter un thème : copier un bloc, changer id, label, icon et query.",
   "themes": [
-    { "id": "objets",   "label": "Objets tech sympas",       "query": "nouveau gadget innovant sortie" },
-    { "id": "rech",     "label": "Tech & recherche",         "query": "innovation technologique disponible lancement" },
-    { "id": "son",      "label": "Le son",                   "query": "son audio innovation casque enceinte musique" },
-    { "id": "series",   "label": "Séries & films",           "query": "série OR film émouvant inspirant humaniste" },
-    { "id": "science",  "label": "Science",                  "query": "découverte scientifique physique OR chimie OR astronomie" },
-    { "id": "quant",    "label": "Quantique",                "query": "quantique application concrète" },
-    { "id": "espace",   "label": "Conquête spatiale",        "query": "mission spatiale réussie lancement" },
-    { "id": "ciel",     "label": "Ciel du jour",             "query": "ciel ce soir observer étoile filante OR éclipse OR planète OR comète" },
-    { "id": "animaux",  "label": "Animaux",                  "query": "espèce sauvée OR réintroduction OR naissance animal protégé" },
-    { "id": "eco",      "label": "Écologie",                 "query": "écologie bonne nouvelle reforestation OR biodiversité OR rivière" },
-    { "id": "sante",    "label": "Santé",                    "query": "nouveau traitement autorisé OR remboursé patients" },
-    { "id": "soli",     "label": "Solidarité",               "query": "solidarité initiative bénévoles entraide" },
-    { "id": "lois",     "label": "Lois & avancées sociales", "query": "loi adoptée protection santé OR handicap OR environnement OR enfants" },
-    { "id": "archeo",   "label": "Archéologie",              "query": "découverte archéologique majeure confirmée" },
-    { "id": "art",      "label": "Art & culture",            "query": "exposition OR restauration patrimoine réouverture" },
-    { "id": "local",    "label": "Près de chez toi",         "query": "initiative locale commune bonne nouvelle" },
-    { "id": "insolite", "label": "Insolite",                 "query": "insolite bonne nouvelle sourire" }
+    {
+      "id": "objets",
+      "label": "Objets tech sympas",
+      "query": "gadget innovant"
+    },
+    {
+      "id": "rech",
+      "label": "Tech & recherche",
+      "query": "innovation technologique disponible lancement"
+    },
+    {
+      "id": "son",
+      "label": "Le son",
+      "query": "son audio innovation casque enceinte musique"
+    },
+    {
+      "id": "series",
+      "label": "Séries & films",
+      "query": "série touchante OR film inspirant"
+    },
+    {
+      "id": "science",
+      "label": "Science",
+      "query": "découverte scientifique physique OR chimie OR astronomie"
+    },
+    {
+      "id": "quant",
+      "label": "Quantique",
+      "query": "quantique application concrète"
+    },
+    {
+      "id": "espace",
+      "label": "Conquête spatiale",
+      "query": "mission spatiale réussie lancement"
+    },
+    {
+      "id": "ciel",
+      "label": "Ciel du jour",
+      "query": "ciel ce soir observer étoile filante OR éclipse OR planète OR comète"
+    },
+    {
+      "id": "animaux",
+      "label": "Animaux",
+      "query": "espèce sauvée OR réintroduction OR naissance animal protégé"
+    },
+    {
+      "id": "eco",
+      "label": "Écologie",
+      "query": "écologie bonne nouvelle reforestation OR biodiversité OR rivière"
+    },
+    {
+      "id": "sante",
+      "label": "Santé",
+      "query": "nouveau traitement autorisé OR remboursé patients"
+    },
+    {
+      "id": "soli",
+      "label": "Solidarité",
+      "query": "solidarité initiative bénévoles entraide"
+    },
+    {
+      "id": "lois",
+      "label": "Lois & avancées sociales",
+      "query": "loi adoptée protection santé OR handicap OR environnement OR enfants"
+    },
+    {
+      "id": "archeo",
+      "label": "Archéologie",
+      "query": "découverte archéologique majeure confirmée"
+    },
+    {
+      "id": "art",
+      "label": "Art & culture",
+      "query": "exposition OR restauration patrimoine réouverture"
+    },
+    {
+      "id": "local",
+      "label": "Près de chez toi",
+      "query": "initiative citoyenne commune"
+    },
+    {
+      "id": "insolite",
+      "label": "Insolite",
+      "query": "insolite sourire"
+    }
   ],
   "blacklist": [
-    "mort", "morts", "décès", "décédé", "tué", "tuée", "guerre", "attentat", "accident", "crise", "victime",
-    "meurtre", "viol", "drame", "incendie", "catastrophe", "menace", "alerte", "procès", "condamné",
-    "inquiét", "pénurie", "licenci", "grève", "effondr", "polémique", "scandale", "agress", "tragique",
-    "explosion", "blessé", "disparu", "faillite", "terroris", "fusillade", "noyade", "chômage", "arnaque",
-    "pourrait", "prometteu", "un jour peut-être", "piste sérieuse", "espoir"
+    "mort",
+    "morts",
+    "décès",
+    "décédé",
+    "tué",
+    "tuée",
+    "guerre",
+    "attentat",
+    "accident",
+    "crise",
+    "victime",
+    "meurtre",
+    "viol",
+    "drame",
+    "incendie",
+    "catastrophe",
+    "menace",
+    "alerte",
+    "procès",
+    "condamné",
+    "inquiét",
+    "pénurie",
+    "licenci",
+    "grève",
+    "effondr",
+    "polémique",
+    "scandale",
+    "agress",
+    "tragique",
+    "blessé",
+    "disparu",
+    "faillite",
+    "terroris",
+    "fusillade",
+    "noyade",
+    "chômage",
+    "arnaque",
+    "pourrait",
+    "prometteu",
+    "un jour peut-être",
+    "piste sérieuse",
+    "espoir",
+    "explos",
+    "faille",
+    "h/f",
+    "recrute",
+    "offre d'emploi",
+    "cdi",
+    "soldes",
+    "bon plan",
+    "code promo",
+    "pirat",
+    "fraude",
+    "portail dimensionnel"
   ],
   "keepPerTheme": 40,
   "maxAgeDays": 21
