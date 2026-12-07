@@ -54,7 +54,7 @@ for (const theme of cfg.themes) {
   const seen = new Set();
   const merged = [...fresh, ...old].filter((n) => {
     const key = norm(n.title);
-    if (seen.has(n.id) || seen.has(key) || Date.parse(n.date) < maxAge) return false;
+    if (seen.has(n.id) || seen.has(key) || Date.parse(n.date) < maxAge || isBad(n.title + ' ' + n.summary)) return false;
     seen.add(n.id); seen.add(key); return true;
   });
   merged.sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
