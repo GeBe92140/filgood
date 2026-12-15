@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BricolIA</title>
+<meta name="robots" content="noindex"><meta name="x" content="BricolIA est une appli de diagnostic de panne d'appareils électroménagers. On photographie la plaque signalétique, l'IA identifie l'appareil, pose des questions qui s'adaptent aux réponses, puis dit si la réparation est faisable soi-même avec un tuto pas à pas, ou s'il faut un réparateur. Style épuré et technique, pensé pour le téléphone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F3F4F1,#111418);--card:light-dark(#FFFFFF,#1B2027);--ink:light-dark(#12161B,#EEF0F2);--mut:light-dark(#566170,#A3ACB7);--line:light-dark(#DDE1E4,#2C333C);--btn:light-dark(#12161B,#EEF0F2);--btnInk:light-dark(#FFFFFF,#12161B);--blue:light-dark(#0B4FD6,#7FA6FF);--green:#1E7A46;--gBg:light-dark(#E3F3E9,#163323);--gInk:light-dark(#14532D,#9BE0B5);--red:#C0262D;--rBg:light-dark(#FBE4E5,#3A1719);--rInk:light-dark(#7F1D1D,#F7B4B7);--oBg:light-dark(#FFF4E5,#3A2A12);--oInk:light-dark(#6B3A04,#F5C98A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+button,.btn{font:600 16px Inter,sans-serif;min-height:52px;border-radius:12px;border:0;cursor:pointer;padding:0 18px;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;width:100%}
+button:focus-visible,.btn:focus-visible,input:focus-visible,label.pick:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.app{max-width:520px;margin:0 auto;min-height:100vh;padding:20px 18px 32px;display:flex;flex-direction:column;gap:16px}
+.top{display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.logo{font:700 22px 'Space Grotesk',sans-serif;letter-spacing:-.02em}.logo b{color:var(--blue)}
+.step{font-size:13px;color:var(--mut)}
+.bar{height:5px;border-radius:9px;background:var(--line)}.bar i{display:block;height:5px;border-radius:9px;background:var(--btn);transition:width .3s}
+h1{font-size:30px}
+.lead{color:var(--mut);margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.k{font-size:13px;color:var(--mut)}
+.pri{background:var(--btn);color:var(--btnInk)}.sec{background:var(--card);color:var(--ink);border:1.5px solid var(--btn)}.lnk{background:none;color:var(--blue);font-weight:500;min-height:44px}
+.danger{background:var(--red);color:#fff}
+.opt{background:var(--card);color:var(--ink);border:1px solid var(--line);justify-content:space-between;text-align:left;font-weight:500;padding:12px 16px;min-height:56px}
+.opt::after{content:'›';font-size:22px;color:var(--mut)}
+.pick{position:relative;display:flex;width:100%;color:var(--ink);font-weight:400;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:230px;border-radius:16px;border:2px dashed var(--mut);background:var(--card);cursor:pointer;text-align:center;padding:20px;overflow:hidden}
+.pick input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.pick img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.badge{align-self:flex-start;font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px}
+.b-vert{background:var(--gBg);color:var(--gInk)}.b-rouge{background:var(--rBg);color:var(--rInk)}.b-orange{background:var(--oBg);color:var(--oInk)}
+.note{display:flex;gap:10px;border-radius:12px;padding:12px 14px;font-size:14px}
+.n-o{background:var(--oBg);color:var(--oInk)}.n-r{background:var(--rBg);color:var(--rInk)}.n-g{background:var(--gBg);color:var(--gInk)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+.grid{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 10px;font-size:15px}.grid dt{color:var(--mut)}.grid dd{margin:0;font-weight:600}
+.spin{width:28px;height:28px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--blue);animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.load{display:flex;flex-direction:column;align-items:center;gap:14px;padding:40px 0;text-align:center;color:var(--mut)}
+.gate{display:flex;align-items:center;gap:12px;padding:14px;border-radius:12px;border:2px solid var(--btn);background:var(--card);font-weight:600;cursor:pointer}
+.gate input{width:22px;height:22px;accent-color:var(--green);flex:none}
+.row{display:flex;gap:10px}.row>*{flex:1}
+input[type=text]{width:100%;height:50px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:16px Inter,sans-serif;padding:0 14px}
+.list{display:flex;flex-direction:column;gap:10px}
+.src{font-size:13px;color:var(--mut)}.src a{color:var(--blue)}
+.foot{font-size:13px;color:var(--mut);text-align:center;margin-top:auto}
+ol.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+</style>
+<main class="app" id="app">
+  <div class="top"><span class="logo">Bricol<b>IA</b></span><span class="step" id="stepLbl">Identification</span></div>
+  <div class="load"><div class="spin"></div>Chargement…</div>
+</main>
+<script>
+{
+const app = document.getElementById('app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const S = { device: null, photo: null, wholePhoto: null, history: [], result: null, step: 0, gates: {}, pros: null };
+
+const SAFETY = `Règles de sécurité absolues :
+- Au moindre signe de danger (odeur de brûlé, fumée, étincelles, câble ou prise abîmés, traces noires, disjoncteur qui saute, choc électrique ressenti, fuite de gaz), tu conclus immédiatement en niveau "rouge".
+- Niveau "rouge" obligatoire dès que la réparation implique : l'intérieur d'un micro-ondes (condensateur et transformateur haute tension mortels même débranché), une alimentation ou carte électronique de puissance, un circuit de gaz, un circuit frigorifique (gaz réfrigérant), le démontage de la coque d'un appareil branché sur le secteur avec des fils à reconnecter, ou toute mesure sous tension.
+- "vert" seulement pour des interventions simples, appareil débranché et refroidi : nettoyage, filtre, joint, pièce clipsée ou vissée accessible sans toucher au câblage, déblocage mécanique.
+- "orange" quand c'est faisable mais délicat (démontage important, appareil lourd) : prudence et alternative pro proposée.
+- Dans le doute, choisis le niveau le plus prudent.`;
+
+function setStep(t){ const el=document.getElementById('stepLbl'); if(el) el.textContent=t; }
+function render(html, step){ app.innerHTML = `<div class="top"><span class="logo">Bricol<b>IA</b></span><span class="step" id="stepLbl"></span></div>` + html; setStep(step||''); window.scrollTo(0,0); }
+function loading(msg, step){ render(`<div class="load"><div class="spin"></div><span>${esc(msg)}</span></div>`, step); }
+function fail(msg, retry){
+  render(`<h1>Petit souci</h1><p class="lead">${esc(msg)}</p><button class="pri" id="retry">Réessayer</button><button class="lnk" id="home">Recommencer depuis le début</button>`, 'Oups');
+  document.getElementById('retry').onclick = retry; document.getElementById('home').onclick = reset;
+}
+function reset(){ Object.assign(S,{device:null,photo:null,wholePhoto:null,history:[],result:null,step:0,gates:{},pros:null}); scanScreen(); }
+
+async function shrink(file){
+  const img = await createImageBitmap(file);
+  const k = Math.min(1, 1400/Math.max(img.width,img.height));
+  const c = document.createElement('canvas'); c.width=Math.round(img.width*k); c.height=Math.round(img.height*k);
+  c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+  return await new Promise(r=>c.toBlob(r,'image/jpeg',0.85));
+}
+function getKey(){ try{ return localStorage.getItem('bricolia_key')||''; }catch{ return ''; } }
+async function b64(blob){ return await new Promise(r=>{ const f=new FileReader(); f.onload=()=>r(String(f.result).split(',')[1]); f.readAsDataURL(blob); }); }
+async function ask(prompt, opts={}){
+  const key = getKey();
+  if(!key) throw {code:'nokey'};
+  const content = [];
+  for(const im of (opts.images||[])) content.push({type:'image', source:{type:'base64', media_type:'image/jpeg', data: await b64(im)}});
+  content.push({type:'text', text: prompt + '\nRéponds UNIQUEMENT avec le JSON, sans texte autour.'});
+  let res;
+  try{
+    res = await fetch('https://api.anthropic.com/v1/messages', { method:'POST', headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'}, body: JSON.stringify({ model:'claude-sonnet-5-5', max_tokens:2500, messages:[{role:'user', content}] }) });
+  }catch{ throw {code:'network'}; }
+  if(res.status===401) throw {code:'badkey'};
+  if(res.status===429) throw {code:'rate_limited'};
+  if(!res.ok) throw {code:'api', message: await res.text()};
+  const j = await res.json();
+  const txt = (j.content||[]).filter(c=>c.type==='text').map(c=>c.text).join('');
+  const m = txt.match(/\{[\s\S]*\}/);
+  if(!m) throw {code:'parse'};
+  return JSON.parse(m[0]);
+}
+function keyScreen(msg){
+  render(`<h1>Clé de l’IA</h1>
+  <p class="lead">BricolIA utilise l’IA Claude. Colle ici ta clé API Anthropic (elle commence par sk-ant-). Elle reste uniquement sur ce téléphone.</p>
+  ${msg?`<div class="note n-r"><span>${esc(msg)}</span></div>`:''}
+  <input type="text" id="key" placeholder="sk-ant-..." autocomplete="off" autocapitalize="off" spellcheck="false">
+  <button class="pri" id="save">Enregistrer</button>`, 'Réglages');
+  document.getElementById('save').onclick = () => { const v=document.getElementById('key').value.trim(); if(!v) return; try{ localStorage.setItem('bricolia_key', v); }catch{} scanScreen(); };
+}
+
+/* 1. SCAN */
+function scanScreen(){
+  render(`
+  <h1>Prends en photo la plaque de ton appareil</h1>
+  <p class="lead">Souvent derrière la porte, au dos ou dessous. Bien en face, avec de la lumière et sans reflet.</p>
+  <input type="file" accept="image/*" capture="environment" id="cam" hidden>
+  <button class="pick" id="pickBtn" type="button">
+    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+    <strong>Prendre la photo</strong></button>
+  <input type="file" accept="image/*" id="file" hidden><button class="sec" id="gal">Choisir dans la galerie</button>
+  <button class="lnk" id="noplate">Je ne trouve pas la plaque</button>
+  <button class="lnk" id="cfg" style="font-size:14px">Réglages de la clé IA</button>
+  <p class="foot">Prototype V1 — le diagnostic est fait par une IA et peut se tromper. En cas de doute, appelle un pro.</p>`, 'Étape 1 · Identification');
+  document.getElementById('file').onchange = e => { const f=e.target.files[0]; if(f) identify(f,'plaque'); };
+  document.getElementById('cam').onchange = e => { const f=e.target.files[0]; if(f) identify(f,'plaque'); };
+  document.getElementById('pickBtn').onclick = () => document.getElementById('cam').click();
+  document.getElementById('gal').onclick = () => document.getElementById('file').click();
+  document.getElementById('cfg').onclick = () => keyScreen();
+  document.getElementById('noplate').onclick = searchScreen;
+}
+
+async function identify(file, kind){
+  loading(kind==='plaque' ? 'Je lis la plaque…' : 'J’examine ton appareil…', 'Étape 1 · Identification');
+  try{
+    const blob = await shrink(file);
+    if(kind==='plaque') S.photo = blob; else S.wholePhoto = blob;
+    const images = [S.photo, S.wholePhoto].filter(Boolean);
+    const known = S.device ? `Infos déjà lues sur la plaque : ${JSON.stringify(S.device)}.` : '';
+    const r = await ask(`Tu es l'expert d'identification d'une appli de réparation d'appareils domestiques. ${kind==='plaque' ? 'La photo montre la plaque signalétique d’un appareil.' : 'La dernière photo montre l’appareil entier (la première, s’il y en a deux, est sa plaque).'} ${known}
+Identifie l'appareil. Lis exactement ce qui est écrit (marque, référence/modèle, puissance, tension). Déduis le type d'appareil (lave-linge, grille-pain, four…) à partir de tous les indices.
+Réponds uniquement en JSON : {"type":"type d'appareil en français, ou null si inconnu","marque":"...ou null","modele":"référence lue ou null","puissance":"...ou null","annee":"année si déductible ou null","confiance":"haute|moyenne|basse","indices":"une phrase courte sur ce qui t'a permis d'identifier"}`, { images });
+    S.device = r; confirmScreen();
+  }catch(err){ handleErr(err, ()=>scanScreen()); }
+}
+
+/* 1b. CONFIRM */
+function confirmScreen(){
+  const d = S.device||{};
+  const low = !d.type || d.confiance === 'basse';
+  render(`
+  <h1>${low ? 'Je ne suis pas sûre de ton appareil' : 'C’est bien ton appareil ?'}</h1>
+  <div class="card">
+    <span class="k">${low ? 'Ce que j’ai pu lire' : 'J’ai trouvé'}</span>
+    <h2 style="font-size:26px">${esc(d.type || 'Type inconnu')}</h2>
+    <dl class="grid">
+      <dt>Marque</dt><dd>${esc(d.marque || '—')}</dd>
+      <dt>Modèle</dt><dd>${esc(d.modele || '—')}</dd>
+      ${d.puissance ? `<dt>Puissance</dt><dd>${esc(d.puissance)}</dd>` : ''}
+      ${d.annee ? `<dt>Année</dt><dd>${esc(d.annee)}</dd>` : ''}
+    </dl>
+    ${d.indices ? `<span class="k">${esc(d.indices)}</span>` : ''}
+  </div>
+  ${low ? `<button class="pri" id="whole">Photographier l’appareil entier</button><button class="sec" id="no">Choisir le type moi-même</button>`
+        : `<button class="pri" id="yes">Oui, c’est bien ça</button><button class="sec" id="no">Non, ce n’est pas mon appareil</button>`}`, 'Étape 1 · Confirmation');
+  const y=document.getElementById('yes'); if(y) y.onclick = () => nextQuestion();
+  const w=document.getElementById('whole'); if(w) w.onclick = wholeScreen;
+  document.getElementById('no').onclick = searchScreen;
+}
+
+function wholeScreen(){
+  render(`
+  <h1>Montre-moi l’appareil en entier</h1>
+  <p class="lead">De face, bien éclairé, avec ses boutons visibles.</p>
+  <input type="file" accept="image/*" capture="environment" id="cam2" hidden>
+  <button class="pick" id="pickBtn2" type="button">
+    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+    <strong>Prendre la photo</strong></button>
+  <input type="file" accept="image/*" id="file2" hidden><button class="sec" id="gal2">Choisir dans la galerie</button>
+  <button class="lnk" id="back">Revenir</button>`, 'Étape 1 · Identification');
+  document.getElementById('file2').onchange = e => { const f=e.target.files[0]; if(f) identify(f,'appareil'); };
+  document.getElementById('cam2').onchange = e => { const f=e.target.files[0]; if(f) identify(f,'appareil'); };
+  document.getElementById('pickBtn2').onclick = () => document.getElementById('cam2').click();
+  document.getElementById('gal2').onclick = () => document.getElementById('file2').click();
+  document.getElementById('back').onclick = searchScreen;
+}
+
+function searchScreen(){
+  const types = ['Lave-linge','Lave-vaisselle','Réfrigérateur','Four','Micro-ondes','Sèche-linge','Grille-pain','Cafetière','Aspirateur','Bouilloire','Plaque de cuisson','Sèche-cheveux'];
+  render(`
+  <h1>Pas grave, on cherche autrement</h1>
+  <button class="pri" id="whole">Photographier l’appareil entier</button>
+  <button class="sec" id="retake">Reprendre la photo de la plaque</button>
+  <div class="card"><span class="k">Ou choisis le type d’appareil</span>
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">${types.map(t=>`<button class="opt" style="min-height:48px" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>
+    <label class="k" for="ref">Référence lue sur la plaque (facultatif)</label><input type="text" id="ref" placeholder="ex. 304573">
+  </div>`, 'Étape 1 · Identification');
+  document.getElementById('whole').onclick = wholeScreen;
+  document.getElementById('retake').onclick = scanScreen;
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => {
+    const ref = document.getElementById('ref').value.trim();
+    S.device = Object.assign({}, S.device||{}, { type: b.dataset.t, modele: ref || (S.device&&S.device.modele) || null, confiance:'haute' });
+    nextQuestion();
+  });
+}
+
+/* 2. DIAGNOSTIC */
+async function nextQuestion(){
+  loading(S.history.length ? 'Je réfléchis à la suite…' : 'Je prépare les questions pour ton appareil…', 'Étape 2 · Diagnostic');
+  try{
+    const r = await ask(`Tu es le moteur de diagnostic de BricolIA, une appli qui aide des particuliers à réparer leurs appareils domestiques en toute sécurité. Tu tutoies l'utilisateur, en français simple.
+Appareil : ${JSON.stringify(S.device)}.
+Questions déjà posées et réponses : ${S.history.length ? S.history.map((h,i)=>`${i+1}. ${h.q} → ${h.a}`).join(' | ') : 'aucune'}.
+${SAFETY}
+Ta mission : trouver la panne en posant UNE question à choix multiples à la fois, la plus discriminante selon les pannes typiques de CET appareil et les réponses déjà données. Pas plus de 7 questions au total. La première question porte sur le symptôme principal.
+Dès que tu as assez d'infos (ou au premier signe de danger), conclus.
+Réponds uniquement en JSON, sous l'une de ces deux formes :
+{"kind":"question","question":"...","aide":"astuce courte pour répondre, ou null","options":["2 à 5 réponses courtes, inclure 'Je ne sais pas' si utile"]}
+{"kind":"result","niveau":"vert|orange|rouge","panne":"nom court de la panne probable","confiance":"haute|moyenne|basse","explication":"2 phrases max","danger":"pourquoi c'est dangereux (rouge/orange) ou null","piece":{"nom":"pièce à changer ou null","recherche":"termes de recherche pour trouver la pièce (marque, modèle, pièce) ou null"},"outils":["..."],"etapes":[{"titre":"...","texte":"1 à 3 phrases","verif":"case de sécurité à cocher avant de continuer, ou null","attention":"mise en garde ou null"}],"astuce_pro":"ce que le réparateur doit savoir"}
+Pour "vert"/"orange" : 4 à 9 étapes, la première = débrancher (verif obligatoire), la dernière = tester. Pour "rouge" : etapes = [].`);
+    if(r.kind === 'question') questionScreen(r); else { S.result = r; S.step = 0; S.gates = {}; resultScreen(); }
+  }catch(err){ handleErr(err, nextQuestion); }
+}
+
+function questionScreen(q){
+  const n = S.history.length;
+  render(`
+  <div class="bar"><i style="width:${Math.min(15+n*13,90)}%"></i></div>
+  ${n ? `<div class="chips">${S.history.map(h=>`<span>${esc(h.a)}</span>`).join('')}</div>` : ''}
+  <h1 style="font-size:26px">${esc(q.question)}</h1>
+  ${q.aide ? `<p class="lead">${esc(q.aide)}</p>` : ''}
+  <div class="list">${(q.options||[]).map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>
+  <div class="note n-o">⚠︎ <span>Au moindre signe de danger (odeur de brûlé, fumée, étincelle), débranche l’appareil et on t’envoie vers un pro.</span></div>
+  <div class="row">${n ? '<button class="lnk" id="prev">‹ Question précédente</button>' : ''}<button class="lnk" id="restart">Recommencer</button></div>`, `Étape 2 · Question ${n+1}`);
+  app.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { S.history.push({ q: q.question, a: q.options[+b.dataset.i] }); nextQuestion(); });
+  const p=document.getElementById('prev'); if(p) p.onclick = () => { S.history.pop(); nextQuestion(); };
+  document.getElementById('restart').onclick = reset;
+}
+
+/* 3. RÉSULTAT */
+function fiche(){
+  const d=S.device||{}, r=S.result||{};
+  return `FICHE DE PRÉ-DIAGNOSTIC BricolIA
+Appareil : ${d.type||'?'} · ${d.marque||'?'} · ${d.modele||'?'}${d.puissance?' · '+d.puissance:''}
+Panne probable : ${r.panne||'?'} (confiance ${r.confiance||'?'})
+${r.piece&&r.piece.nom?'Pièce probable : '+r.piece.nom+'\n':''}Réponses du client :
+${S.history.map(h=>'- '+h.q+' → '+h.a).join('\n')}
+${r.astuce_pro?'Note pour le réparateur : '+r.astuce_pro:''}`;
+}
+
+function resultScreen(){
+  const r = S.result, lvl = r.niveau || 'rouge';
+  const lbl = { vert:'Faisable seul', orange:'Faisable avec précautions', rouge:'Danger · pro obligatoire' }[lvl];
+  const q = r.piece && r.piece.recherche ? encodeURIComponent(r.piece.recherche + ' pièce détachée') : null;
+  render(`
+  <span class="badge b-${lvl}">${lbl}</span>
+  <span class="k">Panne probable · confiance ${esc(r.confiance||'?')}</span>
+  <h1>${lvl==='rouge' ? 'Ne touche à rien.' : esc(r.panne)}</h1>
+  ${lvl==='rouge' ? `<h2 style="font-size:20px">${esc(r.panne)}</h2>` : ''}
+  <p class="lead">${esc(r.explication)}</p>
+  ${r.danger ? `<div class="note ${lvl==='rouge'?'n-r':'n-o'}">⚠︎ <span>${esc(r.danger)}</span></div>` : ''}
+  ${lvl!=='rouge' && r.piece && r.piece.nom ? `<div class="card"><span class="k">Pièce à prévoir</span><strong>${esc(r.piece.nom)}</strong>${q?`<a class="btn sec" href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Chercher la pièce</a>`:''}</div>` : ''}
+  ${lvl!=='rouge' && r.outils && r.outils.length ? `<div class="card"><span class="k">Outils</span><span>${r.outils.map(esc).join(' · ')}</span></div>` : ''}
+  ${lvl!=='rouge' && r.etapes && r.etapes.length ? `<button class="pri" id="tuto">Lancer le tuto (${r.etapes.length} étapes)</button>` : ''}
+  ${lvl!=='vert' ? `<button class="${lvl==='rouge'?'danger':'sec'}" id="pro">Trouver un réparateur près de moi</button>` : '<button class="sec" id="pro">Je préfère un réparateur</button>'}
+  <button class="lnk" id="restart">Diagnostiquer un autre appareil</button>`, 'Étape 3 · Résultat');
+  const t=document.getElementById('tuto'); if(t) t.onclick = tutoScreen;
+  document.getElementById('pro').onclick = proScreen;
+  document.getElementById('restart').onclick = reset;
+}
+
+/* 4. TUTO */
+function tutoScreen(){
+  const st = S.result.etapes, i = S.step, e = st[i], n = st.length;
+  const locked = e.verif && !S.gates[i];
+  render(`
+  <div style="display:flex;gap:4px">${st.map((_,k)=>`<div style="flex:1;height:5px;border-radius:9px;background:${k<=i?'var(--btn)':'var(--line)'}"></div>`).join('')}</div>
+  <span class="k">Étape ${i+1} sur ${n}</span>
+  <h1 style="font-size:26px">${esc(e.titre)}</h1>
+  <p style="margin:0">${esc(e.texte)}</p>
+  ${e.attention ? `<div class="note n-r">⚠︎ <span>${esc(e.attention)}</span></div>` : ''}
+  ${e.verif ? `<label class="gate"><input type="checkbox" id="gate" ${S.gates[i]?'checked':''}><span>${esc(e.verif)}</span></label>` : ''}
+  <div class="row" style="margin-top:auto"><button class="sec" id="prev" ${i===0?'disabled style="opacity:.4"':''}>Précédent</button><button class="pri" id="next" ${locked?'disabled style="opacity:.45"':''}>${locked?'Coche pour continuer':(i===n-1?'Terminer':'Suivant')}</button></div>
+  <button class="lnk" id="stuck">Ça coince à cette étape ?</button>`, 'Tuto');
+  const g=document.getElementById('gate'); if(g) g.onchange = () => { S.gates[i]=g.checked; tutoScreen(); };
+  document.getElementById('prev').onclick = () => { if(i>0){ S.step--; tutoScreen(); } };
+  document.getElementById('next').onclick = () => { if(locked) return; if(i<n-1){ S.step++; tutoScreen(); } else doneScreen(); };
+  document.getElementById('stuck').onclick = () => stuck(e);
+}
+
+async function stuck(e){
+  loading('Je cherche une solution…','Tuto');
+  try{
+    const r = await ask(`Appli BricolIA. Appareil : ${JSON.stringify(S.device)}. Panne : ${S.result.panne}. L'utilisateur bloque à l'étape "${e.titre}" : ${e.texte}
+${SAFETY}
+Donne une astuce concrète et sûre pour débloquer cette étape, ou dis-lui d'arrêter et d'appeler un pro si c'est risqué. Tutoie-le. JSON uniquement : {"astuce":"2-3 phrases","stop":true|false}`);
+    render(`<span class="k">Ça coince ?</span><h1 style="font-size:26px">${esc(e.titre)}</h1>
+    <div class="note ${r.stop?'n-r':'n-o'}"><span>${esc(r.astuce)}</span></div>
+    <button class="pri" id="back">Je réessaie</button><button class="sec" id="pro">Appeler un pro</button>`, 'Tuto');
+    document.getElementById('back').onclick = tutoScreen; document.getElementById('pro').onclick = proScreen;
+  }catch(err){ handleErr(err, tutoScreen); }
+}
+
+function doneScreen(){
+  render(`<h1>Ça remarche ?</h1>
+  <button class="pri" id="yes" style="background:var(--green);color:#fff">Oui, c’est réparé !</button>
+  <button class="sec" id="no">Non, toujours en panne</button>`, 'Fin du tuto');
+  document.getElementById('yes').onclick = () => { render(`<h1>Réparé, bravo !</h1><p class="lead">Ton appareil repart pour un tour au lieu de finir à la déchetterie.</p><button class="pri" id="r">Réparer un autre appareil</button>`, 'Bravo'); document.getElementById('r').onclick = reset; };
+  document.getElementById('no').onclick = () => { S.history.push({q:'Après le tuto, ça remarche ?', a:'Non, toujours en panne'}); proScreen(); };
+}
+
+/* 5. RÉPARATEUR */
+function proScreen(){
+  render(`
+  <h1>Trouver un pro près de chez toi</h1>
+  <p class="lead">Ton code postal sert uniquement à cette recherche. Il n’est ni gardé ni partagé.</p>
+  <label class="k" for="cp">Code postal et pays</label><input type="text" id="cp" placeholder="ex. L-1111 Luxembourg" autocomplete="postal-code">
+  <button class="pri" id="go">Chercher autour</button>
+  <div id="pros"></div>
+  <div class="card"><span class="k">Ta fiche de pré-diagnostic, à transmettre au réparateur</span>
+    <pre style="white-space:pre-wrap;margin:0;font:14px/1.45 Inter,sans-serif">${esc(fiche())}</pre>
+    <button class="sec" id="copy">Copier la fiche</button></div>
+  <button class="lnk" id="restart">Recommencer</button>`, 'Réparateur');
+  document.getElementById('copy').onclick = async e => { try{ await navigator.clipboard.writeText(fiche()); e.target.textContent='Fiche copiée ✓'; }catch{ e.target.textContent='Copie impossible ici'; } };
+  document.getElementById('restart').onclick = reset;
+  document.getElementById('go').onclick = findPros;
+}
+
+function findPros(){
+  const cp = document.getElementById('cp').value.trim(); const box = document.getElementById('pros');
+  if(!cp){ document.getElementById('cp').focus(); return; }
+  const t = (S.device&&S.device.type)||'électroménager';
+  const links = [['Réparateurs de '+t, 'réparation '+t+' '+cp], ['Repair cafés', 'repair café '+cp], ['SAV '+((S.device&&S.device.marque)||'de la marque'), 'SAV '+((S.device&&S.device.marque)||'')+' '+t+' '+cp]];
+  box.innerHTML = `<div class="list">${links.map(l=>`<a class="btn sec" href="https://www.google.com/maps/search/${encodeURIComponent(l[1])}" target="_blank" rel="noopener">${esc(l[0])} près de ${esc(cp)}</a>`).join('')}</div>`;
+}
+
+function handleErr(err, retry){
+  const c = err && err.code;
+  if(c === 'not_granted') return fail('Il faut autoriser l’appli à utiliser l’IA de Claude pour faire le diagnostic.', retry);
+  if(c === 'rate_limited') return fail('Trop de demandes d’un coup. Attends un peu puis réessaie.', retry);
+  if(c === 'nokey') return keyScreen();
+  if(c === 'badkey') return keyScreen('Cette clé est refusée. Vérifie-la et recolle-la.');
+  if(c === 'network') return fail('Pas de connexion internet ? Vérifie et réessaie.', retry);
+  fail('Je n’ai pas réussi à analyser ça. Vérifie ta connexion et réessaie.', retry);
+}
+
+scanScreen();
+
+}
+</script>
+</body>
+</html>
