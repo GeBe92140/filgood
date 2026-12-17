@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:42:52.013Z",
+ "updated": "2026-12-17T02:23:09.235Z",
  "themes": {
   "objets": [
    {
@@ -603,6 +603,14 @@
   ],
   "science": [
    {
+    "id": "52rkue",
+    "title": "Le classement 2027 des prépas scientifiques",
+    "summary": "",
+    "source": "L'Etudiant",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHBvcDNTVVAyVmZNYnpTNGc1NDNqaFAtbVVXYndLbG1QSkx5RXJ3YmpFTy1HR0w4UFl2UElybDdTRzhuc1BQel9OclRQcFc4V0tqclpIRi1BaE5waHZZSkFGLWl2R1hLeXEwT19oTHpRNGJsYWhkdl9ORjQ1eHRUTW9kS0dfUnR1YkkwVlc1c0M2Z2c?oc=5",
+    "date": "2026-12-16T21:54:40.000Z"
+   },
+   {
     "id": "1v324y6",
     "title": "Une météorite trouvée au Maroc a aidé des chercheurs à suivre le carbone jusque dans son astéroïde d'origine",
     "summary": "",
@@ -625,14 +633,6 @@
     "source": "Pasquale Pillitteri",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTWVULVZyZTJSR01rZlotQm1RSE05WWhNY00tWW15RjVqTERTbE9LX1JURlQwMFh4OF9NeHdwbUNvSmtxRmpaWC1UTmNqem94NU85LU5WSTRLbVFrTmh2TXFqZGxKVmRxZDNINWw2Q3lxdnpEbGlCWTgzWnU5MGYtLXlFTkhoVjdEWDhtYjVqa1JOTFgxVnc?oc=5",
     "date": "2026-12-16T17:47:42.000Z"
-   },
-   {
-    "id": "52rkue",
-    "title": "Le classement 2027 des prépas scientifiques",
-    "summary": "",
-    "source": "L'Etudiant",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHBvcDNTVVAyVmZNYnpTNGc1NDNqaFAtbVVXYndLbG1QSkx5RXJ3YmpFTy1HR0w4UFl2UElybDdTRzhuc1BQel9OclRQcFc4V0tqclpIRi1BaE5waHZZSkFGLWl2R1hLeXEwT19oTHpRNGJsYWhkdl9ORjQ1eHRUTW9kS0dfUnR1YkkwVlc1c0M2Z2c?oc=5",
-    "date": "2026-12-16T17:35:43.000Z"
    },
    {
     "id": "ptbzqf",
@@ -1225,6 +1225,30 @@
     "date": "2026-12-14T10:38:05.000Z"
    },
    {
+    "id": "spjtzq",
+    "title": "L’« étoile » brillante près de la Lune : que voit-on à ses côtés ce soir ?",
+    "summary": "",
+    "source": "Star Walk",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd0NZbjV5Q2RZMmJVSDB6QVVlVmZ0Q0c0NDlZdGFJVHpOcWhCbGQyb0xtM3dxc3M2SS1iZGplbVZ4cEpEYUlkMEpBYUxJdFlOVHBNYlRpYW9CaXNpVTZRR2s1cFpxVkVvY1JuTWJDR0E3V1NyMHRRdGFkQ01RVzhvUV9QeU9uWTha?oc=5",
+    "date": "2026-12-14T08:00:00.000Z"
+   },
+   {
+    "id": "1pkv3gw",
+    "title": "Quelles planètes voir aujourd’hui ? Guide du 14 au 20 décembre 2026",
+    "summary": "",
+    "source": "Star Walk",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Mdl8xLWNuQklWdW91M19tTjJwY2QycUtybFpPOFZyYXU4bWlYMGI0UGFBQlZBZF9iMk9mSXBJSWJ5STFGdVIzSEhvOEg3VlZSTHQ2NGFDZmpsNjFoM2pPOVAtQ25TTFhObWFxQjBuYlk?oc=5",
+    "date": "2026-12-14T08:00:00.000Z"
+   },
+   {
+    "id": "1lg1coe",
+    "title": "Quelles planètes rétrogradent en ce moment ? Le mouvement rétrograde apparent expliqué",
+    "summary": "",
+    "source": "Star Walk",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZZkdlOVBuVVJnckpUaFM4SjdkMFhVOXdHYVdXcXY2bUlWeHNFdmlLbDEwWTM2Um1falI2QnhCcHF1Vmg5M1QyMlVhSG5acUp0b2hfeER5NmdqUV92anVVc0x5SV9uem8?oc=5",
+    "date": "2026-12-14T08:00:00.000Z"
+   },
+   {
     "id": "cgwn33",
     "title": "Les Géminides : le spectacle lumineux des étoiles filantes illumine le ciel de décembre",
     "summary": "",
@@ -1372,7 +1396,7 @@
     "id": "1qgqdnb",
     "title": "Géminides 2026 : la pluie de météores bien visible en décembre en Europe",
     "summary": "",
-    "source": "Euronews",
+    "source": "Euronews.com",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2pST2M4WVQtc1pUQnhianA1YzlLMzEtSzlPV3dLNGIwZV9aLWlTYWo5blB3ZXA5QnFULTVKUV9vbjhmSFRVREYzbDJ6amRkTXFMN1ZiUG5RV3VHOHZsTjFQSEx3Zy1yUnhPMHozbjE4SW5jUDNiUXhVUF9xLUZRaEhOaWpRMFpwNmxReF90NHpsSk1wMEpLeW5PVHBvVXNJbTBLYi1PRzQ?oc=5",
     "date": "2026-12-13T06:12:14.000Z"
    },
@@ -1463,30 +1487,6 @@
     "source": "MétéoMédia",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUTZvZEJPNUFnOEJjSGt4RWhJTS11RDhiLUtZQWdZcXhwY3RKX1VnLXNpZkxaTzdLQzN1RUlFTHZBbVFBMlRORk9qQ182TFY2clBEcWthV0M4SWw3YlpKT1JoTlJrQWNKcjE3am5VeTZxN0lpV3dJTDBEc0hqMTd0UzhyNXhrOGVleWN1a1p2aHRjZEQ5bzdPMjlpWjZvMHI2X1MxMWdHVE1ySlNUa01RLV9uU3pyU2g2eXlTd2EtS3ctQm1VOVZleXh5Yw?oc=5",
     "date": "2026-12-11T20:34:00.000Z"
-   },
-   {
-    "id": "18gdw5p",
-    "title": "Étoiles filantes de décembre 2026 : quand voir les Géminides sans Lune gênante ?",
-    "summary": "",
-    "source": "Linternaute.com",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekY3NWkwbE1mTDZ3RG96dnNyYjB5dlpNR1I5bGFLS29uRXBXdFAtRDVFc0VxWWlQQjJ6bzY1dW9lVzZoTXdVa1BPWHNvcWU5T1UxRWIxNDNqLWVNOEVLTGRoYTFiMXBSdkh3RmRPME9sTUd2dnMxa3NHcERYLVFxZVdtRk9JM0syN21wTW9YSlk2UmItU19BV3M2eFB1M0hGMmFUWlpKRk1nNVFVZ1Y3QnNEdWFjZWhZYmd3SG5nR0V6RkwxSGRVZGRzYw?oc=5",
-    "date": "2026-12-11T14:47:00.000Z"
-   },
-   {
-    "id": "2e5lq1",
-    "title": "La galaxie d’Andromède dans le ciel nocturne : quand et comment la voir",
-    "summary": "",
-    "source": "Star Walk",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HTThBLVVpR1BiczE2QkZMem8yWWZzakw2X1UxWS1jeENwTWpvTTlaZVBxZzFlUGlxYjRCckQtdEZvcE9XNzQ0TnhMZkFXSWs5WG1taGx1M3dkT1JlSXp1RTZaWlBmQnQ3WmxGYlBuYmlLR1ZmSU5uYmg4Ylg?oc=5",
-    "date": "2026-12-11T08:00:00.000Z"
-   },
-   {
-    "id": "gwwfuv",
-    "title": "150 étoiles filantes par heure : où admirer les Géminides ce week-end en Belgique ?",
-    "summary": "",
-    "source": "SoSoir",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFZidE9fVWdkeTJJSVYxVEpiUWR6QUVfMXBJVUxjeUt1SFh0cENXdUczWDVXZ1ZETFh0Z1NnWGlmX1RNYmJZMUlOT213QVhfUkI5NndYTmdsV2hpWm54eWJwSGNrVG0xbHFwOG9LbDNzdklOTFZHRXpTTkRxWEdrUDU3bjZ0UDRHcGpVRnMzZnN1VHlBa3B6N05FOHA5SnNtNmJYcWw4N2Z5d1doMDlXbEV0UVdweFZzUnExY1VjVmxuS2FGanh4NXd3?oc=5",
-    "date": "2026-12-11T05:31:00.000Z"
    }
   ],
   "animaux": [
@@ -1679,6 +1679,14 @@
     "date": "2026-12-16T19:09:31.000Z"
    },
    {
+    "id": "1gei22g",
+    "title": "Le Wilserdly de Roche autorisé par la FDA dans le cancer du sein avancé",
+    "summary": "",
+    "source": "Bourse Direct",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQd2VPaXVCYzlkV2lnbjFHS0pzSVZwbndlcFB6UHEzbTRHQV8zZGpkSTMxWGhYU1M5ZE5IeTJKeUNEQVVBM3V0NzBMcVhRN0ZtMVJTTFVVcm9mTm11LTZEazVlRk5Sam1PZ1daMTJnSVNuX3dQOGw4czRmaEpNN1BhcTZVOUZxVWJudlVraTdXNXVYWTVySE1IaG91aGIwdmhjUUJ0NTVuRVRGdDNQcUg4Vm9DRDdWanJMZVJ1MFhvb3UycDlkUlNhYjNTLW53NndiV2M3ZG5mSU5OeDFMT3V4TUhFaTRXLXFKZEtkaGlWNmtHeEk4djNBNXUtQnh0MEFHMTdCNDRnOHZJdmlQcVpvSnRyTHdvYnp5dDJWNA?oc=5",
+    "date": "2026-12-16T19:01:56.000Z"
+   },
+   {
     "id": "1usmr3",
     "title": "Cancer du pancréas: une pétition pour un traitement vital en France",
     "summary": "",
@@ -1730,7 +1738,7 @@
     "id": "1wo38vj",
     "title": "\"C'est un traitement qu'on peut qualifier de vital\" : des patients désemparés face au déremboursement d'un médicament contre le cancer du sein",
     "summary": "",
-    "source": "franceinfo",
+    "source": "Franceinfo",
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMW9wTHFuLUxnX1VmZlN0SUMxSUNvTEFQRVphckM1V19KbjUta3d2WU4xdFhfOGlPUDRiMnZ2UFh2TEN3N3VoRHJsQXE3Z095V1duNkY5c1NKQlJpcjVFSEtINjVKb0ZEZzlCb0xacXhCallfQXc3M1ZOenN1aHBxWk9OZTlhaHZiWlpNbUlNVy0yNHkwalVuZ0V0aTJHM2JHUDdMajBEcEFMZkktaC16ajh2cVRna3NZOGNMZGRqb01TQXlEcjZzRy1DWTB2YThVdTBoSXhkVDRIckxaU2lBaDlWYTQ1VGg3RHVIa0lxaUVfdWZoMWJROWhuQ2dVWTNjaURZVENvRUYyd0VEQWhlMQ?oc=5",
     "date": "2026-12-15T21:18:39.000Z"
    },
@@ -1981,14 +1989,6 @@
     "source": "BruxellesToday",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2xmSGxZeC1Wc3NfRVp4cElvLURWaUd5TlJnN2pSbTZQN1BZcHlDMHVha0NGMlhhSnJHNEdTelJPdm5PX3Vxb3gtRGFkS0gxMnFhWkRmQkFBVzVDb2lSSElicTJyd3liVktka1AtM3pPMmZhUlVCYkE1Rzd5TElvcDhvd1o5Mjl6UDNyY1hVZlVJNms?oc=5",
     "date": "2026-12-10T07:50:00.000Z"
-   },
-   {
-    "id": "ca1d2y",
-    "title": "« Un progrès majeur » : la Haute Autorité de santé approuve le remboursement d’un nouveau traitement préventif contre le VIH",
-    "summary": "",
-    "source": "Le Parisien",
-    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQU1JOdFRwakJvSHc1eGFReHQ1ZGdFbnAtSk9CWEhocFZwT0NqZjM0UHk1clZLN1BoeGdzZkg0RFNqbU5RVG1acVZtQzNIVklmOVJ1eVg0ZlgtQU5kcVI1Vm5hNFZ4YkxRbDdVLVBCeDNKbXZBaFJxVnJBZEpSVmJZMXctbU1qbVROLXJzX3hNYk9hbF9yOHN3amhSNEhMN1o2YVRib05XZHlELVhENDAwVmE2S1dyS29DSmVvZEI5eVJNZWdKNFN3c1d6QzJRWFFkUlJDa3FXOWpOTEZRX0FxV0RwMlVJcTZxYzVwbW5INXd1VjRseVg5ZWI3UlJpWE9acTNqbllJTTdCYjZHSkNacU1EVEV2b3R0U25zSmdpT0lCZ1MtMlE?oc=5",
-    "date": "2026-12-09T20:46:40.000Z"
    }
   ],
   "soli": [
@@ -2243,12 +2243,20 @@
   ],
   "lois": [
    {
+    "id": "jix0qh",
+    "title": "Le Parlement en passe de graver dans le marbre l'imprescriptibilité des crimes sexuels sur des mineurs",
+    "summary": "",
+    "source": "France 24",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaDVCSGNVYjR1S0MzRUpUdnU1SEc4WWUzOGVTeF9YWWhKVnFHc0pCUmlSdTlvVl9qbUZwNVFEYzNxaDh6RmVLeF80QkMwbElXUkZPLWZCSVctVzlRX1hENHUwbVk5ZnRlbjJLMmh5dlBhck5CUW14VnIzWkZLZzFHVEpCNFlrYVJrTXVwTEtQaFZ2LVlHLWtFak83b3MxaEF6Nm5GUEdVWUNVQTVEaHhPdGlaTkdLakF0X2pnVFdiSlNrZ1NaMEhNeTcybkFNSG9acEkxSjBrRlYwVGFNVEFQMjg4TTZrTzRGNVpLcUduNFRTQQ?oc=5",
+    "date": "2026-12-16T23:39:00.000Z"
+   },
+   {
     "id": "44867x",
     "title": "Le détail de la loi sur la politique nationale d'adaptation au changement climatique et les mécanismes d'assurance",
     "summary": "",
     "source": "AEF info",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX05Xa0JoSHFWSGlNVWEwZ3Y3dktqS2pRbTVDSUY1ZGlScXRGNXhEcTk4QloxTUFwS29LWDMyQWNldzNFQ1dSalUyNzFQYi0ydkw2VWVrZ2RkcUxsc3VidnVLbXRYYU53TGZkV2VwR1dzMTJvc3pQVDZ0ZlgwdUxhQjNycHJNR1F0TXduRFU4MGpiN1JoQlJycEdTMVJsMkZNclhOWDgyNHFqQUc0NDhiWldzcnJhdnZhaFpKUjFablBHamd4V01WYmxIU2VEYkVsd2R6akxqYTFRbnA2R2NLMFVxUnc?oc=5",
-    "date": "2026-12-16T17:42:42.000Z"
+    "date": "2026-12-16T17:38:00.000Z"
    },
    {
     "id": "1f5xokt",
@@ -2256,7 +2264,7 @@
     "summary": "",
     "source": "AEF info",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdkxmX3hmTDAweThLbl9Razd0aFhBbGxhRExiZlExZXJVTUVjZzJXXzNhblV1RXYwbVk4a3JyVzVSbUFvaUtSQUphZExBb1Myc2hSbXpjQWZMTW85bXp0RGVVeTN0cHpEbGZ2ZlhiMU9tWGdvaDRkbHREZGNiN3FLTnlMLWhIWTRtcjNVeGtrel9tbXNoN3B4RXBEX0dYVEVNUnN0UlFrVVJ1WnJGZ1RCek5teWtKUEltVlc0MjRwcXE0LTBBMWdtRWltdmMtb3JkREFjdXoteGlRX0FaN1hPMmNxZw?oc=5",
-    "date": "2026-12-16T16:22:45.000Z"
+    "date": "2026-12-16T16:19:00.000Z"
    },
    {
     "id": "sa6j5t",
@@ -2313,6 +2321,14 @@
     "source": "هبة بريس",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Sc1FPRl8waElab00ybDEzTkpoR0ZZR0lhNFhWNHFXbW5zMjB3ci1IeWlJSGRzVjlvVWI4clN0MURXU1JTWjhfSGhta0d6cVUwR3o4?oc=5",
     "date": "2026-12-16T08:30:02.000Z"
+   },
+   {
+    "id": "15w7h99",
+    "title": "Gabon : communiqué final du conseil des Ministres du 15 décembre 2026 -",
+    "summary": "",
+    "source": "Gabonactu.com",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTkhJUkZVTGswc01pdEZ1d3Z2RllBRFBMeDFNcWIxTjJKUUZpbGhTcWtxR2hOZUdjZHVNdTVxWTkxa0hONkZ3cXJjWHBaVFZGR1JpMHYxNndqX3UyYmhQcEtxOGhxMU5tZ1ZhTFlKSWM5bm83TFgwWkMtWjFGeElfUWdyeUR0d25VNnJaY2ZJTFRNR0Q5emJNTk1GQXNJa2FRM2VHTm9KTV95Zw?oc=5",
+    "date": "2026-12-16T08:01:35.000Z"
    },
    {
     "id": "2fpvmo",
@@ -2486,7 +2502,7 @@
     "id": "1b9h75d",
     "title": "Imprescriptibilité des crimes sexuels commis sur des mineurs. UNE BELLE VICTOIRE DU DROIT !",
     "summary": "",
-    "source": "MyPetition",
+    "source": "MyPetition.org",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdktEbi1mYUJTZHVBLVhId2JZel8xXzNNSURaVGtIcXQ4MzllamNwLW93SUtvSnludkgzTms0eFVrNGhSMTl1SG0xeHFPX1o3RkVHbHJFeFJGY2ZyMGVxdVZuR0VUcC16b1hhanpwOGNqNEhNT2Q5b3VRMmlhOWNReWxMQjRMN3VjSXVMV3kxVHlnTE9lNUdCb3pISjNRX0lpUlJMLS1ScU91dVNnSndSdg?oc=5",
     "date": "2026-12-14T08:00:00.000Z"
    },
@@ -2545,22 +2561,6 @@
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnVkVVBRU25xeG1kbnRBVVQwTjFZLWlpOTlhWk9jckRnRHIyblF6TDJoS1FlNzJOVXpfbFVQeXlkMkpmczA1UVdTOERPNUFLdWgtQy1RZXRVcTRvcEJtMTVuQVJtUEVvY0RpQ3hKbHItYzcwS044NzI0SWM4WGF3UFQzQXlHQ292cy1JSFVlcGEyWEVZNDY4YmVZYXpjMmpuZGg5Y1RxdmF5WS1Xdi05YmlHTXB4OFRCbmNNdzBuaw?oc=5",
     "date": "2026-12-13T05:17:35.000Z"
-   },
-   {
-    "id": "su3r7w",
-    "title": "Loi modifiée sur la protection de l'environnement : interdiction de falsifier des informations et de déconnecter des données environnementales.",
-    "summary": "",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXozdFFwVnp3TnBuWTIxNndWc3hqV1Y1SDZ6NmVUYkF2MXJHYWxLUUFadk9OaFQzM0w2Szdhbk9DcW1CRFU0OUx5NTFIU0NBZjJFaEphblVmNzBvUnRaNUJtTWtKT3ctaFZVVV9WXzU0cURsajVQYWtrZ0RYVXltUklQZ04wc1U0cUpwVzhmSk92dDJIdU9rSUV1MzhvWDF3UDUxSTc2WXZnLWJMNUxwTFBYMXBxdw?oc=5",
-    "date": "2026-12-13T05:03:53.000Z"
-   },
-   {
-    "id": "1vd2kep",
-    "title": "Loi sur la protection de l'environnement : supprimer les obstacles, promouvoir une économie verte.",
-    "summary": "",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0dxT1hUNXJ4aVNWWlI5THZqNmZ4TXQzeWJrWnVCNmRPOFR0dllwcllQQ1pZOHZCZlIyVFRIWHROVHlKTnFJdnpXbmhRclZ6aTAtOEpqZ0RsSDhtOEduZlpDaWNKcXBZVkRJQWYyX3ljYXVMZEI2TkF3ajJ6aFcxOW1QbzJhWFNpVXJIQw?oc=5",
-    "date": "2026-12-12T16:18:28.000Z"
    }
   ],
   "archeo": [
