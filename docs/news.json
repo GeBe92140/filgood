@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T21:12:11.604Z",
+ "updated": "2026-12-18T00:33:04.471Z",
  "themes": {
   "objets": [
+   {
+    "id": "1p5232n",
+    "title": "OpenAI : son premier appareil attendu à plus de 300 dollars",
+    "summary": "",
+    "source": "Brief IA",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFpuc01iVWp3UTNEcmQzLXBIWFdZSC1XWW5oRm5RT1pCeThmalYtLWlfNGczTWlmQUstRU5SQzRiRGc0SFNOZGRhZHQ5T09FcUtnVHl5bGlLNlV3ZTVrUEpsLTBhZkpwMXJjdXIwWEZoSGJ3TGc4UkptYXlwd2YtRkJzNkRheVYzSGY3MFU4dHNGUQ?oc=5",
+    "date": "2026-12-17T17:21:12.000Z"
+   },
    {
     "id": "1wmlfu2",
     "title": "OpenAI lance Skydive pour commander un Mac à la voix",
@@ -619,6 +627,14 @@
   ],
   "science": [
    {
+    "id": "4803x3",
+    "title": "Anthropic avertit que 2027 sera 10 fois plus intense avec l’IA",
+    "summary": "",
+    "source": "Linformatique.org",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX0ZPTnB2V2lRaW05cV9jaVJ0LUpnalVnclA1aUtOaUtTMEYyRXpXbEdRcGdYWUxocnpLTUFtaHhrWHp1LUVocVR2WkJsT3BhajNVRUM2c1YzZWtJYkllSWhHaEljSXdDZUN1UDl4RXIxM05aZExvaHBDX1BDdW5TQVV0czVPT1Zn?oc=5",
+    "date": "2026-12-17T18:48:39.000Z"
+   },
+   {
     "id": "1h5fbj6",
     "title": "La Terre a été bombardée par une sorte de laser radio provenant peut-être d'une planète proche du Système solaire",
     "summary": "",
@@ -683,6 +699,22 @@
     "date": "2026-12-17T05:00:00.000Z"
    },
    {
+    "id": "141r7ee",
+    "title": "Les étudiants se familiarisent avec l'état d'esprit d'un inventeur.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WSTE1ZUVZMmRtVUU0YXRpQjJaM2JuLTY3cjBhR1Y4elVfVDFHNmQ2U1RHV1VhSVN3Zm1wWFdTWU9ydm5oMXNlSDBPUFc3V2hlWDBBRVo4TVM5d0RlZWRieEw4SHVWcTNmbjdtMVloLTlXNmxvdXc?oc=5",
+    "date": "2026-12-17T01:34:18.000Z"
+   },
+   {
+    "id": "tjljcd",
+    "title": "Jacqueline Bloch, la physicienne qui habille la lumière de matière",
+    "summary": "",
+    "source": "Le Monde.fr",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN3A1MUNRZTdSbVN4bkhvb1JxNVZtbkY1TGQ4djZDLTdiUndWMzBVelIwNlZMeUZPQ1lkVFNYZHBQeHVaMEpNYzR2bDRQOHVFNzhJZ0w1TlpoaktmQ0pNa29qZUdGalVYODZEY0pvcW5NZEMyZ0hNeUZ4LU5aYTNTOWxyUERzYzRRR25YM1JxU3o5cmxwUDJwR0FYR3pBRS1kT2c5ajJ3cjlzY1JZcVJIM1EwVnA0VmlyRzF3YlctOHRBYjVPbmVVQnIwWmhfQWQtbHRB?oc=5",
+    "date": "2026-12-17T00:32:48.000Z"
+   },
+   {
     "id": "genov3",
     "title": "rAIman : quand la lumière révèle la chimie des matériaux en mouvement",
     "summary": "",
@@ -713,6 +745,14 @@
     "source": "Pasquale Pillitteri",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTWVULVZyZTJSR01rZlotQm1RSE05WWhNY00tWW15RjVqTERTbE9LX1JURlQwMFh4OF9NeHdwbUNvSmtxRmpaWC1UTmNqem94NU85LU5WSTRLbVFrTmh2TXFqZGxKVmRxZDNINWw2Q3lxdnpEbGlCWTgzWnU5MGYtLXlFTkhoVjdEWDhtYjVqa1JOTFgxVnc?oc=5",
     "date": "2026-12-16T17:47:42.000Z"
+   },
+   {
+    "id": "pugaxc",
+    "title": "Les chercheurs ont lu l'ADN de 51 chiens : certaines races européennes seraient nées au Moyen Âge",
+    "summary": "",
+    "source": "Science et vie",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbHFUVW9aRWllUGYwNEp1MmUwNGtPNzh5OUEtTVhUcFIzOEdjWU1OcFFCdnFZT3JVWFJ1Znc2YkRoZTlkQnZKc19ia3Vqb1pXZ3BicjYtRmRnb2ZMaUhXN0Nlc0J6Tnh0cVozZWQ5WF94VlJ4WFBOQ3p2RXhLd0hMRE55aWRQT2hwaVp6VVBNWDR0QUlEWVotSGFHZ0g1amlFcWhwU2JMRVEwcEVkZm1tc1QyWmtYekdINTBmN0ctY0JSOWV3ZjAwU0lmRHE3V214OTQwYUs5eUlkdW1lZkg2VnpvWlNlWnY5b1hKRkdoU3Q4MENia2JibDlnQ2pmQQ?oc=5",
+    "date": "2026-12-16T17:00:17.000Z"
    },
    {
     "id": "ptbzqf",
@@ -811,6 +851,14 @@
     "date": "2026-12-15T14:26:00.000Z"
    },
    {
+    "id": "1ryhnkk",
+    "title": "Portes ouvertes de l’Université de Montpellier",
+    "summary": "",
+    "source": "Université de Montpellier",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJX1NSRFVlbFA1RHRmLUxTRFBDcEYwR0FzYUNsaU5RVFBTb1R5ejlEUVVQY2RzQUJUUVM5YUJoNmo0d0xsNTV6cGhFbktSOWpXb1lpQWc0YnE2ZlREeG5tdldZd3JZQ1NkSFBBS0pvdHpQclU?oc=5",
+    "date": "2026-12-15T14:24:34.000Z"
+   },
+   {
     "id": "1djgnfe",
     "title": "Méthanimine sur Titan : une découverte grâce à ALMA",
     "summary": "",
@@ -897,46 +945,6 @@
     "source": "Science et vie",
     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONW55MVJ2R0FMMzMxSl80Vzg1M2JZOE5sRkN0RVRBNEktR1JveEpHQTBjRkZrVUJWdTJPazJsektMMnhPQmZuZlNRWC1hZWE1QUp2djcxY1NMUUtLU0QyaV9TSUU3TFlRMmpMM3A3emFMVnBDbnE4azM1dWNZbHhnOFNqV2djQUV2UFVGQmluVDRRQk1QSzd0dVV4M1g2akMycHpCdUtycHNFNXVTeUxzNGJiWVFrblk0d0REOGRuTUpFVnZvQ044VkNDTXhfbmM3VVBqZ3RNVFJrOEktZHBCcmdMdDJxV3BtSC03ODk1eFFGVlRoczJzSEh3UXJtYVYyVVhId1h4OFg1THVYbFQzQjVBdnp0NGlPb19pRU4yMlc?oc=5",
     "date": "2026-12-14T16:20:41.000Z"
-   },
-   {
-    "id": "1sux6ya",
-    "title": "En 2007, une institutrice classe des photos de galaxies sur internet : ce qu'elle repère est grand comme la Voie lactée",
-    "summary": "",
-    "source": "Demotivateur",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObWh5VG1BOHNZcWZNbEtzU25iY0w1TV9NZkx0RXF4dVVMSVlrR25jRGJsazJ0VDJUelJVNVpYN1NUdDZNWW5aUUxLdWxsNUFoRi16SkFlOEpYM2JFT3BPcXh0QmlkakJnbDAyRXNHS3h2bzE0TGVPU0RkcU5teGtkd1owTEZmd3pGZTZ0ekRaYUpyVDFkaGtkZ2UtNlRMOUZ5YTRaT3RYSS1MR3I0S0EyRzJBWi1KX29qaGg5VEVsWC16MmVadGVRWkk1aHlVVTNTRHgwMnhSTURIVjV2dndHbk9NcmoyVjgtaEszZmhublo?oc=5",
-    "date": "2026-12-14T13:05:01.000Z"
-   },
-   {
-    "id": "1t1jkwl",
-    "title": "C'est une prouesse physique : Le MIT affirme avoir amené un objet visible dans un état quasi-quantique",
-    "summary": "",
-    "source": "Science et vie",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQUVLQ2xPQkJndVNOLXFjWC15QjFDR24yelVxa2hyU3NZQ21CU0hIa3J4Smx0V2JDV0RUbnZwRU9kZGNJZzdjcFFmRHlpUHUtVzF3bkZrT2FoWWhmOWd1enZHcUowamwxMV9TSGJkaXAwQzM5TVhteE9lMkZlUVIzY3dTX2xIcWtzT2M2NFZTYm4yOEhIOGRxSktybXlrTndjQlo1ak44aFVsWld0WVNSaW5vbnkxM09KT0sxdjJGUlJOMld2WGpIZUdoWlR5MmlTeTBveVVWMWxoc0Y1WVJEZ0p4d2hEOC16ZVA2Q2hKNmI?oc=5",
-    "date": "2026-12-14T13:00:33.000Z"
-   },
-   {
-    "id": "99qco2",
-    "title": "Vacances scolaires : la Cité des sciences de Tunis propose des ateliers scientifiques pour petits et grands",
-    "summary": "",
-    "source": "La Presse de Tunisie",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVUI3Z3EwRHRxRUxBVU9NdzVFeDNxYzAyemVVWGppNjAtaTQwVlJBZ0Y2U2ljdmo2VmVQbEVmVVRLUFVOcGRZVmtZUGJ4RjREWmpoVTkteHRyVGtBUmwzODJjZTNnNUJIc1d2NlZWZVFZaHF2NkE5NDhIRzNaMy10R3czQi1hdWFzVFpZOXFwNGdCbDlKV0JCX1R2YkdWUnd3UlRpXzdiMEdFbXM4YXBaLUpmMjU0VmdWU052MlR2ei1zU3NlWEtpOTZacW94eU1HNFJ6R1d6TWY?oc=5",
-    "date": "2026-12-14T11:08:01.000Z"
-   },
-   {
-    "id": "ts2p5t",
-    "title": "Cité des Sciences : Des activités scientifiques pour les vacances",
-    "summary": "",
-    "source": "Mosaique FM",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOanFnenlEakViMGJ4VTdiMnRXV3VJcVE1bXMtX1FUQkRvMnY5MXhJMHNUcmxBZlpKUmZXbzZsTUw1a252NmNzRVRXcGRQdXpXLXdBQ1RoQmJxSVNjM29kUXNnam9ybnBSVzFXS1I2WWIxcVJLMXRKZzlPR1d1YjNkbGc3X0RlOVlZNlRNYmZwMEdtSjNLVGhGbXpFcy1nUEZnbDc3WHdzVzdDQmI3c3pyVlpqdnpkX2RfYmc?oc=5",
-    "date": "2026-12-14T10:09:00.000Z"
-   },
-   {
-    "id": "e2i3us",
-    "title": "Cité des Sciences : Un programme de vacances pour tous",
-    "summary": "",
-    "source": "Mosaique FM",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcjRhUlBEMWw5WjRwbGJ2OW5Ya3B2aWlBWmR1VlMyWEFvQUNQWEVTYnFfTndSUndoWDFzaEFxZ20tenk4WERMc3VPTjRqSnpva0tPR1BLd2t4X2otNGlUTFE4SE5tbXU4QldKemVrbjdEX0xCWGtVc3Q4QW9VbFBKalFYY1U4ei1OczFWRlVFcWRBR285T3FmNmwwbTlmVWNGOVA2SG9ZT3ljbTg?oc=5",
-    "date": "2026-12-14T10:09:00.000Z"
    }
   ],
   "quant": [
@@ -1751,6 +1759,14 @@
     "date": "2026-12-17T13:00:00.000Z"
    },
    {
+    "id": "ayikls",
+    "title": "Parabilis Medicines lance l’essai clinique mondial de la Phase 3 PEDESTAL visant à obtenir l’autorisation de mise sur le marché du zolucatétide dans le traitement des tumeurs desmoïdes",
+    "summary": "",
+    "source": "Actusante.net",
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQcWg4X0ZKTWhFVVBlRmFKdG5lcE5UWW14T1ItbUY2c1BSektLRnhSWG5zZTNnalduX2VyU0N4RnRzaENSd29DdVdhVWFxTGdTdW12bmRpTHpNbm81ek9qZXVsWjEydkNlalVLYVRtdnVDS0pHdEc0U205V3M3U3F5WEVMY2lSd3FGTk5IcHFtS0N6RncySHh1Y1JpdUJGRHduN1g1UTdwMFJ1ek02X0hOMDdFVG45NUxtUVlNNHh0ZjJqdE1rckVDVDh1RHQ0dmkzdkJzRWltenNST2dOUmJMSkJNZmFmblhlTnVPOHlWYV9YVGtwajVHclYxc3QtSmFZcUthUGpWdGFKdGpNeFpVUmZhR1dkMDdqaHAyZS1jaks1NnNaMXRQcDNTSmJxOFIyclN5SVVn?oc=5",
+    "date": "2026-12-17T12:20:04.000Z"
+   },
+   {
     "id": "16ofwwp",
     "title": "Soins palliatifs : le protocole de coopération autorisé sur l'ensemble du territoire",
     "summary": "",
@@ -2037,17 +2053,17 @@
     "source": "Top Santé",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNazk4NjJnbHNYcFpQdEZEMnNBajZJY3JXQUoxcElXZV85RUpMdk1ZbFRGaC13UmotakM1SUhuYnZLcXNuNFRxbnVzN2RGdGtXTTlndVJLdUZTVy1oeUJjV1laU0ljRUZ5Rlh5WXdjT2lMdS1iZWRiMnd3Rm5ZRWlMa0hJWlNYSkdVdnlvWFNBMThyajhfYUpoWG9mLVVOREllbXBOcjVPWHU1Tm9hUHRZTDRKUmFQVXFzbXpFWWs0dnhKTXRhZjBiMEppMkhKaUxFUThQbDVKZ0NlTldYT0FLSGp3VGJsdw?oc=5",
     "date": "2026-12-11T19:26:44.000Z"
-   },
-   {
-    "id": "1eyxcwn",
-    "title": "Médicaments déconseillés : pourquoi sont-ils encore remboursés ?",
-    "summary": "",
-    "source": "Economie Matin",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV215dVo5Q0tIWTFvREFvYW5SQ295U1ZwVDVmWmg5dmc3WENnNV9XcnNVaHB6cDE5V1N6TkRreGU2d2otNHQwSFZMSGdnUnNxTzI3eThQUGxqZTNHcWdINnpyNWNsdktrN0tPMWZYQkUwNjJhVnN3Y1BveVEtM2dscFhibUdWajVQX1FPNWNZWQ?oc=5",
-    "date": "2026-12-11T07:00:00.000Z"
    }
   ],
   "soli": [
+   {
+    "id": "u1lshm",
+    "title": "Cadeaux et repas chauds : 10 initiatives pour un Noël solidaire à Strasbourg",
+    "summary": "",
+    "source": "Pokaa",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONGNwSjRsQ3JaQnJ1UFk1UWFDbmMzRkh2TmdfbzRoZWNyZTJTbGxrQl9mZ3drVGp0X0JSZE5hLUtkRmhQQmgtMmxsUmdUTGExVGpCUVlZdWtwcTVSeGhUek40VzlMUjJHelhnWDhyWmdHalBoVDVTYy11TW55UWxXTUNFMEhmNjlrLVdwVkwxWGdrVHIyRTljNDRxRUV3TmJGY1VCN3dn?oc=5",
+    "date": "2026-12-17T22:37:00.000Z"
+   },
    {
     "id": "1mobcb4",
     "title": "Une marche placée sous le signe de la solidarité pour le Téléthon à Bagnères",
@@ -2315,6 +2331,14 @@
   ],
   "lois": [
    {
+    "id": "uduk4d",
+    "title": "La loi C-39 est approuvée : des réactions sur la Côte-Nord",
+    "summary": "",
+    "source": "Radio-Canada",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVhaOURWR0dLTUh3YWRzWGVxT1M2b19wUG52Z1Z4UUVHX0RlYmVGYmhoaGdEeDBRLU13LTlzR080OE1TRFR2dnRfYlFCd1MxTS0xVmVYUzdEc0xIZ094ZWoxWERCQnM0cjJKWUNmWTAwY1BIdUJCUlRQQ0hZWkxUdnhqdm5zTzY4bEFLdVZRaw?oc=5",
+    "date": "2026-12-17T23:37:48.000Z"
+   },
+   {
     "id": "swxnoy",
     "title": "Le Parlement grave dans le marbre l’imprescriptibilité des crimes sexuels sur des mineurs",
     "summary": "",
@@ -2323,12 +2347,20 @@
     "date": "2026-12-17T21:00:00.000Z"
    },
    {
-    "id": "1773q9w",
+    "id": "30wlzp",
     "title": "L’Italie veut à son tour interdire les réseaux sociaux aux moins de 13 ans",
     "summary": "",
     "source": "Le Temps",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnBaaVdSSkdVRzdUeUw5bXU1dmJKNGxGU1E5a0pERElPT1ZyZmw0VkpibVNpbUpvTGRGX2Z3akllSk1kR3AzUmN0UGRnTTZHd0ZKclFPbHBrWTN6ZDlOLUNwRjhzNU1FbXBxMzJOc3J4MGIzMG5nWEhxVktZTXVXZmV6ZnNYZGJzRlBlZ2pobFphNzFfLXNHUzdPdGtMZw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmVpcm54NU05aXpFc1pLTFhrYzlBQ3FaOG43MHpodjBYRDZTYW9CYU9FeGlnYm1lY2ZRX1p4Q3JWTENQdVFVanBtZDhCY3dDRXZXRkZhSkxKMDhCTnAxZ0k3X3BrNWRxc2ViemFHVkU0WWVTWVBVcERDb1QydUFtVGVtVTRSa2ozTU0zMjhNanRvdTVCcHBIT3RwRHU?oc=5",
     "date": "2026-12-17T20:02:54.000Z"
+   },
+   {
+    "id": "1iu45d1",
+    "title": "L’imprescriptibilité des crimes sexuels sur mineurs définitivement votée par le Parlement",
+    "summary": "",
+    "source": "L'Humanité",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOW9HSXBUQ0FwTWpuUmtoakczNnJkNEZUcGJtWFBBdTB6UmhKeGZiWTFaZ1VZWjVET0gzcGJmLXFnZU1mS1lsVzFKQmJ2d1dvTHZXU3UtU21jamRvNVpqekpfQWFzUWR5Mk5HM0dsRTR0UmJSbW9OUzNuUnBFemxZd3o5NDg1RnBZTWozWHU2OU5JM3lXUnJ1czZqU2RHMkpJUTRCRWpuR1VvLUJXRDNkdUdqYVhQTFFGSTh0S0FCNkl1VzVVZWF4TGlSeUE?oc=5",
+    "date": "2026-12-17T19:52:36.000Z"
    },
    {
     "id": "v7e6du",
@@ -2363,22 +2395,6 @@
     "date": "2026-12-17T16:22:25.000Z"
    },
    {
-    "id": "1n8hpmj",
-    "title": "Séance publique du 17 décembre 2026 (matin)",
-    "summary": "",
-    "source": "Direct Sénat",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3RpS1lZR19jRnhvWXJFRW91NHdJVndsYm4xQzZ2RkpVQU10TWNrY2d3T2FWVUhhTk5RME8za25laXFGZUJXd0JpRWtucXVCcEZteVUtYUdlRlF3ei0wOF9XZU4weVdFYWJQRFJoTXVISXBVOTFtcExaRklaSzQ1T1U4ZExJRG0zazNpLXBJWVR6SmpKdFNpZQ?oc=5",
-    "date": "2026-12-17T15:19:03.000Z"
-   },
-   {
-    "id": "1qa46tm",
-    "title": "Le Parlement met fin au « devoir conjugal » et inscrit dans le code civil que le mariage n’implique aucune obligation d’avoir des relations sexuelles",
-    "summary": "",
-    "source": "Le Monde.fr",
-    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNV0dtOHdyeUgzU3hSR3FCT29qbV9IQXZmbnRxT1paeXFJaWJDSjExUUtYYXVRa3dBRk11Z2M3OUlYNEdCaVlHTWwyMXpma3VnblpZR1ozODVOWmR4bk85bmx2eUlSU3NOVWw2empEak05aG1TTHo5SUttcXkzXzVvQ2dTQWtFalJ2V21RVkRRSExObHU1YmdJbGNfWElRbnUzR3JtaWd1NkFVTklVRGVuTUFzQjZJWFFkTDlLVkNpVEpDYkhwUXkwdXpXN1pmRVNCNkV0Z3BUVERQLU1NRm8zQ3ZneURuRjBNTjhBT2JlTlBNRjM4ZHM2SUdKZFAxX013OW8yN09GOWFDZEtSMmNWMnhNT2xoYjFjc1dBOWxkWlV6UGJLd3c2bEhwN2RnUmRnd2d5QlVLZ3o4OW9SMXc?oc=5",
-    "date": "2026-12-17T15:12:11.000Z"
-   },
-   {
     "id": "8uov04",
     "title": "L'Italie interdit à son tour les réseaux sociaux aux moins de 13 ans",
     "summary": "",
@@ -2401,14 +2417,6 @@
     "source": "AEF info",
     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOa196Y1RaWFpDS3FBcjhjWDN5OVo0Y01DdTJ5X1ZxZzFQSGZEblhYRi1CN0VLSVRTTFk0SEZiOEdlbHI1Z2FVeG4zYXdxSTNnVlA3NjBXWTg4OVVtQjdiZkxwY2swVFNwVThvVUJpRXhOZ19aemtHQW5tV3R4N05mYS1FRG51SVp3OWc5eWZ0T0lBR3d3eTdmald3dGhhVGRJY3BWNU1BRFJSY3FkRmlHV1d5OVpiSUZ5SGk0SE5VeUM1bUQxZDJWY0pZTng3Vl9RQmdvYjNoc1dqVDlkSVlXdjJaVWdOZ1pZNzRjRUN5NTM1SXF0d2ctaEpqNTl6QQ?oc=5",
     "date": "2026-12-17T14:14:00.000Z"
-   },
-   {
-    "id": "1iu45d1",
-    "title": "L’imprescriptibilité des crimes sexuels sur mineurs définitivement votée par le Parlement",
-    "summary": "",
-    "source": "L'Humanité",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOW9HSXBUQ0FwTWpuUmtoakczNnJkNEZUcGJtWFBBdTB6UmhKeGZiWTFaZ1VZWjVET0gzcGJmLXFnZU1mS1lsVzFKQmJ2d1dvTHZXU3UtU21jamRvNVpqekpfQWFzUWR5Mk5HM0dsRTR0UmJSbW9OUzNuUnBFemxZd3o5NDg1RnBZTWozWHU2OU5JM3lXUnJ1czZqU2RHMkpJUTRCRWpuR1VvLUJXRDNkdUdqYVhQTFFGSTh0S0FCNkl1VzVVZWF4TGlSeUE?oc=5",
-    "date": "2026-12-17T13:39:33.000Z"
    },
    {
     "id": "1j75jkd",
@@ -2472,7 +2480,7 @@
     "summary": "",
     "source": "Libération",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTkp4ejlXWVhMVzllRGcxX1FHLUtpMlQybHFmZ0VCN0JJZUdfMEtzZWd4NGdTV195QjZ6TUNPNUp2Q0MzZWlPZm82NXhNZXFyYkpWcUl0b1pVS21YUmxUMVZVdEJCd3JZZ2RZZ0RVRThXSHhmSk5MQzhmLWNiN2dyZlEtc19PajRacFlvTThTMGVmMW9jbTl5d0hwVW5rNF9HejNKRmJwOEFKT0RDcmJuSl9rYjl2UUVuUXdsbURqT25LVzRCbWNIOUUyc1VFVGRVbjlzazJ6MWFodExpalRNYU1ieWtzV1dFaTVmbG83aExIcDRrSThoRV8tMA?oc=5",
-    "date": "2026-12-17T10:57:00.000Z"
+    "date": "2026-12-17T10:57:49.000Z"
    },
    {
     "id": "1odkuj9",
@@ -2489,6 +2497,14 @@
     "source": "Gabonreview.com",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORW9Pbm1hVUhMV1dSWWZLaTVmdjNQclpucVAtekJEcm1naTZUbXVoNFc5ZlI5ZmE1MlFzcVk5dUpqYXhWbkJudTh6b3l0UlZlTHgxLWdJS1pYSjdlYXZjZDFiRlN4X3ZSdEFMc0lmcVJ6RUZWYnV6QjloSFg4UGx4ejdwbE9XeEZkNk9rTV80SjhFVFpHTkF2bmtJSms3dmlZbmtHOHJucFl1SlFKOE9GVFpybEV4NDFG?oc=5",
     "date": "2026-12-17T10:52:30.000Z"
+   },
+   {
+    "id": "1n8hpmj",
+    "title": "Séance publique du 17 décembre 2026 (matin)",
+    "summary": "",
+    "source": "Direct Sénat",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3RpS1lZR19jRnhvWXJFRW91NHdJVndsYm4xQzZ2RkpVQU10TWNrY2d3T2FWVUhhTk5RME8za25laXFGZUJXd0JpRWtucXVCcEZteVUtYUdlRlF3ei0wOF9XZU4weVdFYWJQRFJoTXVISXBVOTFtcExaRklaSzQ1T1U4ZExJRG0zazNpLXBJWVR6SmpKdFNpZQ?oc=5",
+    "date": "2026-12-17T09:15:55.000Z"
    },
    {
     "id": "tt0axy",
@@ -2513,6 +2529,14 @@
     "source": "Hassan KOHEN",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT1JtMlBRYy1YTWNaLVZkaE9TSTRvcnZiTldFdldqZEwxNVdjVXo0RzVnbHVfX3l0Y1FJa0ZEVnRDT0VjbDJISktVTWU2T1lWNXM3R2Z5SWNJdzJTd2VMcjlyNFVRUHJaN0U3S2hKRHdTd1BuZkU3c0Fka253dFdabktWTGdfQWlwVlMwOWZCbXRaZ1VwSUNfX3BkODdzZkdxZE93NmNNcw?oc=5",
     "date": "2026-12-17T00:38:00.000Z"
+   },
+   {
+    "id": "1qa46tm",
+    "title": "Le Parlement met fin au « devoir conjugal » et inscrit dans le code civil que le mariage n’implique aucune obligation d’avoir des relations sexuelles",
+    "summary": "",
+    "source": "Le Monde.fr",
+    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNV0dtOHdyeUgzU3hSR3FCT29qbV9IQXZmbnRxT1paeXFJaWJDSjExUUtYYXVRa3dBRk11Z2M3OUlYNEdCaVlHTWwyMXpma3VnblpZR1ozODVOWmR4bk85bmx2eUlSU3NOVWw2empEak05aG1TTHo5SUttcXkzXzVvQ2dTQWtFalJ2V21RVkRRSExObHU1YmdJbGNfWElRbnUzR3JtaWd1NkFVTklVRGVuTUFzQjZJWFFkTDlLVkNpVEpDYkhwUXkwdXpXN1pmRVNCNkV0Z3BUVERQLU1NRm8zQ3ZneURuRjBNTjhBT2JlTlBNRjM4ZHM2SUdKZFAxX013OW8yN09GOWFDZEtSMmNWMnhNT2xoYjFjc1dBOWxkWlV6UGJLd3c2bEhwN2RnUmRnd2d5QlVLZ3o4OW9SMXc?oc=5",
+    "date": "2026-12-17T00:32:09.000Z"
    },
    {
     "id": "1s9cuv6",
@@ -2625,14 +2649,6 @@
     "source": "Gabonactu.com",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTkhJUkZVTGswc01pdEZ1d3Z2RllBRFBMeDFNcWIxTjJKUUZpbGhTcWtxR2hOZUdjZHVNdTVxWTkxa0hONkZ3cXJjWHBaVFZGR1JpMHYxNndqX3UyYmhQcEtxOGhxMU5tZ1ZhTFlKSWM5bm83TFgwWkMtWjFGeElfUWdyeUR0d25VNnJaY2ZJTFRNR0Q5emJNTk1GQXNJa2FRM2VHTm9KTV95Zw?oc=5",
     "date": "2026-12-16T08:01:35.000Z"
-   },
-   {
-    "id": "2fpvmo",
-    "title": "Gabon : Communiqué final du Conseil des ministres du 15 décembre 2026",
-    "summary": "",
-    "source": "Gabon Media Time",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDA0TDlpb1lmek1qUE51NVZveDA1S2ZJNG9iUVFoN1FzclVpd1pRMFFqMng5MXhQRUxsSlZjX0w3aUxiY01xQnhYVnRFM3hyQlFRVlkzQXBFVUlfQi1QcnBrTUhIakhqZDcyaWtMVkFKNjEzMWIzZTdRV0JJZkJQdDNwMndlWTBGNzVvM2kxWlI3UFlsNVZpR19aWQ?oc=5",
-    "date": "2026-12-16T05:51:42.000Z"
    }
   ],
   "archeo": [
@@ -2709,14 +2725,6 @@
     "source": "Charente Libre",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYmRiTGhLZ3djbUw3aElZVVNoMmJWcXZHM0VJa0NMSmI5NDV5Y2p1WXdsOXl1b09hTWEzY0p2eTVRS3pQVVdfbU0wb0k4YkUwLW9jRWRBOXlLVWRrZFNRYnBoZGJjMFFDSS1rc0pKcFZZNTl5azNUYVFha01xN3VhS2djakcxOGF0Qlo1cHRVV211aHZDalludTNiMlIxTS1mcjBjYzZ3WXdVOGc1UHgwclZHS3QwWmpuTEpKb1VJa3RVV210MlpFYVBHbjFVNm5WWFZTSExKWUd4YTNHMFJuc3lPLWhJQQ?oc=5",
     "date": "2026-12-17T17:43:51.000Z"
-   },
-   {
-    "id": "p3g15q",
-    "title": "Saint-Donat-sur-l’Herbasse. Patrimoine Herbasse ouvre son exposition sur les fêtes",
-    "summary": "",
-    "source": "Le Dauphiné Libéré",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORVBiaFg1cWFpMTI2YzNrQXNaWFNOcWt4NnhDcmU3SjlDclRMVzBCVUg1XzI2aVMwQVNQNnZuNzVReENqQ2pCSjRuWkpMd3ZKb1pXRWxlcXRlMkpWZHdBc1doczA5NnpRZGM2cFNmb1A3cU1NR1AtQTNmU0xfWGIxNHh3LUxBTGRLYTBvUFdrZkY4VWV0T1JMRk56Z3lrd2VhVW5PQXg3b0R2MHZ6?oc=5",
-    "date": "2026-12-17T17:17:40.000Z"
    },
    {
     "id": "1us8dew",
@@ -2837,6 +2845,14 @@
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbFkyWl9fdmdSeTNJbnM3RXZzaTRxLXdNR2ZTbXhrVk1XSV94Y05kMEh5LU9ROWxiUTVfY01lSWVhNDltTDZiMC10Qi03bWtQYWE1YnpZaWhwTkozbG9yVXhzbk5pUExPSHJXZmg0WGl1U1hTeS1scklrLTVUSGZjMEMyMEJDbW9tMXc?oc=5",
     "date": "2026-12-17T04:34:37.000Z"
+   },
+   {
+    "id": "p3g15q",
+    "title": "Saint-Donat-sur-l’Herbasse. Patrimoine Herbasse ouvre son exposition sur les fêtes",
+    "summary": "",
+    "source": "Le Dauphiné Libéré",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORVBiaFg1cWFpMTI2YzNrQXNaWFNOcWt4NnhDcmU3SjlDclRMVzBCVUg1XzI2aVMwQVNQNnZuNzVReENqQ2pCSjRuWkpMd3ZKb1pXRWxlcXRlMkpWZHdBc1doczA5NnpRZGM2cFNmb1A3cU1NR1AtQTNmU0xfWGIxNHh3LUxBTGRLYTBvUFdrZkY4VWV0T1JMRk56Z3lrd2VhVW5PQXg3b0R2MHZ6?oc=5",
+    "date": "2026-12-17T00:32:53.000Z"
    },
    {
     "id": "1f31zax",
