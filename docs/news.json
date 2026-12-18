@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:50:45.331Z",
+ "updated": "2026-12-18T18:52:54.060Z",
  "themes": {
   "objets": [
    {
@@ -481,6 +481,14 @@
   ],
   "series": [
    {
+    "id": "7xb1dj",
+    "title": "Nintendo annonce un « Direct » consacré au film The Legend of Zelda, avec un premier aperçu d’Hyrule en prises de vues réelles",
+    "summary": "",
+    "source": "IGN France",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSktNZWhyOVN1a2dZVGpwLWc2VFpQVWUwQ0YzREJNSnlYWEE2VGtjV2R6NmhXNWlmLThBVlppb0JucThSTEROUFpxTFc1Wk1TMUxaUTAySUt6NEJieG5vUUMtU2xZRDNURERjV2QtaWNla0tneG12RHJxNVRHX1RYZXA0MHZLUV84dHpaU0dFMU4wOExWNGtoTUhSUExuV2pxaGllSnRXa1JLOS1MakJhUkFQb25ITFl4VDNUX2pSVVVTdTFQZ2dlRHhjaW1zSlpOTUZSZjZOTzNXeGMyeU5CZzBEQUVybml0WVA2SEFpeF81QTlYS1E?oc=5",
+    "date": "2026-12-18T15:23:07.000Z"
+   },
+   {
     "id": "1eqf5za",
     "title": "Chélanie Beaudin-Quintin",
     "summary": "",
@@ -643,6 +651,22 @@
   ],
   "science": [
    {
+    "id": "79fqpa",
+    "title": "Pour aider les projets de recherche des étudiants à aller au-delà des récompenses.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWjlnNG1KZlBzLXBkenBlV1czeHgyR285dUNMbGM5RkMxRmlwSGswRTRwYlkyRnpFM0JsNnZtWXRoODBnMXl1eVhFWWNPd3pIak94YjZ1c0VoSzk4d2FDMmVMZzk2VXpoZzNaWERZdnBUTVhkT0VzUmFDc04wZDhiVGVjcnpXSXBQU1dPZXBPTG5qTEhpb1hZ?oc=5",
+    "date": "2026-12-18T16:41:57.000Z"
+   },
+   {
+    "id": "hik6zh",
+    "title": "La plus vieille oreille de la planète aurait 270 millions d'années : les paléontologues ont passé un crâne fossile au scanner qui réécrit l'histoire de l'audition sur Terre",
+    "summary": "",
+    "source": "Science et vie",
+    "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPcVhIRHNZQ0gwWThlMUo2RVF6cm5DZVZqcUhwdDlBMGJKNlBKSHFmTXE3REstT0NJX2xENDhMWmhtQW1FVk5oRkxoU3Nmd0dUSlAwU0U0NzVRVnNDVGtGeGloN2w4MWxHNU91QVFqbGtzQXpDUTNKOG9XUFc2a2s4WFo5NUZEQ2JkY1BDY1NyR3RnUGpIV3ZVNGJreVNVRThDbHVEcXY5UWNGWTlTVEhpM3F4TzRnSWtDNlBiZVhEMDUwNTlGeU1PWXZrSWlEckhNNkNvN0FCalMyX1FQNmJzUy1qRnBsRG5kSm5FazRzVEtMRVZ4N0Ywa21URW94TmhKOVJQSGxxVWRmcEl2MDRFYk95R3Y4MS1fZHRSQjk2cUlvOFd5SVFDVFpRVXhOdFVadjFjRldkUVF5RTBGczVpa09rNFYxRThtUC1aXzN3?oc=5",
+    "date": "2026-12-18T12:00:48.000Z"
+   },
+   {
     "id": "1nbnbru",
     "title": "En 2018, un photographe amateur a posté des images de mille-pattes sur Twitter : des biologistes étaient stupéfaits de sa découverte",
     "summary": "",
@@ -745,6 +769,14 @@
     "source": "KarloBag.eu",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMWlFZFFuaXFKSXloLXBKSGdHR2ZOTlZhYVkzZGtjZm9Lb3JwMWRUYUVlUTI2X09CXzgtQTQ2dEl4eFlBVzdEZllKUkZXYlZuWV9TUW1MZ3Z3cVFfaUdGRVgyZEpmcjlPTkVtRzB6c1k4Zll4OFJfNC11VXJPZGlUcGtzMThXUzd3T01pQUpPUFo5dTFmSl9XUE1raFJWM0E0MTl2RXpHZmtzUWo0R0Q1REhZekRHeHF2Ymk4UTBNaw?oc=5",
     "date": "2026-12-17T05:08:59.000Z"
+   },
+   {
+    "id": "pysznf",
+    "title": "Un alpiniste est tombé dans une crevasse en 1963 - il vient à peine de retrouver son sac à dos et son équipement 63 ans plus tard",
+    "summary": "",
+    "source": "Science et vie",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOU2dxTnJvMFZMZjZUSWJkam5FVURDMTVDd0lKUGZwNXMxdGhiMU9GSmYzWEZJY0dvNlVZdXBmanBselk4NTloUXpaME5SR2wta29DTjhDd21MUTZBSjdxTFVpQ1Y1c09XWHdudVBGVkFQcmhsRzBWMGZZU21BVksyWXpzVFdndlJjYW5IVXNjTmUzcVVFb01xeU03YXd6RF9DUkMyZC1xS0RjMUhxWE9FT3g3QmFXX2t4dnNvdlpGal9pR3hwN3lnM21mdUxvQmRMU1N2SDk5UDBuWm1uRWh4TS0ycFFOUVdpUkJnN19HZlpkYUNfTkZsWXNuYjFibjZiSEJRbm5aeTNXLUp6a3lURjRjQ29jQjQ5Z0pB?oc=5",
+    "date": "2026-12-17T05:00:21.000Z"
    },
    {
     "id": "141r7ee",
@@ -937,30 +969,6 @@
     "source": "Mer et Marine",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0RMNklYcUdaZDlzX3ZlSVluUUJzam11aW1HQlpPUmVpU1JTLTdlbUt6Nk9aTWZxMTdlZFQzZS0zSkRsVFZZXzVnT0RuQU55MUZtMkNTNzhvdnFhQkNZN0pJOFBfZ0F4TkRsSU8zMkR2MENlRWZRdXZWdHJiQU53QnMyN3JHaXFLUUptQnM2Y2VjYVdhS0R1eVRZVnl4NUc1cDN0M25TWXo1b1ZWekFpVFlhc29rOFRpODVBTGxUM0psMUxTYkpwZXZJQmJhenhwcVE?oc=5",
     "date": "2026-12-15T07:59:00.000Z"
-   },
-   {
-    "id": "4bova1",
-    "title": "Une bouteille en papier garde l’eau 28 jours. Le secret de son revêtement",
-    "summary": "",
-    "source": "Unidivers",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MUVN2RVo0RVVzWTNYTmhaNWdUZVBWdFZ3TkM4SWJUaEpLUktCNk9pRV9kaDVaWFpRMjd4NkNEUkNVZFFOUVdyVFMwMER6aHNuWGVMXzVlaEhUeWlGSFVySkxiQ0IzeTR5?oc=5",
-    "date": "2026-12-15T07:39:45.000Z"
-   },
-   {
-    "id": "gus1mo",
-    "title": "Finaliser la réglementation afin que le Fonds de promotion des talents de Ca Mau puisse devenir opérationnel prochainement.",
-    "summary": "",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeEhnWkw3OVlWZTZtWWEzYnlrZnZyMGJBYWs1NTR0RkdKWWh2TTRFcUh1U2ZjNzI2S2hVWGNNajJXMHdacDV4ZzdQZG1kakl4bjBFTFJvcjd5YjRFRDNxQllQdTl2ZFBTVDd3ekprR01jUWF6dlBLbjZhMldFT3pfTk5LU2haN0hZUHJrMDIzcjZhQlFIakIzcFFrejU?oc=5",
-    "date": "2026-12-15T07:07:41.000Z"
-   },
-   {
-    "id": "a2hju7",
-    "title": "OpenPhysics-Bench : Les agents AI s'attaquent aux problèmes ouverts 50 en physique",
-    "summary": "",
-    "source": "blockchain.news",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1SC1jZHJvdkVLZkc5UTdYT3VLU2FEUlZXZ1o0d1owSUprdm9TOUlhZGlGWEJoakRmVF94WllrSVFZM0MyMGQ3OURMRG9uUkxZZi1zdEh3SVVMc1dURmpGclg3SUVLVXhka2U2M09ibTNQd2FLdkI1WWNqQmk?oc=5",
-    "date": "2026-12-15T07:03:37.000Z"
    }
   ],
   "quant": [
@@ -1677,6 +1685,14 @@
     "date": "2026-12-16T17:46:49.000Z"
    },
    {
+    "id": "15tw6ln",
+    "title": "L'engagement pour la biodiversité de Simiane-Collongue salué lors d'un colloque national à Marseille",
+    "summary": "",
+    "source": "La Provence",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQd2wxeTBjTG1SZml4QzhRUEdJamtWVjRmRGNDX0RrZHNYLU1HWC1aUTdheU5LTGhhWVVha2FMUTJaYkZBVkpYT0hfMnJhWjNLMGZ6NnV0RnR5eXgxc2ptZ3A2RkhWRTRUajFxeWpSTUxGSlE5d0pIT3NMd1RhdnkxUjZXM3BFVV91SS1McXVqMzctUFZ5NGJBRUx0OThEWmtNcU8za3R0MThTYVk2Y0pWazBxZnE4ekp4TDRTRFdETGMyU3VKLXBoOWRYNWxwc2xlVG5leWJBc3c3Zl9zREtoS0toaXBBWG5TUi0xd3FUdXRQc01WZk1vbkM2WEhrS3Rs?oc=5",
+    "date": "2026-12-15T07:10:00.000Z"
+   },
+   {
     "id": "1iqzcvh",
     "title": "L'écologie en action",
     "summary": "",
@@ -1823,11 +1839,11 @@
     "date": "2026-12-18T06:55:00.000Z"
    },
    {
-    "id": "1t9c9kv",
+    "id": "1u37q4l",
     "title": "Novo Nordisk obtient l’autorisation de la FDA pour son traitement de nouvelle génération contre l’obésité, Cagrisema",
     "summary": "",
-    "source": "Zonebourse",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNS3BWZFkyUFYzUXVNWENhaHp0UlZibmptNFM3X0pnWEN5U1g1WU5YNjV1NzgyVW1Tcm9PbU9iRDZYUUV6RVBuTnNzRWE0V1VMYW9QdlRJR0h3M2VKUWN4N0R4SlhkMDY0NkktbW1NUWRvaHEwNWJDaHBtdnhTdklpY1pwZnVTSTQwa3JUSU94VTlNZGN5SldCbTUyb2gwM0JkYThOOGZ4SmRreThLWFhsWWF0dEo0UFE1dUF6UzU4X2xBNHhBSEtjQmhJaVAzQWdvQVpZNVVST2U5UzhXN2lLMEltX2otaV9vZDNqalNOcUp4dw?oc=5",
+    "source": "Zonebourse Suisse",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVXJHdW80RXZaZGxkWHpuRlQtaGJTcHo3VDYtaS13MzZsYzZvNVhrX1lCbm5UX29GOEt3LU5DMm83dUFXZEk4MXo2X2d3U0hwa0F0N1M5OHZYTjZnUDh2QzBIVV9LWjk2VEI1NjVCT1FxV2pjTmVySmxsUUN0Yzlkbkg3T2M1Y1FGWVEwLXJDdTg0dzZYcEZUYjdGTHRFZW1XT1hGQy1LRnI2TnExMDE3eUJaQV8waGRLX1BiU0NYdnZOZWtFbjhURnQ5ckRzd2hvTGp1RlRTRERqRDZ0dU9acTNtaVo0b2RXajhvaFlFOE0?oc=5",
     "date": "2026-12-18T05:16:12.000Z"
    },
    {
@@ -2371,6 +2387,22 @@
   ],
   "lois": [
    {
+    "id": "1u0tl66",
+    "title": "Projet de loi sur la protection des enfants : « L'État multiplie les exigences », fustigent les Départements",
+    "summary": "",
+    "source": "Enfance & Jeunesse Infos",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdFU3OGtCdzJWUXl0M0h6RWt1Z3ptNGUyWkdCYVRZbTVTalQzVjJlamNTNFU4SmJ3d2Z5bUZRM2NtcUp0a042cWd5ZVFRV0JXMDQxNTBhRnY0clpobDBaNW9PZGtqNmVEdXdva0FxVXRlcUw5VW5sVmgxNURBX1Itb1FIb1I3dm9OMTFWRUhjNmZLdFFIa0RUOVd1NExLQUY4bjRpVHE1S1BTaG9PSXh3V0Q5RHlzSXJrVE1NMHZWVHhfQ0tzV0Iwa0dSdWliVGJ2T2Zr?oc=5",
+    "date": "2026-12-18T15:53:05.000Z"
+   },
+   {
+    "id": "1d3ob6s",
+    "title": "Les républicains de l’Ohio adoptent un projet de loi protégeant les parents qui rejettent leurs enfants trans",
+    "summary": "",
+    "source": "Gayvox",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOamV4RGd4dE1SWkJVTFo2blJGeFZCY0pRMUpYMWxNUUtpWGFVeUs5eWExWVBKVENkOTBhQUtWV0xPTW5NRzMxZ0I0Nk11VTlJYWpQaDZCeXZoUDFlTDE3ZFJyVUxGS3VXbnNWUURQTlA3S2luOFdQRmM2c3E2TFBPcUxCY1Fhd1JwakJlaGVuSkJKc044R3luTHN0VjM4Y0JlVGZSN2F5YUM0SHBLY2h5MmY0UzFVcUpLR3p6SktrRVo1UDRkMUE1M2tn?oc=5",
+    "date": "2026-12-18T14:31:45.000Z"
+   },
+   {
     "id": "1n5iwvd",
     "title": "Ce que va changer la loi sur la protection de l'enfance, définitivement adoptée par le Parlement",
     "summary": "",
@@ -2379,20 +2411,20 @@
     "date": "2026-12-18T12:02:00.000Z"
    },
    {
+    "id": "swi5pf",
+    "title": "Protection de l'enfance : le Parlement adopte définitivement l'imprescriptibilité des crimes sexuels sur mineurs",
+    "summary": "",
+    "source": "Epoch Times",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDJ2TG83eXZKQVZoMDVmQXhoQmJFeEM0OHgyOEJJU2xpNXpxN0c5MmJnNUNwVDM0N3lncVQ5UjVCZjZEN1F6ZS1LMklPOEZNdTB4SzZKMWNUOFhwdHRaQnZ0UlF0bmN1V0VDaXpDODVxQ1pETnpZX2hKdnZBSVFqQnd1V3VXZG42NFZyMS1zTzVEa2RYLXloTjBfR3ZReHd3MnhFVUppcVhiQU5TeGMtcm5lZkxucHJSMGVTTVhQNWsxcVlRb3lPQ3FOeWJUUmZJYzZQYVVNSno3ZS12NzRwbQ?oc=5",
+    "date": "2026-12-18T09:10:35.000Z"
+   },
+   {
     "id": "2whkri",
     "title": "Protection des enfants : le projet de loi définitivement adopté",
     "summary": "",
     "source": "Éditions WEKA",
     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQeUhNNF9nTGp5Z251SmlkUHZBWVA5SWJqWUt0M19MOEs3a3c2UFNIZUFlaTlzMkEwcnJfQjVPcHRaZE9fVTdjMFRJZGl6YkpxM05GdEpPMVd4R2l2eTM1WVV5UnU4S0hvTUxZMWVORU80VDhMT2JwVEFZNGNGX1M3UjRiYUVFTDN4WnJfOFRUWDNZQ2dIR2trTldZOWhsUFFwVWVlbkhtblZ4SXluZUhRcFhHS1Jfc0JnVWF6ZVZTZFRrV2ZuQVVwRDBGaFIzTjRLU0U3THBOWl9Mc214Tm1kR004SlVZRVZFODVRSTIwT3FUNmVob04zRmQtNkVpQ1dIRGVGUTBLT3RQS3RaWVlIRllWQm54NXJBTVA1TG51ckZSRjVR?oc=5",
-    "date": "2026-12-18T10:41:00.000Z"
-   },
-   {
-    "id": "swi5pf",
-    "title": "Protection de l'enfance : le Parlement adopte définitivement l'imprescriptibilité des crimes sexuels sur mineurs",
-    "summary": "",
-    "source": "www.epochtimes.fr",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDJ2TG83eXZKQVZoMDVmQXhoQmJFeEM0OHgyOEJJU2xpNXpxN0c5MmJnNUNwVDM0N3lncVQ5UjVCZjZEN1F6ZS1LMklPOEZNdTB4SzZKMWNUOFhwdHRaQnZ0UlF0bmN1V0VDaXpDODVxQ1pETnpZX2hKdnZBSVFqQnd1V3VXZG42NFZyMS1zTzVEa2RYLXloTjBfR3ZReHd3MnhFVUppcVhiQU5TeGMtcm5lZkxucHJSMGVTTVhQNWsxcVlRb3lPQ3FOeWJUUmZJYzZQYVVNSno3ZS12NzRwbQ?oc=5",
-    "date": "2026-12-18T08:12:40.000Z"
+    "date": "2026-12-18T08:50:01.000Z"
    },
    {
     "id": "er4z7g",
@@ -2673,22 +2705,6 @@
     "source": "Hassan KOHEN",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHJ6cU1JN1Ayek9xbFB1WnNWNDBtR3A5eEE5dzdoRnVIYXBDOUs2RTZqdnZqNFRzQUl6VVJYTlhMVVV5bG1KSVBaZHFzUGRLNkw4YTF0Q3V1djV2bEhOV1lHcTl3Mjc1d3Z3U3VPaDN2VURCR00wLVMyVEFpTUllSkVwRkw1M0l0ajVmWU02cFY4ZnBEenVJ?oc=5",
     "date": "2026-12-16T20:47:00.000Z"
-   },
-   {
-    "id": "44867x",
-    "title": "Le détail de la loi sur la politique nationale d'adaptation au changement climatique et les mécanismes d'assurance",
-    "summary": "",
-    "source": "AEF info",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX05Xa0JoSHFWSGlNVWEwZ3Y3dktqS2pRbTVDSUY1ZGlScXRGNXhEcTk4QloxTUFwS29LWDMyQWNldzNFQ1dSalUyNzFQYi0ydkw2VWVrZ2RkcUxsc3VidnVLbXRYYU53TGZkV2VwR1dzMTJvc3pQVDZ0ZlgwdUxhQjNycHJNR1F0TXduRFU4MGpiN1JoQlJycEdTMVJsMkZNclhOWDgyNHFqQUc0NDhiWldzcnJhdnZhaFpKUjFablBHamd4V01WYmxIU2VEYkVsd2R6akxqYTFRbnA2R2NLMFVxUnc?oc=5",
-    "date": "2026-12-16T17:38:00.000Z"
-   },
-   {
-    "id": "1f5xokt",
-    "title": "La commission des affaires sociales adopte la proposition de loi visant à reconnaître l'approche \"Une seule santé\"",
-    "summary": "",
-    "source": "AEF info",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdkxmX3hmTDAweThLbl9Razd0aFhBbGxhRExiZlExZXJVTUVjZzJXXzNhblV1RXYwbVk4a3JyVzVSbUFvaUtSQUphZExBb1Myc2hSbXpjQWZMTW85bXp0RGVVeTN0cHpEbGZ2ZlhiMU9tWGdvaDRkbHREZGNiN3FLTnlMLWhIWTRtcjNVeGtrel9tbXNoN3B4RXBEX0dYVEVNUnN0UlFrVVJ1WnJGZ1RCek5teWtKUEltVlc0MjRwcXE0LTBBMWdtRWltdmMtb3JkREFjdXoteGlRX0FaN1hPMmNxZw?oc=5",
-    "date": "2026-12-16T16:19:00.000Z"
    }
   ],
   "archeo": [
@@ -2758,6 +2774,30 @@
    }
   ],
   "art": [
+   {
+    "id": "1dn78de",
+    "title": "À 4.000 mètres d’altitude, la « Chapelle Sixtine des Andes » retrouve ses fidèles",
+    "summary": "",
+    "source": "Aleteia",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlVBM3lBc0pZWW41X2c0RWtFSWN0WmlWaVBmRG9FZ25rMFhIZktXOGlZM2p2Wl80aTI5NFkxYkVfbEtiMGJERkZGTVRqNHQ1d2JnWnJKaHhXcHFROHRXcTdOMTdfOXpyTHJQV3FHVmxUbzFWQUpINWhnNVRCV29UR2V2U0NGLUlkV09PUUJZMkcwU1ZsU0pfNDlnZlYyTWZ1VzZ3R1M5ZWhxTzNiRU1N?oc=5",
+    "date": "2026-12-18T16:29:39.000Z"
+   },
+   {
+    "id": "y22qvu",
+    "title": "Un ticket à gratter finance la restauration du patrimoine en péril dans les Hauts-de-France à hauteur de 855 000 €",
+    "summary": "",
+    "source": "France 3 Régions",
+    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPMWVvem9rTk5uQ1RPWGloVUMtTHo0NER5Z1lRSUtrbHlxWGNyV2RicElqT2ZXeW1TaFhLOV85SkxaVVhiMXdxQXc1dzdQNFJUbTNyZDZPTlV0bWhEU2FPRFJQd084em5yRGxLVVBTaGUzeUoxVDJ1Y3NJT1V1MkNZWURBeFhFU2dLVndEMnMtcUxYaUtvWUY2Ynd1MFFiVlVCVks1YzBYTUU5elFjY3h4YTM2UnA2TWZFZWRadk1melNwX25taU5RT1hIdlNoRnFSRWVZLWc5WndUY1ZFWWJKblVwNHptS0otWmVuUjQteGhrV3RFcEtJeGpCOVZieTJfNk1qaDM3cWE0Nmh5WUlTWkNKNlQ3S0pkcWtGVmo2Zmg3QQ?oc=5",
+    "date": "2026-12-18T16:00:06.000Z"
+   },
+   {
+    "id": "17pzfib",
+    "title": "Bourges. La Fondation du patrimoine lance une collecte pour restaurer les toitures du palais Jacques Cœur",
+    "summary": "",
+    "source": "echoduberry.fr",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQkI4ZXFScGFLZEcwWUU0eTNDOFRMS1hlVTFDb3MtSjVZX0lHNUdIVUd0aEdoMUZIak5JeTJKd3VHbUlybmpJbXBKZ0tQbGNrRG40SUxmVmYwc3F2SE9VWmVtVEdIRkVvVnVqb0ZnU3loREdsMmMxcVNlZ0pRaUFhVFVMS0lJcFJZbDhUaDY3SVloNzBJMjFZSjZHSzRuZ2dIY3lzSHV5c2VDTTJnaDFtN3Y1NTZ3YWt0N1JKUEZIdnhQMjlabHFEQkxLb1Z5X3dFb3dTRlNGckdsckEwU0NCLTJB?oc=5",
+    "date": "2026-12-18T15:50:00.000Z"
+   },
    {
     "id": "1pmkohv",
     "title": "\"Hanoï 1946 - La promesse du retour\" : Recréer l'épopée de 60 jours et nuits de combats pour défendre la capitale.",
@@ -3053,33 +3093,17 @@
     "source": "lavoiedalgerie.dz",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOW9PZlVoaUxIa1IwT1EtWU1KNThoQ2dpX2xmUFVldU12YlpvdEhaZXVhNlpkQzhSX3hSVGlJMmFBR3BFTWI0dnZpcm9yUkJVTlBTZnh1WmRoUnVkbGNMc25FSURuTUlQY09TVnlZcm93cVJEUkZsNXhFNXN0X1diYktNSUsycmtaSHRXQTh2dGlyN25IWm02b0J5eE52aXhhejlCVDdNT01SWTRiNGFmNWtaZjJTQUIzOVRVTllGOS00S05qZ3dONVU0MGg1RWM4bUd1ajY5RGZCOHlINW1ZU1d3?oc=5",
     "date": "2026-12-14T00:01:00.000Z"
-   },
-   {
-    "id": "k5h6zj",
-    "title": "Xures. Patrimoine religieux : les travaux de restauration achevés et bénis par l’évêque",
-    "summary": "",
-    "source": "L'Est Républicain",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZFJ1M1RoMEtRT0xlRTJ5Z3Fwa0hyNHBPbkY1QVVoQ0dxYmFlQzlCcEM1TG1hc3gzWFpWQzZ6SERSaHZkVU55WEplcjdrczFnekFxRXZReWtHbnVSSUNfS0JEWXM1Ni1aM1lTXzc0ZV9MZWlJbVhDUzJFdHhzT0N4Y1BGZmkwenZZVHd2RkQyR2x0dFlHTWtDX1BMVXlwd3czbkprNWlMeWVQZTZiQzdLcFpTdXZDcFRMM0I2d0xtLW1YMkphSFppOXV2ZzdjN3FR?oc=5",
-    "date": "2026-12-13T17:42:00.000Z"
-   },
-   {
-    "id": "175fvv8",
-    "title": "Exposition « L’Art déco à Casablanca » : un regard sur le patrimoine architectural de la métropole",
-    "summary": "",
-    "source": "Medi1 News",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42WEVlRGFNTXZKcW1zVmhMRXhvX0FTWlJhb3ZHM3p4NHAtOWlOc3FZNjBPdExKYmhhSXZKZXJpTUlvSTRPSU1pd19QTzFOcHV6OVBXNWsxSk40eFVP?oc=5",
-    "date": "2026-12-13T12:43:00.000Z"
-   },
-   {
-    "id": "156vb9f",
-    "title": "«Bouna pour la musique» : la 18e édition ouvre ses portes aux artistes de tout le pays",
-    "summary": "",
-    "source": "Algerie Patriotique",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOODZ4Yi1sM0lGRHFXbGVYTzVILU5jSDFUNlRwRlpyV0Q3ZXc2SlJpcUo4bU9fTTJ3MktEYjJVVVFWb1UxSS1nOXIxcGo1OVVuQmJGb3JLZl9uMFg5M1pMb2lGNDZaNzExaWgwcVFXaWJLaVlwV3JEekpWSDJ4aU1iWGk3MVdWU05wSmE0eks4SS1WVlpnQVRvTGdCUGdGQmpMeWxCNy0xcFhKb3ZhSFJrdzJHUm1ER2NjVGp2VGNMLVZoclU?oc=5",
-    "date": "2026-12-13T10:33:23.000Z"
    }
   ],
   "local": [
+   {
+    "id": "1l1zosb",
+    "title": "« La solidarité, la sobriété et le respect de l’environnement» : La coopérative Cheminâge veut donner du sens à l’habitat partagé",
+    "summary": "",
+    "source": "Ouest-France",
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPT0dOdjZFWkIzWk1WakxYTXNiclQ1Q2RoelBDbk5lYWhQUk1YSnlraE5yVk5hWVNRa3lMTzhWbXo4amFVNzFyV0FfZkRzWlBpdmtHVjhoT1ctbU1WZEp6MDhRc3dTTWF0c3VUQV9YajBmd0ozYlI1S3BSSHh5MVpzbUNYdzlhYUtvendraWRPZGVQaEFtT0RfTzlLSHhwLXpzMDR4VnNMRXU5VnVpLWF3SERya1A1VGI5cXhVaVdrZWJhUnlMU2M0V3htTVFkbm1MeXROLW1mRlpWdGJzQWRZbGdjSnRoYUk1ZzBDMEktbGRReVZHSXJUTTQ4WGU2d1c5TndlZVI1N19PUkk4TmFPWWo2aElIWjQzU1BSSWZXeTlJVlFSNDVPUTNpWEFSM1hzLXdyazV3?oc=5",
+    "date": "2026-12-18T14:24:33.000Z"
+   },
    {
     "id": "xd9v91",
     "title": "Autoconsommation collective Sud Energia veut créer une boucle d’énergie citoyenne à Millau",
@@ -3121,11 +3145,11 @@
     "date": "2026-12-17T06:36:59.000Z"
    },
    {
-    "id": "8jaqk5",
+    "id": "d2yo2j",
     "title": "Louvigné-de-Bais. Un geste solidaire des jeunes élus pour les Restos du cœur",
     "summary": "",
     "source": "maville.com",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQmVnQ0d1NlJ1Z0pRUWlEMG1aNHl1RTFLU1YxOFEzSkw0NjMxcmFzODNHcFFvYTVMbnFnVFhoYkE1VW9kN19zS3lnTkNwVTNGOWJzQzVHbDJVTkk5U3UxY1BCM0JSNmpfN2ZDYUQzZ2t2NUdyNjVBYWFDZkN1eWpEZ3BDcmhmWG1XT2NQdV9McVNVOExTOGVsYm5EZE9SVEZ4ZFNmOXZscExHSjhlZHlSMGljVDJET2ZCOEdDVGhEa21LSnZKUFVLYVNMTUhaQ1pIZ2F4XzFOSUNNUQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMkpHYkZVcXdhc2hPMEFPUlluTC1HM0wzcVdFSFRhOXpzUEpMcG1SRWhXazhzaUNiSVJGSlJYTEUweURzb190dGhZSV8wUl90UEtXZGdBVnpWVVdFNjF6QjltOUtUREhZSHhJVUQwY2I0ZWZiUnY4Y0psY0VjM1I1WHVPWmMtd1o0a1dVc2d6b3pTcnR4VElrMjFNMFYxV0NOcjNLXzNibHJpRUgyUUFQTEl1RHA3My1wVWk4T1FvSmNVTFowSjNqZWJPOTVXcF9feVlB?oc=5",
     "date": "2026-12-17T06:15:00.000Z"
    },
    {
@@ -3391,17 +3415,25 @@
     "source": "Zinfos974",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR3dIRHhPZWRmWE9HWVU5ZjJ2R0dTVS1CVlFKbUF3MlMwdkp6bFlud0tRdk5pV0xYM3lIRU91SmVmb3pjLVdIV2NXbGpVRGpIZzZlRHJ2bDljVmtBZzlnRGFXRXZZQ0F2VFJRd3RMNWhKVGNBdUNnVWJ5enB1R3V6WUtPZ3dhWTYtSnJfY0tMNkVTQlM0cXg4Q3FsdFdzbV8zeTd2LW9WXzVYZERsTlVfZnRfc0lwamljNVFn?oc=5",
     "date": "2026-12-10T14:02:00.000Z"
-   },
-   {
-    "id": "1v5qm97",
-    "title": "Après dix ans, les planteurs de haies de Boursay toujours aussi motivés",
-    "summary": "",
-    "source": "lanouvellerepublique.fr",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN2w0bi0zOVVHR1o4ZFNRV2dEMVl6LVNheUQxTUVhR21meElBUGR2b2ptZnJ1MEZ1MXExN1dsVHJ0UjJnVHdqcTJiQzEwTFRqWUszcU5zN2NpVXhOUXlzRHdUZV9qazhtSUlfSUlISzVsV0dRSmRWcG92V1JOUzNyMktrTWtqQ2VBUzRBbkJjZV9pMG1XVnBYY0dxelBRYjNUNHljRkdlUG03ckFhTmpObzI3MUxwTHBXdkdQSTRlZHhGcXRmVE81aURJcm5XQk41dTdWVG1QeTNHY01BOHB3?oc=5",
-    "date": "2026-12-10T13:53:04.000Z"
    }
   ],
   "insolite": [
+   {
+    "id": "4ar4ut",
+    "title": "Déguisée en Père Noël, elle se fait flasher : sa fausse barbe lui coûte cher",
+    "summary": "",
+    "source": "Radio SCOOP",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd2U1eU9HajlQN2pnNE9Vb3R2Ty0wdHVUWFBvcGdsSW56VzZrckdYNGdMUU1yU2JaU1FDaUYwb2xQYURmMk9VSW4xRGtYR0RzY2ZvNWdYcUVWOXh5dTZiSjNlRmliZDd2YVZFVXFhc2hkdmRnTTMtcDB5azFhbEZiOWt3eEZCbHc5TkVCWE05SmdZblExcGRXcTl6OUFaZHc3M0g5SGNoZTN5NzlPVW5oSEpjeWw?oc=5",
+    "date": "2026-12-18T15:40:00.000Z"
+   },
+   {
+    "id": "1kngu4c",
+    "title": "\"On n’a toujours pas reçu l’affiche\" : alors ce cinéma français confectionne un dessin hilarant à la place, le chef-d’œuvre fait le tour de la planète sur les réseaux",
+    "summary": "",
+    "source": "Centre Presse Aveyron",
+    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPOHBGeTBBQVhCOUZkenJidkM4M2dlS294OS1kM01GdXphc0Y0Q29ERHlLckZTVFdlVUp1cS1US1dEUklsSmFEYllwclFvN2diVGFVeFhaaFBQMThFRGJJNEFPeW82WUw2TlJYV1RkckRjdmVnZ2RUaTZMeDF1dkFXaHl0WE1Ga01UYmFuU1p1MllIZTdBTGt4ak5XYk1yb0lQSl9tVmktczZCeUdzWEFma2piMEFkbHlFRy1oLUxKcE1MOFVwbWtOUzE2VVRwRVlwbkRIWEEwRWxNd0QtSzVjNFk4VkhyOVo4Z0J0NVdqaG5aNnFOVnp1U3o4c0x2UENoa2xmWWJBYmhsN2pEQzM1TmEyRVh0ejJ4U0hYaWFxVTFSU1Z3cEVOOEdIb3gtYUU?oc=5",
+    "date": "2026-12-18T14:08:00.000Z"
+   },
    {
     "id": "16c6y72",
     "title": "Il ne voulait plus marcher dans les bois : à Foix, un sanglier s’offre une balade insolite sur les toits, la scène filmée par des témoins",
