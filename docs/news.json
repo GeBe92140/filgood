@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:52:54.060Z",
+ "updated": "2026-12-18T22:46:26.880Z",
  "themes": {
   "objets": [
    {
@@ -124,6 +124,22 @@
    }
   ],
   "rech": [
+   {
+    "id": "fa55tc",
+    "title": "Deux chercheurs modifient le fonctionnement de Linux et parviennent à accélérer jusqu'à 11 fois le lancement de logiciels sans changer de matériel",
+    "summary": "",
+    "source": "Les Numériques",
+    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNMHFrRkcyVnRWb1NlM0lQN0VIZFdvdkxHVjRmZnV3cnB1VTNSS3RpUXdRcDMtOHlCQ0NqTnNUa3c4ZllhZGIxbUd3bUNLcG15eWJDalRacE1ROTFuQzQxbElCQW15ek9KU2xrVUg0TVBtaUZDV2VMTHg3WXpwRG8zeEpvdjdZSGNPZThzUHUyQmJndG16RkozOHg3dXQ5YzZQMnEzNEstOVFjWXpFSzlNelNkTzZRNllBYmdkWTRFMTM0VC1LbmFJdVZTTmVuZFBBdVhycDRFaEV5N3l3R2wzTHZ0enBDaC1YZ19UamFmY1oxLVVmaFRXMHk2VkZWZmFTTUIyMXBIbU1wWmFBalp0SklkRHdOeDJONTFlZ1RvUHc1bHJEVTdRV2dUYTJKWFZVVmpqTQ?oc=5",
+    "date": "2026-12-18T19:00:00.000Z"
+   },
+   {
+    "id": "rxw17h",
+    "title": "Lancement d'une plateforme en ligne pour visiter les expositions du musée de Hanoï.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXQ1OTJ4SVJIWlNQWDFjV2c2SUIzXzZoVFZ1cE5YVXYzQXA1MzdTWno1aDRHTlphTW9rQjdqV2lLWWNiY29ySG1SY2FsTGp2dkpCSUlWN1VrdFRzZGk5XzdlYzVFczJFcDA1UmNuMms0TEI3SzR2dHZXV0Jwb2dQdlZ5WV92cFUzY003cWN2NlI5dw?oc=5",
+    "date": "2026-12-18T16:49:36.000Z"
+   },
    {
     "id": "1dump6a",
     "title": "Bénin : 654 millions $ pour faire du numérique un moteur de croissance",
@@ -427,22 +443,6 @@
     "source": "وكالة سبأ",
     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9STHd5NzE4bU5xazliYW5fM2ktMEt3aUlWUkwyeXpkTFZxbnhQNHFIeFRmMkxLT1gxdlVGbEREQ2RwTlpHMVZPWGRVbzFBTFE?oc=5",
     "date": "2026-12-14T06:09:55.000Z"
-   },
-   {
-    "id": "1l4fzd",
-    "title": "Ouvrir la voie aux startups pour conquérir le marché mondial.",
-    "summary": "",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTy1EbU9kM01VUHRuSmRKQXVKTEhqcXBVVHpFYW5rNVJyazA3U25yeHlrcXJpMUNLNTNoTnBvOWNXZGd3LUFhSlNyZVVmdkVUR09XNm45TzlXSUtCT0VNYUhUcFVlbVJ0XzlweVJpRTJTZUROeDZMSHpSLVhRX09fZTA4YWRiaUphUWRDZ1FUdXBPSEphOFZXX2hn?oc=5",
-    "date": "2026-12-14T04:21:17.000Z"
-   },
-   {
-    "id": "1j02olu",
-    "title": "CEDEAO : Birame Diop prête serment à Abuja et fait du lancement de l’Eco en 2027 sa première priorité",
-    "summary": "",
-    "source": "Socialnetlink",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTk5VHBPdDRodWJpWHNYVV9PNDF3cnNtVDdtQWt3WlM1NGxzb0pDb3BhTTA3WTc4VENnUjJhRWUwSzI1SG5vcldSZXczZjFBNDZqelhqbnJPczhVSDV1VUxPQUlOOVN6SEZuOUI1Z0JlOTktMm02ZlpPZTVmUkVOVU55M2tWOEtWMjIzU2tYY1o?oc=5",
-    "date": "2026-12-13T21:08:10.000Z"
    }
   ],
   "son": [
@@ -650,6 +650,14 @@
    }
   ],
   "science": [
+   {
+    "id": "160qts8",
+    "title": "Astronomie: 5 moments « wow » de 2026",
+    "summary": "",
+    "source": "Agence Science-Presse",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaVFRcmJBS0lPZnZKY20xVlZBQk9wVnJBU2U1M0dod3daTXhpUnZOOGJRbzlta1NwM2F2anFyNmZvQUZ4UlhQWTNhRm5OLU9hWVMya3FlTlNvMDFRa2paQ3JfVUViSG5lZDhMeW55WUdzX05xLTZFOFhZcDIyanp0MExTS0tfSnV3UkdPU2t4XzdRYWR2QXJkNFp4aXpLQQ?oc=5",
+    "date": "2026-12-18T22:18:31.000Z"
+   },
    {
     "id": "79fqpa",
     "title": "Pour aider les projets de recherche des étudiants à aller au-delà des récompenses.",
@@ -961,14 +969,6 @@
     "source": "Nessma TV",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUXNfRVBWNHlZS1NqMlRodmZtSzZ6bklyVTV2TUtETlM3b1drZktvdnphMHYxWG40OXJXLS1mMVZjcnBDcy1HeWQyblRwam53aDEtQnlycUVfRFBxVk1OS2lIbUhxMDRGOUpQTzFfc1RRa0VzSmh0Q0hDX2hTOTF0UHJKc3hVOVMwNW5VSktkaEV1YmhHbFRWdUNNNlZkOHZKYkxiU2NEVWsxWkVm0gGyAUFVX3lxTE83QnBLQk9QVTR0RTl3S09qRWNCVVdlbzFsQnhhbllFWFFHWmJPZVZ6bktKQVdpZ1RkSzRCTWZzbHJ3N0UtdXhqbWplNE8wNFZpVjhOa3BBRVVOdW10Z2RwNjYwdFVoTlRsYnY0S3BFM0VmQmw2OGVVRHBMSzd0QlR3M3JYeEJaT3VpdUhZWE84Rjgwd3gtYld2Z0dMYWM2aXJ1Z09UdUZiRTVqbkFrMFJVeHc?oc=5",
     "date": "2026-12-15T09:39:00.000Z"
-   },
-   {
-    "id": "89dazv",
-    "title": "Le navire océanographique Pourquoi pas ? arrive à Mayotte pour la campagne MYVISTA",
-    "summary": "",
-    "source": "Mer et Marine",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0RMNklYcUdaZDlzX3ZlSVluUUJzam11aW1HQlpPUmVpU1JTLTdlbUt6Nk9aTWZxMTdlZFQzZS0zSkRsVFZZXzVnT0RuQU55MUZtMkNTNzhvdnFhQkNZN0pJOFBfZ0F4TkRsSU8zMkR2MENlRWZRdXZWdHJiQU53QnMyN3JHaXFLUUptQnM2Y2VjYVdhS0R1eVRZVnl4NUc1cDN0M25TWXo1b1ZWekFpVFlhc29rOFRpODVBTGxUM0psMUxTYkpwZXZJQmJhenhwcVE?oc=5",
-    "date": "2026-12-15T07:59:00.000Z"
    }
   ],
   "quant": [
@@ -1069,6 +1069,14 @@
     "source": "magazine GEO",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEtCS3JJa29jd0EtSXVfSjlfUVNRNHFrYk1NZVA3Nm9XUzd6bEFESTh3TERVeXZnb0tyQUlDOHFxd1pMVEEzcVpEWGlIdEtpQUM2bjZNUEN3MndNdVZ5VF9ybDM4bjc1d1V1X2hCb2NSMFpmZnBYbWFJZTFNQXpvRXhwbmJjUDRHbUtrLXlqNzlnaTgzdGFTaTdnS214UG9sdjNsWnVkTQ?oc=5",
     "date": "2026-12-18T12:23:00.000Z"
+   },
+   {
+    "id": "1ceeg0q",
+    "title": "Ariane 6 : un nouveau lancement prévu ce jeudi depuis Kourou",
+    "summary": "",
+    "source": "Outre-mer La 1ère",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZjFxZ1JibGlOZTVvRXJiMW5KSEVxRW5YMURDOUsxVzh6RndJWFRSU1p3WGFhSVlCVTM3V2RBTnJVSHF0QThENl9iTkhwamVUWDE4bklUbl8xdWdTZmhsYzdvUWJuYnhMcDJZZHpEY2VOTFJlWnZ1MUFxOFhjM0JOcGI5SmJEZG5kZVQ1b2V4WmFqcWpfUVZ4UFc1LWhDbHg4LTRpdzBnSTJNSVk?oc=5",
+    "date": "2026-12-17T11:16:02.000Z"
    },
    {
     "id": "1l7tr26",
@@ -1345,6 +1353,14 @@
     "date": "2026-12-14T15:13:52.000Z"
    },
    {
+    "id": "12wre55",
+    "title": "Quel temps pour la planète Les yeux vers le ciel: pic des Géminides - Le Biesstiaire, un sanctuaire…",
+    "summary": "",
+    "source": "TV-Programme.com",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMHppWElmQ2FDMlNMT2k1YVdyS1BBZjVRYnpQYWdGRjZCbDlYRmNpemtBODU4NUNVS21DR0RGclNXM2JGVWZkZ0t6cEJBZThVcHFkaDJzWnZiUGRFMDIwaVVuMHQ0YjFpYmFtWnRqNXFXZy1ORXRMY2twenVtU0RFbkY2dmE2RkcwV3NSMC02cEltVHg4VjR6M0N1OWlxZ3VuMGdZVHotdnozY1Y1Z2NydEk0Z1Vab3ZQVGdfWWQwNE1JYmxfQ3B0dVJGSGtDUHlCZ1JQdFZtcE9HYV9MVVk4dXViN1d3UHl0ZkxQb200V3hGNjBlT0xaLTZhVTE?oc=5",
+    "date": "2026-12-14T11:39:00.000Z"
+   },
+   {
     "id": "15j2fwx",
     "title": "EN IMAGES. Des étoiles filantes, venues de l’essaim des Géminides, ont éclairé le ciel dans la nuit de dimanche à lundi",
     "summary": "",
@@ -1532,7 +1548,7 @@
     "id": "1qgqdnb",
     "title": "Géminides 2026 : la pluie de météores bien visible en décembre en Europe",
     "summary": "",
-    "source": "Euronews.com",
+    "source": "Euronews",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2pST2M4WVQtc1pUQnhianA1YzlLMzEtSzlPV3dLNGIwZV9aLWlTYWo5blB3ZXA5QnFULTVKUV9vbjhmSFRVREYzbDJ6amRkTXFMN1ZiUG5RV3VHOHZsTjFQSEx3Zy1yUnhPMHozbjE4SW5jUDNiUXhVUF9xLUZRaEhOaWpRMFpwNmxReF90NHpsSk1wMEpLeW5PVHBvVXNJbTBLYi1PRzQ?oc=5",
     "date": "2026-12-13T06:12:14.000Z"
    },
@@ -1575,17 +1591,17 @@
     "source": "TheSiteOueb",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaGRsSHlpNEsyRHZ0WkhtaWVWU1JaemJKR0VuWDFsVkpWaDlfTDVQeXRSZzRDUUhxc2o3MVVpTjJ2NUFQYnBDaTExLXRsVUtPUWtSQWdKWVRGUC1CR2l5WGEyaWtOZ1AwQnNOY0dVamtBSGF4MzRRbGlYNHIwcVNINEp3YlBGQ2ZjWXkxN2pUR2hKeU1neWQ1X0VRaDVBbmFnVmNfSkNoVHpPSWpZTTN3SlhwdkpNNEhRNTdmWElxRWNXd0Q2blkwcDdBeDQ5RHJCRlZoMTVXeFJ6NUE?oc=5",
     "date": "2026-12-12T14:44:12.000Z"
-   },
-   {
-    "id": "1taqnv1",
-    "title": "Une pluie d’étoiles filantes arrive en France : quand et à quelle heure la voir ?",
-    "summary": "",
-    "source": "La République des Pyrénées",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeVVYRGxfek95c05xMnN1X3N4ZkFDU0U3ME5JQnFBUFBQNFNhb1N0WlhqWko3bDFUVVE3VVRsWHJzcDJaUmZMV0VENWdLWnlyZDllYXg3YjdkbzVUZFEtcjJvaUZtaUsxWGtuZXZVcGNQNW0xQkdMN2xPdlJDUE9kbFpiTGExOW9aZVp1ejRMUk1yYjI3UEJaYy1uMGxUZjBTR2h1bTNZUWpwYXFkdVVpeDNmT05HTzlkSWc5NXh6OGJBejlhdEpsbzRLc09VN0dSM1dxOGI2VWpCUERBRzJSSVRYY2MxZ0FoSjVabEFaOF9fLTB2SmZz?oc=5",
-    "date": "2026-12-12T09:37:40.000Z"
    }
   ],
   "animaux": [
+   {
+    "id": "oauqhd",
+    "title": "Environnement | Maroc : Un faucon oukri retrouve la liberté dans le parc naturel de Beni Snassen après avoir été détenu illégalement",
+    "summary": "",
+    "source": "Article19.ma",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52ZmRtMUZtOURlNXNGdm5RR1h3Wkw0cnc5MGllaXdqM01pWHVTQUpubE11NUgwUnFYcDBtZlpjMGhMYjlsZmlJRUFQR0cyM3NRQnRETmpfYw?oc=5",
+    "date": "2026-12-18T21:59:54.000Z"
+   },
    {
     "id": "ebzmn3",
     "title": "Comment nous allons en finir avec la maltraitance animale",
@@ -1791,6 +1807,14 @@
   ],
   "sante": [
    {
+    "id": "ngfpob",
+    "title": "Obésité : une pilule à la place des piqûres arrive lundi en pharmacie, combien va-t-elle vous coûter",
+    "summary": "",
+    "source": "Capital.fr",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaDlUTXMwb3lVczBGSG9wQ0k2VGNhU29ELWVLbmZ0MEdyOFF0OGhUcjItYVFXVGpNVHRsejJjdUctR1hpVGJXYTZhLTVOVC1UdTVXRS1sSVhZelBYVEJJTkFUcDZsdm9QSUxvbkdDMDhpeml6RTdodnFNYzVmM2I3NE9ySmRyOENmeUQ2YXdFb3ZuVTIwRzdlQTdCZVduZUp6LWRlMnE5N2M3Z3NRZkk0UDFGUUxfYlV5c2JYSmRWSy0zRWxtNU9Wc0dQNzFzNjA?oc=5",
+    "date": "2026-12-18T18:53:12.000Z"
+   },
+   {
     "id": "k7oj7",
     "title": "Obésité et diabète : le nouveau traitement oral Foundayo, du laboratoire Lilly, sera disponible en France dès lundi mais ne sera pas remboursé",
     "summary": "",
@@ -1895,6 +1919,14 @@
     "date": "2026-12-17T08:52:00.000Z"
    },
    {
+    "id": "jmnbua",
+    "title": "Un traitement contre les cancers du sein et de la prostate n'est plus remboursé",
+    "summary": "",
+    "source": "guadeloupe.franceantilles.fr",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdTVsQzNnOWtpbEJtYzJmTDVjQW5pRms2R3FWbVpraFFMSmtHVVdib3RUbEt3TFp5VEFtZ1BCd1F2QVNvRzl1U1RwUER2OS1Rd04yempEVEJqNkIyOXNLMGZrOW9aMllmZ296aGNQbWFyWDQ1RXExaHBjQl9WWWQ3S2NZUjRHSlZabFM1QWh1LUQzSzF2UUlscDdCTktPd0hSUDNQM0Y0SWtaTmRSTUItR2xVNVJwXzdHSFhuNEFzeENacjUxYk84WnFYYUpUNldROWVnenRId2p1TkthcERfNw?oc=5",
+    "date": "2026-12-17T07:07:30.000Z"
+   },
+   {
     "id": "17xi6de",
     "title": "Atteinte d'un cancer du pancréas, Valérie Paecht se bat pour avoir accès à un traitement indisponible en France",
     "summary": "",
@@ -1909,14 +1941,6 @@
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRE1aN2N0WUlxNjFHMjhmWjBKMmNndUdyNmYxVEVrMkdJMDIyRW1OOG55NGE0YXNhY21mSHV4MlNCZDdNa3JpVnMzR2hscDk2RlhObmdJSFkzTUcwb0RyUUpkR3hROVc1S0t3NlJhd1ItaUZlTlIwR1dmSmVZTHI5UFdBMWlJU0doU20zLXZzRHgzeDA1Wm5wMHYwelBnZw?oc=5",
     "date": "2026-12-17T03:47:05.000Z"
-   },
-   {
-    "id": "jmnbua",
-    "title": "Un traitement contre les cancers du sein et de la prostate n'est plus remboursé",
-    "summary": "",
-    "source": "guadeloupe.franceantilles.fr",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdTVsQzNnOWtpbEJtYzJmTDVjQW5pRms2R3FWbVpraFFMSmtHVVdib3RUbEt3TFp5VEFtZ1BCd1F2QVNvRzl1U1RwUER2OS1Rd04yempEVEJqNkIyOXNLMGZrOW9aMllmZ296aGNQbWFyWDQ1RXExaHBjQl9WWWQ3S2NZUjRHSlZabFM1QWh1LUQzSzF2UUlscDdCTktPd0hSUDNQM0Y0SWtaTmRSTUItR2xVNVJwXzdHSFhuNEFzeENacjUxYk84WnFYYUpUNldROWVnenRId2p1TkthcERfNw?oc=5",
-    "date": "2026-12-16T19:09:31.000Z"
    },
    {
     "id": "1gei22g",
@@ -2101,14 +2125,6 @@
     "source": "La santé au quotidien",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdWRFbXF3c2RPRWNMSS1jZVowanpnZFg0ZThRSEJuZDFFdnd1cjBoWGp3VExWQjZMX0t5N3Q0WVJLenB6ZVN3MXFuWDdkeS1RMEdfTWE1dXBMUldEV3hvWUpZajRnNHlZT3lqUjBwSjdUeVFwRUpZdnFOWTNLUTJ4Z2x1X2NzQVBCVVBvZkFaS3F0ekhYRi1oaF9yaE9LOUh0QkFBSS05OGRWRnN1elBKcW9MZ0c1UE9KcUpnRTloSC1RRlN5YVNXdnh3MWg1TXJWNzY4Y09abGpOUFlz?oc=5",
     "date": "2026-12-14T12:24:51.000Z"
-   },
-   {
-    "id": "pbsen1",
-    "title": "Zoladex déremboursé dès mardi : leuproréline et triptoréline restent prises en charge",
-    "summary": "",
-    "source": "Stéphane Larue News",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWdfMVpUX0V3bGRYdlVVamxCV1dlbk1BQ3BJVDFTRVRnUDVaTUVnUXNEbkhhLUZvbWgwcmtEaTVQRXp6bUZwQTF6OG9SanA0NUhjSEhmMmlUUC1jdVZPeFdnRjNJVE94QXRlSDhGUFhhQjQ3MFdCODRvdEFHRzg0aktqSENIY0FWYVYtUFp2dVhnZVZFc0h4cUhjSldORHI4ZkNfNGNzMV91Yk1rd3Fj?oc=5",
-    "date": "2026-12-14T08:12:00.000Z"
    }
   ],
   "soli": [
@@ -2387,12 +2403,20 @@
   ],
   "lois": [
    {
+    "id": "swi5pf",
+    "title": "Protection de l'enfance : le Parlement adopte définitivement l'imprescriptibilité des crimes sexuels sur mineurs",
+    "summary": "",
+    "source": "Epoch Times",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDJ2TG83eXZKQVZoMDVmQXhoQmJFeEM0OHgyOEJJU2xpNXpxN0c5MmJnNUNwVDM0N3lncVQ5UjVCZjZEN1F6ZS1LMklPOEZNdTB4SzZKMWNUOFhwdHRaQnZ0UlF0bmN1V0VDaXpDODVxQ1pETnpZX2hKdnZBSVFqQnd1V3VXZG42NFZyMS1zTzVEa2RYLXloTjBfR3ZReHd3MnhFVUppcVhiQU5TeGMtcm5lZkxucHJSMGVTTVhQNWsxcVlRb3lPQ3FOeWJUUmZJYzZQYVVNSno3ZS12NzRwbQ?oc=5",
+    "date": "2026-12-18T18:16:04.000Z"
+   },
+   {
     "id": "1u0tl66",
     "title": "Projet de loi sur la protection des enfants : « L'État multiplie les exigences », fustigent les Départements",
     "summary": "",
     "source": "Enfance & Jeunesse Infos",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdFU3OGtCdzJWUXl0M0h6RWt1Z3ptNGUyWkdCYVRZbTVTalQzVjJlamNTNFU4SmJ3d2Z5bUZRM2NtcUp0a042cWd5ZVFRV0JXMDQxNTBhRnY0clpobDBaNW9PZGtqNmVEdXdva0FxVXRlcUw5VW5sVmgxNURBX1Itb1FIb1I3dm9OMTFWRUhjNmZLdFFIa0RUOVd1NExLQUY4bjRpVHE1S1BTaG9PSXh3V0Q5RHlzSXJrVE1NMHZWVHhfQ0tzV0Iwa0dSdWliVGJ2T2Zr?oc=5",
-    "date": "2026-12-18T15:53:05.000Z"
+    "date": "2026-12-18T15:57:46.000Z"
    },
    {
     "id": "1d3ob6s",
@@ -2409,14 +2433,6 @@
     "source": "Magicmaman",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT2ZzSkwwT0Ixb1hpOWdfNTRVcm1pOUFFdGE0VjVKOHV5TG0wV3FnclloWXdKY2xNLWtjNXJYV1paMExNZDF1aG9nZXZRc3hBSGZNWU9uZ3dxQkxodXBiVFU5WVdXekplUklURG5ocC01UDRqMlpzWEU4VUVRZVptTFJ2MVBRQmlLb2tfZlY3TDV3SnN0TDNjSmdKUlZzbWpCSzUtX3d3WTlXeTV6STFzSWhWX3JEemppQ3NtNmJ2c24zOU9RRi1Jbk9YTjlFdVIxVkxVRDFkWUlMU25KZzNVblo4c2U?oc=5",
     "date": "2026-12-18T12:02:00.000Z"
-   },
-   {
-    "id": "swi5pf",
-    "title": "Protection de l'enfance : le Parlement adopte définitivement l'imprescriptibilité des crimes sexuels sur mineurs",
-    "summary": "",
-    "source": "Epoch Times",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDJ2TG83eXZKQVZoMDVmQXhoQmJFeEM0OHgyOEJJU2xpNXpxN0c5MmJnNUNwVDM0N3lncVQ5UjVCZjZEN1F6ZS1LMklPOEZNdTB4SzZKMWNUOFhwdHRaQnZ0UlF0bmN1V0VDaXpDODVxQ1pETnpZX2hKdnZBSVFqQnd1V3VXZG42NFZyMS1zTzVEa2RYLXloTjBfR3ZReHd3MnhFVUppcVhiQU5TeGMtcm5lZkxucHJSMGVTTVhQNWsxcVlRb3lPQ3FOeWJUUmZJYzZQYVVNSno3ZS12NzRwbQ?oc=5",
-    "date": "2026-12-18T09:10:35.000Z"
    },
    {
     "id": "2whkri",
@@ -2441,6 +2457,14 @@
     "source": "Le Salon Beige",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU2t4VmdUZXg1a0luTmVlMVpnTmd0SEV6MEtfMFktR0lER0I5UjFLZnR5bzlkd3h1M3VBVXlUb3dnZXlWMUh4OVBiV3I5OGJMLTF2ZWNFNHZpaTNVNkFDbzhVaHN1NXh3THpnWFFTSDFfWEx1VVJORDV1bDdDVVY2WlNrVl9IbExxbEF0X0doLTA4dDBoQjQ2N1JqWDJlczA4SWgtbTV5Mnp5NWE2SjRBMEo5a3A5bndjNS05Tm5KTmZNWXN5ZEJ5Zmx0bVYtclNC?oc=5",
     "date": "2026-12-18T06:29:27.000Z"
+   },
+   {
+    "id": "1r96y92",
+    "title": "Evaluation du préjudice écologique : office du juge",
+    "summary": "",
+    "source": "LegalNews.fr",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0RHTTFwUG0zQmwwZmtQaFBmc0dGeEZHekt4dWdZWXNoM1BaYWlzMUdkdzc5YmFSSjcycDctd0R4NUFlZmI0NlVBWHVwdFJOeWVwTUNVV0tVei00MzFBSGR0R290VHpiQ1RCaUgwdkpkSkJrWGpiTmRBdS1OVlhNcG5lRldVbVpJTXBlbzBKakpYZDBReE83Wk1YelByUldSc01Bd2tnYw?oc=5",
+    "date": "2026-12-18T06:22:34.000Z"
    },
    {
     "id": "1wyj9w2",
@@ -2595,6 +2619,14 @@
     "date": "2026-12-17T12:20:25.000Z"
    },
    {
+    "id": "he0xbd",
+    "title": "L'Italie interdit les réseaux sociaux aux moins de 13 ans - Monde - International",
+    "summary": "",
+    "source": "Ahraminfo",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY0pmcU9FQ3RaU0swQjV0UXUwYXYzRThhMVY3R1d4Mmltazg2bEpKX1NBRnp5ZnYwZXdtaUJVY2NNeUR0MW9nSEEydXNiZ3ZXUzBDRDU5cnFyZ0R0SGF4cDhmd0UtSlM3ekVUWXduczBLZHZyZndzOE9QeG5lZlFyRG5PUlNMQnBiSTN1Nnp0aXA0Mk13N1M4RVBDYU54bjZzckg2UVRYMjcwQmxXVXlXQk9oVE1ra3k3TkIyWndIWWgyaGRZY0RJTXJvRQ?oc=5",
+    "date": "2026-12-17T12:05:17.000Z"
+   },
+   {
     "id": "723zib",
     "title": "L'imprescriptibilité des crimes sexuels sur des mineurs définitivement adoptée par le Parlement",
     "summary": "",
@@ -2689,22 +2721,6 @@
     "source": "tv5monde",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbkhFZE5aSnhmZ18wX1FYdHdUOU16ZEhodWxCTjZmcTFSQmg2X2hERFNwbVJaOWVlRzFSUVpfbWdqeTNYNXAtaVA1d2FCSHcwVmZPWjZqNE1UNmxkSmtwSGZqb2RXV0YzT1Q2dVQ0YXBkY3VSU00yOVQzQVBoak8yVDlrZU10MXZlLUdXV1U4akloM0c0b2paLU02LVg4N3ByYmhDX3BTdjdXZEwzUVJ0WnVpR3NMemlRSXVzLVZMcFhuX3JOY3cxRThHa1FKcXlZdVM1RzY4UW9RVEU3U05tektMR2hSWlRtbWc?oc=5",
     "date": "2026-12-16T22:01:00.000Z"
-   },
-   {
-    "id": "17jgom1",
-    "title": "Loi C-39 | Le CQDE contestera la constitutionnalité de la loi devant les tribunaux",
-    "summary": "",
-    "source": "La Presse",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOE9la25PUlVPdWFWeEY2T3I4alQ3S01oUDRVTzJZVVItd05XdHRpT1VQVVlZYURQTXFjNXVEcXB1N1BjckY0RC1iMm1RdlViZms0Yi1aVUhXcVY0S0tBYzdjYlFiVTZfUEtNMmt6SEs3amRlaHVlMkRHWU9oV3lVcThsTlVCdnMzaTczV0ZfX0oxWkcxWUpyakZ3RHBKcmhWMzhhZDZWZjU3QVk1cmpzUUJfLVF3cG5yZmxkLXJLWnhxcERVblVTVUdWa2NNWGNTMkczTTEzWQ?oc=5",
-    "date": "2026-12-16T21:46:29.000Z"
-   },
-   {
-    "id": "ose896",
-    "title": "Refuser de remettre son enfant en cas de danger grave : que change le projet de loi sur la protection des enfants",
-    "summary": "",
-    "source": "Hassan KOHEN",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHJ6cU1JN1Ayek9xbFB1WnNWNDBtR3A5eEE5dzdoRnVIYXBDOUs2RTZqdnZqNFRzQUl6VVJYTlhMVVV5bG1KSVBaZHFzUGRLNkw4YTF0Q3V1djV2bEhOV1lHcTl3Mjc1d3Z3U3VPaDN2VURCR00wLVMyVEFpTUllSkVwRkw1M0l0ajVmWU02cFY4ZnBEenVJ?oc=5",
-    "date": "2026-12-16T20:47:00.000Z"
    }
   ],
   "archeo": [
@@ -2774,6 +2790,14 @@
    }
   ],
   "art": [
+   {
+    "id": "z9ld2d",
+    "title": "Retour sur 150 documents précieux concernant Hanoï durant les 60 jours et nuits de sang et de fleurs.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUFdqdkwwWGk2SkRqWlExdGdNb2liaVlXNklaUHlVcnRKSlNuV1hWQktUUmphRi1YellWZ3dEMGtyVm1sTXFkT0hudDFxZnVBNlVlbjM2XzZVM044WjBNWHYzbm5maFlZVkREdUhPUTgyMnRoZjlmNlZlWjJJVTZQYU5xVVhtaHpzTW1J?oc=5",
+    "date": "2026-12-18T16:56:16.000Z"
+   },
    {
     "id": "1dn78de",
     "title": "À 4.000 mètres d’altitude, la « Chapelle Sixtine des Andes » retrouve ses fidèles",
@@ -2951,6 +2975,14 @@
     "date": "2026-12-17T08:08:01.000Z"
    },
    {
+    "id": "1fzgn83",
+    "title": "Loto du patrimoine : 130 000 € pour la restauration des écuries du château d'Annéot",
+    "summary": "",
+    "source": "jds.fr",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1hTdHpwNXhfUGpHaTVVS0hWT29aMWpWUndqblhnTDgwdEMtTWs5QnM1bk1xVm5MVlF1RDJaY0lLOWtUTEcyZzVBWDVoOGVBTUsySkNobXhOVHNtdWQ5TjlOc1BTby1vckRXWGFjai1ETUxvM1cwLVJzNkR1NnIzY1hsN3hGNjI2X1B4RGV1a1pVYzRpWVNHcmtRa2ZrR2EtUmVCUzVGTFpnRlV0NTB5X3pYNWZvaHU5eVd1MzJn?oc=5",
+    "date": "2026-12-17T08:00:00.000Z"
+   },
+   {
     "id": "1wtp2op",
     "title": "Oricourt : 250 000 € du Loto du Patrimoine pour la restauration du château",
     "summary": "",
@@ -3077,22 +3109,6 @@
     "source": "Sortir à Paris",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjAwREVBREhQWVVqTEw5dmJldHd5MzR0MVFfbkNMT18wa1dyU3V3RTNqdUN1bFA5RUhmeFhzeDNtVzdCVHlWWFd1WWQ4dkg1d3NYSXpxazBlOTFPMWFhM0E5X0xwOG1mLTR2b0VwT3FEY1pmSzlHSWcwZkRSelJQZ0JtcWZzQURaUU5hMGRMTlNMZzBuU2c2VDh6N1NrYmNVWjJQX0kxZHdaQ2cyN0dQUTZqMA?oc=5",
     "date": "2026-12-14T08:00:00.000Z"
-   },
-   {
-    "id": "1ts1ss3",
-    "title": "Villemoutiers : restauration des vitraux du château du prieuré grâce à la Fondation du patrimoine",
-    "summary": "",
-    "source": "La République du Centre",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNODFLWXBQTnc5WDQ2RHVpRlJSNHZuUm0wSHpzMk5JeXhwa09BMGtmeW9vQjMtci1lWGZMY2lYOXV1NGwtcUptNXU1RHJzSXVhYS03VER4TWxHV2RKRWMwaWtETTIzVzhWNHRGODFLQ1hPblU0eXNxMFJPczN4Qnl0dVdITDlHQUdaaVl4MnI0MzYtRU91X09yUnBITUxKZ2tHa09NWmpVeUdYYzA3Q3AtVzlhTnBoWlJ4cThldnA2b3FHa2F2cjVkcGJnSVNJTmZZNGF3bzY2cHpIdVJfdEVKbTV6X0RYZ2xOR1E?oc=5",
-    "date": "2026-12-14T05:34:00.000Z"
-   },
-   {
-    "id": "36a4yi",
-    "title": "Festival culturel national « Bouna pour la musique » d’Annaba : Une 18e édition sous le signe d’une « mémoire qui chante »",
-    "summary": "",
-    "source": "lavoiedalgerie.dz",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOW9PZlVoaUxIa1IwT1EtWU1KNThoQ2dpX2xmUFVldU12YlpvdEhaZXVhNlpkQzhSX3hSVGlJMmFBR3BFTWI0dnZpcm9yUkJVTlBTZnh1WmRoUnVkbGNMc25FSURuTUlQY09TVnlZcm93cVJEUkZsNXhFNXN0X1diYktNSUsycmtaSHRXQTh2dGlyN25IWm02b0J5eE52aXhhejlCVDdNT01SWTRiNGFmNWtaZjJTQUIzOVRVTllGOS00S05qZ3dONVU0MGg1RWM4bUd1ajY5RGZCOHlINW1ZU1d3?oc=5",
-    "date": "2026-12-14T00:01:00.000Z"
    }
   ],
   "local": [
@@ -3105,11 +3121,11 @@
     "date": "2026-12-18T14:24:33.000Z"
    },
    {
-    "id": "xd9v91",
+    "id": "baxlhq",
     "title": "Autoconsommation collective Sud Energia veut créer une boucle d’énergie citoyenne à Millau",
     "summary": "",
-    "source": "Millavois.com",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0M4TW13MVNlUnRrVGJfZ2VPRFhvNDBLa0cxUDM0ekNIajJmZy1zblpDcGRtQTlCZnJJVHN3Z0NfX0tsSVFISmxQaC15Z0ZvUVowU21saG1ha1ZhaFg2eE4zYW43d29NN25RQ3A0WDNTQWhXbThZaVZwbm9ZcU9PT2NvRExCUTRQN0RqZHNseWFyTUxmXy0wbEJ3Z3Y2bENxVm5GZTB2em1LTU9OMEpxVktlVkE4M25rY2tHUWVhNA?oc=5",
+    "source": "12actu.com",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLU9oT3dDZ3VXMGpDdGl2TWE1d2pqdFlqTmNqWFRWelRPblpTcC14NUkxc0ZzbHNlcmwtWmowYzRIYjc1M09Jb0pEbGZXd0R3bFVBWi1iczZ3OVpWT1B3cEN6RVNsWjQtQ1BERHJVc2dnVVl5eFBpUFlYRkxXUDg3cUoyN000TG1fQmpaa2cyN294YXVwX21wODV1dXdPU0xobV9ybFZmWTJSbHQyaDVfNWFSRmpuc2dKQ2VwQmRnWnE?oc=5",
     "date": "2026-12-18T09:50:37.000Z"
    },
    {
@@ -3145,11 +3161,11 @@
     "date": "2026-12-17T06:36:59.000Z"
    },
    {
-    "id": "d2yo2j",
+    "id": "8jaqk5",
     "title": "Louvigné-de-Bais. Un geste solidaire des jeunes élus pour les Restos du cœur",
     "summary": "",
     "source": "maville.com",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMkpHYkZVcXdhc2hPMEFPUlluTC1HM0wzcVdFSFRhOXpzUEpMcG1SRWhXazhzaUNiSVJGSlJYTEUweURzb190dGhZSV8wUl90UEtXZGdBVnpWVVdFNjF6QjltOUtUREhZSHhJVUQwY2I0ZWZiUnY4Y0psY0VjM1I1WHVPWmMtd1o0a1dVc2d6b3pTcnR4VElrMjFNMFYxV0NOcjNLXzNibHJpRUgyUUFQTEl1RHA3My1wVWk4T1FvSmNVTFowSjNqZWJPOTVXcF9feVlB?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQmVnQ0d1NlJ1Z0pRUWlEMG1aNHl1RTFLU1YxOFEzSkw0NjMxcmFzODNHcFFvYTVMbnFnVFhoYkE1VW9kN19zS3lnTkNwVTNGOWJzQzVHbDJVTkk5U3UxY1BCM0JSNmpfN2ZDYUQzZ2t2NUdyNjVBYWFDZkN1eWpEZ3BDcmhmWG1XT2NQdV9McVNVOExTOGVsYm5EZE9SVEZ4ZFNmOXZscExHSjhlZHlSMGljVDJET2ZCOEdDVGhEa21LSnZKUFVLYVNMTUhaQ1pIZ2F4XzFOSUNNUQ?oc=5",
     "date": "2026-12-17T06:15:00.000Z"
    },
    {
@@ -3218,7 +3234,7 @@
    },
    {
     "id": "9tjdsq",
-    "title": "Thường trực HĐND tỉnh Lâm Đồng tiếp công dân định kỳ tháng 12/2026",
+    "title": "Le Comité permanent du Conseil populaire provincial de Lam Dong tiendra une réception citoyenne régulière en décembre 2026.",
     "summary": "",
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWWhyaWFnUk5GdzB6WlJZNHlQXzJnWEZPVkk5aUNXOVdrOVZrbTQ1Nk5oOE1ENHN0Q0VLQzNyVXpWNUU3UmdmNTd1Yi0wZklwRVVmakQ4RGRIamF2eFZYdXctbU9IMmpQdW1iT0RSYlAzakthdmVQZjVRdzhPMDIzNTVkZTcxbEdLeFdCV0d3U2FmdlN2cjlZ?oc=5",
@@ -3329,11 +3345,11 @@
     "date": "2026-12-12T09:33:27.000Z"
    },
    {
-    "id": "v6rebm",
+    "id": "10juif6",
     "title": "Bastogne honore la 28e division avec un monument commémoratif pour le Nuts Weekend de la victoire",
     "summary": "",
-    "source": "L'Avenir",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPZ3RWV0x3N0cybzJ4TEVhZkNKRG5xTHFJcUZyOWZTR3BHT290cU5fTU9CUVJTX1JWZFpCQS1XMjVHVXVSVE1jV29fN1E5SlkzRHpYdjVtdjY5Rkd5aWJEY2U2a3pjajl5RmtoRkhsaVB1RkJnMWNSNlQ3NWFHQzU1blc1cnBjcnF5VTh3MU5lRzk2UEpaOGF6a2FxTzBjUlctSmozeXkwZ0RZdERWVnVKOFRCd1Y1NjNkeWZjV1FoekZybERHVTA2V0Y3ZkEySkhKbTZTNm1VS3pyNU90MnlraGZESXV6R0xfUVhnRmhUZk9jOGhFdVFsN2t0d2RDQmR6SExvNmlSMnJRWkluM1BhRHdNcDIwUDA?oc=5",
+    "source": "DHnet",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPb0hzQl8xQlFaRTJoVWRGdnRoNVM1dFRzazRMdVRhRXAzaVVNQ09pNnI5bWJiTDF0M3ZxRFN3T2Y2WHdCa0JJMUhhcWdPWWdTd3VvUXNoWFJ6cHBpYm5OaWxqZjhzZm1ld1JJVW5sMkJpUDIzY1dhY3g2RkY2dV9OdWVVQW1IcUpOVDcwd3hWekZiUkxOVnE2NGhiZEV2a2VOcFBIMl9FV2d1b2VNWWdXMmh2aGFJX19McTZBdzJDa29lNDRtUGloakZIaVFnNEhLcVp3MExSM0I2RHJVRmNmekIyQlQ0YmNUYXU1WXpEODZidm9nX19oNmxoTUM3WFUyMGNLTHZmcw?oc=5",
     "date": "2026-12-12T05:00:00.000Z"
    },
    {
