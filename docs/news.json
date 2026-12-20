@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:55:51.415Z",
+ "updated": "2026-12-20T06:17:19.059Z",
  "themes": {
   "objets": [
    {
@@ -124,6 +124,14 @@
    }
   ],
   "rech": [
+   {
+    "id": "1d9rikm",
+    "title": "La Gonâve : lancement officiel du Centre d’enseignement supérieur et technique, Yvon Pierre installé comme directeur",
+    "summary": "",
+    "source": "RHINEWS",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSmJuVF83RXVpQkdoTTRXdVZOR0Y0TW1NRDBKamoyejVrd1BYd1lKQ1l4bnhOLU0tU1RxcGgyX0RNbDRzcmVfYVhCSUVrSGxmZkZwOTNpYjA0WExPM3hWZGdPQnBqQjh1RllJT3ZRSHlMS0ZBUWVsczVMVm5mazJQWVU1OWxmVlFlVmZteUM3aG5GclVyUkwzQXZhWVZ6S2hUdm1tSVRSb2RIVTVyVGVvZmpRZG5ZckdBQXJfS3hIeUVIT0ZuX2kyUVZpckFjbHNaRW9wM3g5RWxzUkpXcUdjYmVn?oc=5",
+    "date": "2026-12-19T21:29:00.000Z"
+   },
    {
     "id": "i97qdi",
     "title": "Paiement instantané dans l’UEMOA : la CAPI veut accélérer la révolution numérique",
@@ -435,14 +443,6 @@
     "source": "Abidjan.net News",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWJ6bm9mcmNsQ3UzYUV5MXhXb2hlSU04NGtTQWlyRmFIMnFBeHg1UTNrNm1BNTB0RHFsTGpST0hhRlIwN01ZbDZZNHZUX19oS3FFRGFLejdLMHk5UU9SbDRWaDVPWWhrLURBYmVCOUJxVUZNT1Bha0NiZjFVRkMyWmxaeFBvZllZRUJON2w5VTNycHBaWmpZbER2dFdKczcwVWQtX2R5VTRRZTFiei15dkdxTU1PeFNNOWdZTW5oNmU?oc=5",
     "date": "2026-12-14T12:13:32.000Z"
-   },
-   {
-    "id": "j51yhb",
-    "title": "Tran Cam Tu, membre permanent du Secrétariat du Comité central, a présidé la conférence visant à actualiser les connaissances sur les sciences, les technologies, l'innovation et la transformation numérique.",
-    "summary": "",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMjcwVE9wVldqMDBnWko4Wkt5Um1tQXBnc1ROdnZHWnZkSWQtTDZtYWR6ejVHdHFlbXFfX1NNYnZ1bzJIMzVvU1ZPLUFJOG5EWDExSllqd1JNdjNteWhJLVVieWNNWmpwNWtZTDEyWEZZajA5bWNObHpXTTNmRVVoa1RSRkVUanBHSDBrSGVBVm9MSDYtTEFnRjRfTDZON2dVaUxJcklvSEo2cENPMHJ2dURTZTRtaWZMRjM4cFFrcTRMVll1Q3hoeVZGbHJ2QVpPYVBnb0xXRjNDMWtEblN3b21vcjVXRW8?oc=5",
-    "date": "2026-12-14T11:57:19.000Z"
    }
   ],
   "son": [
@@ -651,6 +651,14 @@
   ],
   "science": [
    {
+    "id": "1lcc65t",
+    "title": "85 élèves ont remporté des prix lors de la 28e Olympiade nationale de physique étudiante.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3lHVFY3bDQ5cHN1LThKTmZYUlRJd3k2eFlsMHFFakZFMkpOVTgtR21NYWdMTm1IV0daR25qUnpGNFBiMXZDNUc2TWFtb013VmxaVkxVNHU4dV9hdms4UjFka2tvTnFnZTNJVUQwRzlhMkI1R213eWEwb2NyQ0YzbmV4anF0SkF1WEhtdzdueGhTSDlnZXNqMkV3?oc=5",
+    "date": "2026-12-20T05:42:14.000Z"
+   },
+   {
     "id": "el7w10",
     "title": "Face à la chimiothérapie, les cellules cancéreuses s’entraident : des chercheurs ont observé ce mécanisme en laboratoire",
     "summary": "",
@@ -665,6 +673,14 @@
     "source": "Science et vie",
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXU3dFAtWjVVSnRpU0F3ekphY3RsMTNpN2tlVnZMa29ENGNjWndHX0NsdlNBUlVSU0ZsRV9QM0tXV1BfdzVQeTBxbGd6S2lkWE9oam9zRjQ0UE9FZ2l1Y1BJVU01UHd5RVNmbmdkcERDNTdrWmUwWFd1OTNfVDZhajRvNkllX3k5d0VCSjg5Z0hOd29maWY1aWR6UW5sQ0NwR2ZpV0poUUxoMlotSG1HaTJvZldTek1MSjcteERCSkg1TUpwd01VRUZyLVgyRU9kQ1J4N2Q0Y2loWEwtOWdEejhGU0I1c0tqSHpaZkZfdlNIczJfbVFOR3lkWm9tU1Zv?oc=5",
     "date": "2026-12-19T14:20:21.000Z"
+   },
+   {
+    "id": "vnsvx6",
+    "title": "Une météorite rare vieille de 4,1 milliards d'années révèle une Mars étonnamment semblable à la Terre",
+    "summary": "",
+    "source": "Science et vie",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONm1seGt6elM5YV9QVnpJOTl6N0lJU1NaNWpJcUt5Zmw4SFJISUNyTS10b1FTMHA1YUV6enRXTDJLWkV2a3pEbV9PaVdCWnhKREFReDVuUUhLTWp5akt0dXBoVnVqVlhRYjVzdWRid2IxYnh0b3dVSDkybW5KZU0wRWZyNVpsR0JsV3Z2eXBkVkFwRHFkUFlWNWk5WWVveUF6MWc0OFUyWktIanNfUjdnZEpPTEUwN0hVdDhrME1sX3NockwxVnlNajN4ZkJNTVBveHNFa0pOT3d2X1VoZ1BNNEEyUW1saXFJaW1Wd05B?oc=5",
+    "date": "2026-12-19T13:00:54.000Z"
    },
    {
     "id": "2le719",
@@ -827,6 +843,14 @@
     "date": "2026-12-17T16:00:53.000Z"
    },
    {
+    "id": "tjljcd",
+    "title": "Jacqueline Bloch, la physicienne qui habille la lumière de matière",
+    "summary": "",
+    "source": "Le Monde.fr",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN3A1MUNRZTdSbVN4bkhvb1JxNVZtbkY1TGQ4djZDLTdiUndWMzBVelIwNlZMeUZPQ1lkVFNYZHBQeHVaMEpNYzR2bDRQOHVFNzhJZ0w1TlpoaktmQ0pNa29qZUdGalVYODZEY0pvcW5NZEMyZ0hNeUZ4LU5aYTNTOWxyUERzYzRRR25YM1JxU3o5cmxwUDJwR0FYR3pBRS1kT2c5ajJ3cjlzY1JZcVJIM1EwVnA0VmlyRzF3YlctOHRBYjVPbmVVQnIwWmhfQWQtbHRB?oc=5",
+    "date": "2026-12-17T16:00:19.000Z"
+   },
+   {
     "id": "ig9ovu",
     "title": "Le Royaume-Uni dévoile un prix pour la découverte de médicaments par l’IA et un conseil chargé d’atteindre un objectif de 100 jours",
     "summary": "",
@@ -865,6 +889,14 @@
     "source": "Science et vie",
     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPd3BEYU04aGc0QkxtQjdaeE94SVFvVkdGamwwN1VSaERRUG5ISUswMGlnTDlIajRsc0p1eWdSWWlsbWl1bTJ2a1k2d2JaUkV0QkVHZFV0eEh5Z0ZiV3lWRU1rbGo1X1dRc1RfaDBnV3Nmam50a1ZQWjEwbjF5LVJUVFJWT1VBSC02b1pYNnVtY3RJMVpKa1YtQlctaURmQXd2Z0xYWTZ1aDhOTXhoOXE0MjNqU2xpZ0NwTWVCdU5pMEZGdzNuLXpzUmkyYnhEYlNMQnRoMU9Jak8wRS1RdVZxbjVxYUJqYlVNZXZPelVzbXE3MUZsSUg4VUZwNDRxWWhQY0NCQU1NV0tfRkpBYkJTakZoYUVsM01kMDkzczZB?oc=5",
     "date": "2026-12-17T09:00:39.000Z"
+   },
+   {
+    "id": "1owlfke",
+    "title": "conférence d’Anne L’Huillier, prix Nobel de physique 2023",
+    "summary": "",
+    "source": "Université de Montpellier",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUR0VjdXREtuajItM0drMkVCbmZ5bF9vVDlPMTZnclB5eHVsQWRGV0lURUwyN1ZucjJyLXMzMkpRQXhpWTJsTFctOUZEWV9xT0tTSW51aEdNOWRXTWlERDVfaHo5TlltZU1UbFlDQzV2LXc1T0FEV1hWOEppbm5rTThxYUVsczNBZVBVZDQ5YjNvZ2s?oc=5",
+    "date": "2026-12-17T08:59:52.000Z"
    },
    {
     "id": "7a0bj2",
@@ -907,14 +939,6 @@
     "date": "2026-12-17T01:34:18.000Z"
    },
    {
-    "id": "tjljcd",
-    "title": "Jacqueline Bloch, la physicienne qui habille la lumière de matière",
-    "summary": "",
-    "source": "Le Monde.fr",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN3A1MUNRZTdSbVN4bkhvb1JxNVZtbkY1TGQ4djZDLTdiUndWMzBVelIwNlZMeUZPQ1lkVFNYZHBQeHVaMEpNYzR2bDRQOHVFNzhJZ0w1TlpoaktmQ0pNa29qZUdGalVYODZEY0pvcW5NZEMyZ0hNeUZ4LU5aYTNTOWxyUERzYzRRR25YM1JxU3o5cmxwUDJwR0FYR3pBRS1kT2c5ajJ3cjlzY1JZcVJIM1EwVnA0VmlyRzF3YlctOHRBYjVPbmVVQnIwWmhfQWQtbHRB?oc=5",
-    "date": "2026-12-17T00:32:48.000Z"
-   },
-   {
     "id": "genov3",
     "title": "rAIman : quand la lumière révèle la chimie des matériaux en mouvement",
     "summary": "",
@@ -945,30 +969,6 @@
     "source": "KarloBag.eu",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWUdfR21GampZT1NSeTc1d3RSUko5UmhYQmRxVUZySEhuU1A0SWZjTmU5VzFaSFU3N3dxWHdlcy1NSTlRQlV1SndOZmYxR2Q2UzlWR2s3a21TMEZ5eDRMSkt6SGVoV2RvdG9XOHdHZzB6SjJPMFUzNFItZmY3RE1GUjc2ZWJNR2NmS3BRdDZmdzNFUmdDaXNKMGg0aklwODVtQ1pIbEp3elhhdENYMTZpb0JKNWhYWHA5b3JXQ1FoSQ?oc=5",
     "date": "2026-12-16T19:26:04.000Z"
-   },
-   {
-    "id": "1f4n1xn",
-    "title": "Claude Fable 5 résout 16 univers inventés sur 22 dans un test de physique pour l'IA",
-    "summary": "",
-    "source": "Pasquale Pillitteri",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTWVULVZyZTJSR01rZlotQm1RSE05WWhNY00tWW15RjVqTERTbE9LX1JURlQwMFh4OF9NeHdwbUNvSmtxRmpaWC1UTmNqem94NU85LU5WSTRLbVFrTmh2TXFqZGxKVmRxZDNINWw2Q3lxdnpEbGlCWTgzWnU5MGYtLXlFTkhoVjdEWDhtYjVqa1JOTFgxVnc?oc=5",
-    "date": "2026-12-16T17:47:42.000Z"
-   },
-   {
-    "id": "pugaxc",
-    "title": "Les chercheurs ont lu l'ADN de 51 chiens : certaines races européennes seraient nées au Moyen Âge",
-    "summary": "",
-    "source": "Science et vie",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbHFUVW9aRWllUGYwNEp1MmUwNGtPNzh5OUEtTVhUcFIzOEdjWU1OcFFCdnFZT3JVWFJ1Znc2YkRoZTlkQnZKc19ia3Vqb1pXZ3BicjYtRmRnb2ZMaUhXN0Nlc0J6Tnh0cVozZWQ5WF94VlJ4WFBOQ3p2RXhLd0hMRE55aWRQT2hwaVp6VVBNWDR0QUlEWVotSGFHZ0g1amlFcWhwU2JMRVEwcEVkZm1tc1QyWmtYekdINTBmN0ctY0JSOWV3ZjAwU0lmRHE3V214OTQwYUs5eUlkdW1lZkg2VnpvWlNlWnY5b1hKRkdoU3Q4MENia2JibDlnQ2pmQQ?oc=5",
-    "date": "2026-12-16T17:00:17.000Z"
-   },
-   {
-    "id": "ptbzqf",
-    "title": "Le nouveau tokamak de Princeton à la recherche d'un modèle économique pour la fusion nucléaire",
-    "summary": "",
-    "source": "Les Echos",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdUZpUUZIMkJwQlFGdHhuVTFKajJhUGJlcjlWQTFJSGFrOXBTWjc2cjA5OS1RSVBVR1ZGSnVHNWd6VmlfWHBDXzNRUTJINnJ3akxXSVZxbnRsTkxwcEhHeVhHeGcycGxYQ0l3alU5X1pLX0JvYkUtdGJrOFozV29vaVA3M2FoeGtQbl90QnA4eERuQThVeVE0NnB5eFFVdlNmUWtieTVoWG1JejlvdXU2elVka1JQcnY4bVdsQW1XT3hRR3diM2ZUQzZvVzJ1NFpvTGRiMElVQVFLMUljQUlXQkZqSUd0V0ZfcG9taXN0TnhVNTNkWDVBS3Vn?oc=5",
-    "date": "2026-12-16T16:45:34.000Z"
    }
   ],
   "quant": [
@@ -1070,6 +1070,14 @@
    }
   ],
   "espace": [
+   {
+    "id": "1waukpg",
+    "title": "Culture Geek : Apollo 8 et Earthrise, le voyage qui a changé notre regard sur la Terre",
+    "summary": "",
+    "source": "KultureGeek",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdTc2dzB6WTgzMVRBYlQwaDZad1p4MUtWUGdTNWp5eWlKckp6U3NFakNZVThwRVNwS00wME9GWmtMeGJTb3dxbFVoQmxTc2xJN09zekFjb2NuTVd6MjE0RHZaanludmpIb2lSVDdWcUxqcFRFYWRORFJWczZJc1A3TE4yV1dvM24za1c1SDJiTQ?oc=5",
+    "date": "2026-12-19T21:23:00.000Z"
+   },
    {
     "id": "l995v5",
     "title": "SpaceX : lancement de 24 satellites Amazon Leo par Falcon 9",
@@ -1619,20 +1627,20 @@
   ],
   "animaux": [
    {
+    "id": "ebzmn3",
+    "title": "Comment nous allons en finir avec la maltraitance animale",
+    "summary": "",
+    "source": "Mélenchon 2027",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5eE5VTXE3Q3FZSmwtVUM0ZlRxNjdJUWE2MGdpWnlmTloxQ01RaHpTUzNxamxSYnN4MmU2YndadmVSeHZ0ajRyS0hEOFB1OXV3SWotWGFpTkJXSFozNmYxTGVzbTU0c0JjUkpDclMwNF8zYk1XYXlkdC05WQ?oc=5",
+    "date": "2026-12-20T03:25:03.000Z"
+   },
+   {
     "id": "sbmb14",
     "title": "ANEF : Un faucon lanier retrouve son habitat naturel au parc de Béni Snassen",
     "summary": "",
     "source": "Hespress Français - Actualités du Maroc",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOWRreWVRcGV5clprOVdvSjUwTGxnNjF1M0JNQmNyV0VFeXJPS2FtOEEzZE1ScklPY19WR2oyTHJiSmtld3VHblNGSzlzVDNLOFhhOFN6QmduUGJRNUFLUUVkWTZtSVp0R0JPU0xhR0d3R0xCSW9ZQmV6aXJkSHZORFFVbEdxSkRzNDA5U3VkczhQTUNIbDBhUWgwaXFxMlJyZGFnai1TUDNIX3ljV0w4?oc=5",
     "date": "2026-12-19T08:50:00.000Z"
-   },
-   {
-    "id": "ebzmn3",
-    "title": "Comment nous allons en finir avec la maltraitance animale",
-    "summary": "",
-    "source": "Mélenchon 2027",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5eE5VTXE3Q3FZSmwtVUM0ZlRxNjdJUWE2MGdpWnlmTloxQ01RaHpTUzNxamxSYnN4MmU2YndadmVSeHZ0ajRyS0hEOFB1OXV3SWotWGFpTkJXSFozNmYxTGVzbTU0c0JjUkpDclMwNF8zYk1XYXlkdC05WQ?oc=5",
-    "date": "2026-12-19T06:59:56.000Z"
    },
    {
     "id": "oauqhd",
@@ -1854,6 +1862,14 @@
    }
   ],
   "sante": [
+   {
+    "id": "1mf8ac",
+    "title": "L'IA peut-elle vraiment créer des médicaments ? La réponse nuancée des experts",
+    "summary": "",
+    "source": "Doctissimo",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU1BMUktMTkhydzNNQ0xhSWdNTFluazNRdERnaDh4OUJmWlNESEdzeTFjQTh6cFVjc2plSG9fM0tvQXJsRWlXU2hHZHpKNEhRMVlHUWJLQzRrOFZKcmx3TlhMZTBYbFh0ejJIZTczMGhtWUV4SmFRMWtSNTVGMUxmNVlVbEsxaXA1RkdYZnhIRmFlWWNXZ1k1SXZReWRGeG1DLWl6WEdBb1FxcWR1d2w0Q2g4SXl3aHdTclJBN1c5YVBRXzJ4cUdSWQ?oc=5",
+    "date": "2026-12-20T06:01:16.000Z"
+   },
    {
     "id": "3ga3e4",
     "title": "Une nouvelle pilule anti-obésité arrive en France lundi 21 décembre : le rival de Wegovy va-t-il le détrôner ?",
@@ -2165,14 +2181,6 @@
     "source": "Capital.fr",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdW11UTU4OU40VHRVazZVMU9NbDlFc21QR2xhQlNBR0l4cUY3WUVLVndUM2daRzlMT21Pb2NyUUtORmJfZFYzY1g0YlNPQ0sySUpNUXpDWllURlNBcE1STVF0andHNXBjcDlFeW9lOUtlUUI3ZS1Ya3QzM0xjVklrbU9pOEswOEhPMjZ2X3dHNHF3d003Q053eWw5alBTN1Bkekl1M1o3NTdpOUdJbFQwSkJLaGNsRXJHZG1IY3RqVHIxY2ZBRnExeWEzRjJ4VkZFVHdXeDFTMmZJdTB2OVQ1NkkwZ1Q1cXRYTzk0?oc=5",
     "date": "2026-12-15T11:22:18.000Z"
-   },
-   {
-    "id": "p63p07",
-    "title": "Le Zoladex n’est plus remboursé à compter du 15 décembre",
-    "summary": "",
-    "source": "Le Journal des Français",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaHJUX2V6TE9hbDFyajZvTDRrNDRTN1oxeW9jS1lUTUJJeUVrQmJSUmNyd0dtRVBGZ3I5NDZHcHl1U0hKUG9fX1F5blRrUEFldE01SEZLOENmZGtEOEpoc05HWUI3a1czRUF0dHZDVmJXN25nOEEyWjlRNWpOWTF6aGd4X2QyRkNw?oc=5",
-    "date": "2026-12-15T10:31:47.000Z"
    }
   ],
   "soli": [
@@ -2198,7 +2206,7 @@
     "summary": "",
     "source": "Le Dauphiné Libéré",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNldOYURDMm4tVmw4TklORDI5WmFPWjZ2M0FYbnhta2tWZmoyNzdReF9nMEMyTHhmZzNJSmdYQzc5YWRMUlF5OWh1OWJUdzF3alhtVlZ0bS13VGNvQnlTTjlac1JvMGNzM2wwSDJoMWc5YWkzQ3R1TjJIQU5iXzVaMnRRWDk3dmFRNWNRc05iNmRzWUpIRVoxa2pJNF8?oc=5",
-    "date": "2026-12-19T00:17:54.000Z"
+    "date": "2026-12-19T04:47:54.000Z"
    },
    {
     "id": "u1lshm",
@@ -2863,6 +2871,14 @@
   ],
   "art": [
    {
+    "id": "1x9s7n7",
+    "title": "Saône-et-loire. Fondation du patrimoine : votez pour soutenir votre projet de restauration favori",
+    "summary": "",
+    "source": "Le JSL",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOUxLOFdYbGRxTkJtaGxRaDNUdWxYeUJVeUZxY2dhZkkzMmdZd2lSbFp4cjhzc29kVjVCcU1jdnJGQVRLOEtKRDlra3NDV24zNHZyN1R0ZW95ZzBKYW1MNWFUSVpLWlR5X1pOVndiTXkwc1V5NnhoNE9pTmhVbU9zMExRT0hFazF5TFhiSWp5dU05SjJITFJwTlpmMDd0aUJGS0ZEZFROcnpnaE0zU3p3NXBVY0F6TzdQdk14SDUtenJSa1FpeTZr?oc=5",
+    "date": "2026-12-20T06:00:40.000Z"
+   },
+   {
     "id": "h3az4i",
     "title": "Restauration de statue, visite, chantiers… l’année très riche de Goulien Patrimoine",
     "summary": "",
@@ -3173,14 +3189,6 @@
     "source": "L'Indépendant",
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQnFkT2FRc2hYQTcyOGxaZ3V1aVRXLVlyUWQ3UW12M29rWTBoVzFVSTV5Y3ZsRXhOd1Nkb0N2ZXBIMjhkdWYxamFtSGZtUzZQd0gwazBmcGdJc1FLdU1BRjlzY1kxcldSSEtxZTNPNlRRZWF4LS1wRUxwMk5RVU9KaTlFdEFpRjViX2FMRHhPcHNNWnRzenZBbnlQeHVObE5zRFhHY1FoN2JMQVVTaFE2T0pVVW1CQUQtS0pGaTlSdHdWbXZiLUdlVmE1cno3WWtMZk5HeVo3YzhxNkdhMGFpNmhNMzFXdklS?oc=5",
     "date": "2026-12-14T17:54:00.000Z"
-   },
-   {
-    "id": "1el7ba2",
-    "title": "De la Citadelle à l’espresso, l’Italie renoue le dialogue avec Damas",
-    "summary": "",
-    "source": "AGI",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcjFsRExrcno3a2pCWTUyc3JoZmlIQXFITFBKVk9qSXVVSmlRNFJvNHFwLU54YndnaXNJVFdjSk9MREJYcEVab0ZkX1AxNWxsRnJnVnhfbElRUUpSbnItNXhDdHR1SmM3eVZpNGlrVUFSd2Eyd200WFFSMEpJS0ZfMy1NdnAzbVVfV1p5U1g3bllqeUVKd2djQWRiTjk?oc=5",
-    "date": "2026-12-14T12:18:49.000Z"
    }
   ],
   "local": [
@@ -3506,6 +3514,14 @@
    }
   ],
   "insolite": [
+   {
+    "id": "8f3oip",
+    "title": "Un duo insolite a fait rire les enfants à la médiathèque",
+    "summary": "",
+    "source": "Midi Libre",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGFuWG1xdWZOVlVJY1ZQLWN4S0VxeDVZR1BtVEFMUkNSU1JjN09yQUlia0djSjUzWmhpQTBJWDlheFNKZ1RWZWoxaGY5TjJ5N05MdWI4MTBERG15T2dhMk5RamsyRkRaOExOQlFqU0dNNHZWRzdCREo2VXZ5RG1qTURSbGZVWmJxZkJxeGNhR0drRlNMLWpkUmdUODFVUkJPWFJKM1BvNE4?oc=5",
+    "date": "2026-12-20T04:06:00.000Z"
+   },
    {
     "id": "1vseto7",
     "title": "Noël 2026 : 7 idées de cadeaux tech insolites (et vraiment utiles) dès 18 € sous le sapin",
