@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:57:01.355Z",
+ "updated": "2026-12-24T02:36:46.274Z",
  "themes": {
   "objets": [
    {
@@ -148,6 +148,14 @@
    }
   ],
   "rech": [
+   {
+    "id": "da5e18",
+    "title": "Le double impact de Hanoï dans le top 10 des événements scientifiques et technologiques les plus remarquables de 2026.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMVA0T3p1UXljSWFSMUljbUx5VnluU3ZTZlprVWVIVFNpa0ZiUkZwS25xaDVyd3RtdFpic1BreEM3RzhHZUduaFpJS0c3SUg5T25CaHVrRHRDTHZ3dTB2Yi1ZT1JGdks3bzFoVEJvNEJoeVhjbHo5RHBiMHFaNmtUR0RUWXJibVB3NUk4b2FUekZjdnZXOFRyWVlCVFh5ZFJMUGFEUjRR?oc=5",
+    "date": "2026-12-24T01:40:22.000Z"
+   },
    {
     "id": "uftqhu",
     "title": "Hanoï compte deux événements notables parmi les 10 événements scientifiques et technologiques les plus remarquables de 2026.",
@@ -459,14 +467,6 @@
     "source": "وكالة الأنباء السعودية",
     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8xelJ3X3JueVN4YjFtNVRqNXVXcjR3Tm55ZUxNZ0ZtREZaMHZudUp0S2w1elNoR2ZVeHBEWmk3N3BJUXpSMFctNDBR?oc=5",
     "date": "2026-12-17T16:15:22.000Z"
-   },
-   {
-    "id": "1yzlrvq",
-    "title": "VATES étend sa plate-forme à Kubernetes",
-    "summary": "",
-    "source": "L'Informaticien",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWZlM2hYeGt1dktsVFFjeVFIdlRWU0FkcDNBMlZyWE1WeW9vQWktNkFnMmtoNGZDWDJKMzZvMzZoenM5NHpiNWVyTUE0Q3NEclVCQS0zVGE4bFhLS2d6aVB5dXl2dHBwOHdsZWU0cU5pV2hlWGlyS3hlY29JT05qREdOUmVtTFFZOU9pQkFNYXhxOW1VQmd5dm5RUWY?oc=5",
-    "date": "2026-12-17T15:27:01.000Z"
    }
   ],
   "son": [
@@ -683,19 +683,19 @@
   ],
   "science": [
    {
-    "id": "lwaig4",
-    "title": "Neutrons ultra-froids : record mondial atteint au SuperSUN de Grenoble",
-    "summary": "",
-    "source": "magazine GEO",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcXY4bjB3YXFab0JsLUtPNTRyamtOVGZZeGYxTDBwXzB2WG51eFZhV0M0STVVRGNuMlAxN1YtSG5VVTN4VlFXc1VzUDBrdXMtOEpuN1pRSE9EbFcxY05Jd3VUZmQ0TDl2MW9kb044MEVra1BCeW1oTXhzNlByWGFiTTZUMkpwMVRBTm9tS0o2OUdEYTQ2MWNwYWhUM3pCc1Awd0Flai1hb1dYS3VhVHBjQzN2M1B0M0ZYNW5aUGJ0MWt1TjhWOXFnUzJOR3V0cVFCSTJzdE1XR1dqMnNhdV9va1RlYw?oc=5",
-    "date": "2026-12-23T18:02:00.000Z"
-   },
-   {
     "id": "1037yw",
     "title": "La supraconductivité approche de 0 °C : cette avancée annonce une révolution énergétique",
     "summary": "",
     "source": "Futura, le média qui explore le monde",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSERLNTdod1IyS1A1Y043TGtxTHBnZWRZSHJvdXZhX09fYnZ0elBKcm14TjR0bTh6NmdoQWlfcWwyWGZpbnhubFF5Umt3LUFRTWpVV0JyTy1TSnlfN2hkQlBXMzlmQUdmdXhMMzgyUkFSaFBXZFJSSm15dVZKSlhEaE53N3pxNW9lbGMwRzF3aTdPZVZCQ3c4WnRlV0ttcWloT2cxVGNKbV93SWwxSW5BYTYtMVlxVm5Qa1NTRmxXam9wc1BSRklEN3lkdkU0SVhNSFJ4bTIxd3F6VVM5?oc=5",
+    "date": "2026-12-23T18:02:00.000Z"
+   },
+   {
+    "id": "lwaig4",
+    "title": "Neutrons ultra-froids : record mondial atteint au SuperSUN de Grenoble",
+    "summary": "",
+    "source": "magazine GEO",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcXY4bjB3YXFab0JsLUtPNTRyamtOVGZZeGYxTDBwXzB2WG51eFZhV0M0STVVRGNuMlAxN1YtSG5VVTN4VlFXc1VzUDBrdXMtOEpuN1pRSE9EbFcxY05Jd3VUZmQ0TDl2MW9kb044MEVra1BCeW1oTXhzNlByWGFiTTZUMkpwMVRBTm9tS0o2OUdEYTQ2MWNwYWhUM3pCc1Awd0Flai1hb1dYS3VhVHBjQzN2M1B0M0ZYNW5aUGJ0MWt1TjhWOXFnUzJOR3V0cVFCSTJzdE1XR1dqMnNhdV9va1RlYw?oc=5",
     "date": "2026-12-23T18:02:00.000Z"
    },
    {
@@ -2039,11 +2039,11 @@
     "date": "2026-12-23T17:00:03.000Z"
    },
    {
-    "id": "6qhwr3",
+    "id": "1fmxis1",
     "title": "Cancer du pancréas : une patiente porte plainte contre le gouvernement",
     "summary": "",
     "source": "Le Quotidien du Pharmacien",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc2UxeUtDSlp0WktlYVh4XzJQOHZ0VzNtMFcyZGJIenFrVE5IRHpqaWNmbVdrMjB4RnAzbU9CTWpSWTVoXy1lQjBkTGlESk1TWXprRFU5ZkROVzlWdmRGa2FlVkRCR2NBTjFSTVFHS0hoejhNRHNWZzRSZ1JIVzUyd1l5SXRBMHBJamFEUHdxS1JOYWNHRnJ0SWVvcGtkN0JtYTBiLTRkNVVMOVE1bDBBTExxeEliYUVFbDR6ek1kSDRlZ0s2N1Z5T2dnUXl1dmo3UkszSWFQdm9EMzA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOEdkX2JVTGJPbnRzU1RzRGRabm1PSlZDN2s2VmI0cVp4OHVCbzhVVTVYWXduUkFxLXRCQ0duSWE2ZURMNjE1elROdGY4UUVhOWZ4WEF4eHZXV2IzZW45VmlhdlB6SHFLUkNNQjFVMmhuemlzMVJsdndMXzhSOXJDcjdDdnNEN2hpRm9HbHBsUVlTdGZET1ZKYVNzdkUxa1I2RlBDRHJiVDZGNWVjc1RnNnpRYmh2c1lUcXpHS2R4YlkxM2dodnBRYjRGRUlsNTMtSVJoejRPUmVZQQ?oc=5",
     "date": "2026-12-23T11:32:30.000Z"
    },
    {
@@ -2101,6 +2101,14 @@
     "source": "Pourquoi Docteur",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR1pxOGlEdzF4Rkh3b2hONXUyNTQxWHVfM0I4NS04MlQ5UXIyY1FjbTRTbHFUZkQwc2ZtNnBqako0Q3pxbDNaNmdhVmphMkFjTWdnOGxtNHF0UjhwYk1lMFdEbTFzLUpPQWxFdndfc0xoVW5EM1l6RXpKaUdrNUlKbnpjTHFINVVqWFJnMHEyMTdWenM2ZVQzMDRHcUpRdVZ4M2hrWHlfYV9wNVhRZS1mUGhjUlVfQQ?oc=5",
     "date": "2026-12-22T13:25:00.000Z"
+   },
+   {
+    "id": "6x5e7g",
+    "title": "Intismeran, Rasonque… Ces nouveaux médicaments stars de la lutte contre le cancer qui vont forcer la France à accélérer",
+    "summary": "",
+    "source": "Les Echos",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQkIzUDV3NnlSNDZBSjB4ZDIzNE5fdlM4WDZLZlFhVEhHajVSeXVNTWdmem1sMGtQLUJhY1ZBTlN2dVVIMW5PRll5LXVmcW9zUHd4dXJVbUhiTlZKc2FpQ1BDbEU0ZHZtWHFBU21nZF8yeHdwMEM5dEVHNVVxaUhrY0V6UzJWMXdIaGRieHJoQVdPQ05IeFdLMmFLcXdSZlp2OGQ5UC1wN1RXN213alFhVlhpM0lYMFlSNUJqSEtSN283X2U4dDJXWVlyQ2NVazBJR1VKRWpJTGI1UXZYVU1QN0phUmo2aDZsZ2VBdllBU1hTRFVyeGt4Q0xabmNMZXNleFRDZTh2TnJtNElnUVhMelVn?oc=5",
+    "date": "2026-12-22T13:06:53.000Z"
    },
    {
     "id": "nplj7h",
@@ -2333,14 +2341,6 @@
     "source": "Pourquoi Docteur",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHR5YlBrOGJIWlIyU0xlUHBBZlNpRUVoTVpRSmFKSVBMaWFUQ1VWdzhuWTdLZ25Ya3RmSmVvTlFKeE9hck9VMWdFaTdaZjNLNmlra3FPS0syUEFfNmRUbTY2QlJBZUluTDRrdHVxTnFYMzg0YTRCNVhqTmQ4WEl3NXp3ZElBcHFVQWx6ZVM2aldfbGF4aFNLQ2d4OWNXTV9KcEhNSElGZmczVWM?oc=5",
     "date": "2026-12-18T06:55:00.000Z"
-   },
-   {
-    "id": "1tqk1qo",
-    "title": "Aucun médicament contre Alzheimer n'est remboursé en France, tous jugés « insuffisants » : près de 200 € par an payés par les malades",
-    "summary": "",
-    "source": "JeChange",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdEFsYVR1U2ltSDcycm93dWpSMVMxLWVfNW8xSkl4UzdfcGYzcUg3blR5VVVTWWF2ak9vMGVKRWhhTkFQXzV3NEloUnRGVm56YnZ2TGh5eXFmOVlPSnN6bkpFM3cyaTg2NGRPMkxpZUJ4MDdDWnR5QWRoOVJZSmhEdWwwTm5pOW5udjdxT0cyXzN0MDVzMmVXZ05oMmIxZ1R0Sy1DaGZGWVpIWmM?oc=5",
-    "date": "2026-12-18T06:07:00.000Z"
    }
   ],
   "soli": [
@@ -2375,6 +2375,14 @@
     "source": "lanouvellerepublique.fr",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQU5jWlNZRUc2Yk5tM2k0R0R5XzFQcVlyTkItaEVRd3NlTWN3aTFUSnBpSlJTSUlfT1VxYllDMHV0bGJNenJ1T01PQ3FxalY3VTk3VWt3UXk1OW13TG8zM1R4N1hWbXFTS2pFLXdya1dGZ0hzeERncVREbU4yMWRXVi1OYkhBMXpDQ0NBdm83bHFfU2MxOTJXeGV0bWVCckZqT2Rpai1wNDlNakt1cmtXMVVob1A2d1RoZXBvZWwwOVMxVmtCd0lXQXloNFZaeDdLUEV0X2stY2RBRFEtSkVLS2pCUWdhSUlDdEdwZm5oV25mZDQ?oc=5",
     "date": "2026-12-21T13:51:31.000Z"
+   },
+   {
+    "id": "1kjss78",
+    "title": "Noël à Auxerre : l’épicerie solidaire gâte les enfants des familles les plus modestes",
+    "summary": "",
+    "source": "mesinfos",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMENEN2pFdTJoWXBoOHdqNnpPSHFadDJNSTBla1c4OVFwWVVLR3gyWGxvaEJ2R3NYV3hZZW5JRkd3dzhiUjNNZVU1Nm9fbEdjVExXcHFQM3JvakNNTUIxQmtaUUpXQ2ZVWlBuU0tLQ0R6aUROd2NJclNFR0tBQ0xIQkQ1ODI2YVJONnFfa083Y3Q0N3RRZnhJUEswc1hkZXZUa21xd0hZY1N5OHVvOWRkcG50VGk1UTZaSHpROHFSeWc4VWZkSmh4Uw?oc=5",
+    "date": "2026-12-21T11:35:00.000Z"
    },
    {
     "id": "z2agg6",
@@ -2655,17 +2663,17 @@
     "source": "Made in Marseille",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFpNVXk0S1I1eEV1clZOX3Etb2JSaC1hV1BSM2dfbGtJc0N5VzNiaUVOa2pXcmpac1hDV1FvOVZQMzBvbnV3S3RoT3pzc1JaUmdCUUlHVE9ERmgzcnVPSjBrUzNzUmxuNUo3emNHNUlKbEpyclVDdUUtcDk2dktlQzBERW5NMktrYUJ6M2s1UWhaYkItZFV4cGc1MUpEdzA0Vzd1dTMwNmxuX28?oc=5",
     "date": "2026-12-04T10:19:57.000Z"
-   },
-   {
-    "id": "1m2mwu1",
-    "title": "La LGEF se mobilise pour le Téléthon",
-    "summary": "",
-    "source": "LGEF",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXWFVVZlRoTHZIRWNZOWJJalRfQVUtSW0tZVREX1RQNlZheW1ob3h5Z3BxTGUwWU5aQjBjbGdXQUdBYWdvakZubFpxMjRUemo5WlBPSDd2LUxvWEcyZkdXVkJrUFZXUnNtMVR2SkxGZWh5UQ?oc=5",
-    "date": "2026-12-04T08:47:20.000Z"
    }
   ],
   "lois": [
+   {
+    "id": "cndc2k",
+    "title": "Trois projets de loi adoptés à l’unanimité pour améliorer les pensions de retraite et de réversion",
+    "summary": "",
+    "source": "Lebrief",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbFlsVG11ZTdwQjFLcWVxSXVQcXp0aFpDel8wQXVfY0hHM00ySE9JM3Z0VGRyaDJ0b3VLYVA0WS1KZXBfNnZLaEpQR0JKaEhxTjVPNVd0c1JCcVpYM3BRYnJ4dkpTajdGQ1BBS0JGNDVCNGRXOXpDdkpRZER6UV9nUks5ZGJJWnJfSWluT3F2aG53QlhQclcyUzZSYzdjSk0ybXhvby1zRHV5RUZVQkNkM0Vya0F4MzJpckc1RndzSFFDS21BSU9BMWFFVQ?oc=5",
+    "date": "2026-12-23T18:52:00.000Z"
+   },
    {
     "id": "9kv1mt",
     "title": "Le social en 2026 : on rembobine",
@@ -2977,14 +2985,6 @@
     "source": "Nice-Matin",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFQyMEpFSEo5ci1FSlNCUnQ2SWZKaWliY0luVm5Mc21XT2tZRWhDYzlyVUxNc2NXV0FqYkN3U2VMQkNmQmtvRHJoSUJFM0thaDlFdmdyaGNHQ19RaWh2cHV5STBlNEFBeXduMWtjUVJRSTJvMGtuNktBTHppY3I1UGJTZ1o3b0ladF95eGp5UjktdDI1bEptTnZTVE9zX0hucUk4M3AwSV9sN1VpQVlxbm8xN3FsOWFoUWhoTkptd05nVTFjcVNTbnhfWXNGb1F5VzI4?oc=5",
     "date": "2026-12-17T20:22:03.000Z"
-   },
-   {
-    "id": "1bva3tl",
-    "title": "France : le Conseil constitutionnel valide la présomption d’usage légal des armes par les forces de l’ordre",
-    "summary": "",
-    "source": "Anadolu Ajansı",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb0ZfdFhWcmIzdnlhQUhhcXYycUJsZVBxSm9mX0UwalUxTXJNbWhRX1IyZWs0Wk1yMkhRVXFBR0t6QXVnSU9yeXU5VmNKbzV5Z2pJT0VIcEdKZkN4RW1MQkkyQlFmRDBqZlpsM0hpeGc1RjlIb0p3ZnVjT0hLVjJ2WVZwQ2FjN0VzVWNLR3F3WVN2REY5YnlGdURzSTZ3aTFPRVVMeUNsWHVmU1hlWFg2bW81V3FsSHIzc2xfdnZ6RXBZRnN2WmZ1a3dNdi1xYkRObmRERlRPR09DOGJ6VDFERjNuTnctNldCOHc?oc=5",
-    "date": "2026-12-17T20:14:30.000Z"
    }
   ],
   "archeo": [
