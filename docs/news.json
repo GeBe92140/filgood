@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:22:44.695Z",
+ "updated": "2026-12-26T20:52:14.989Z",
  "themes": {
   "objets": [
    {
@@ -683,6 +683,22 @@
   ],
   "science": [
    {
+    "id": "6qhiwl",
+    "title": "Des archéologues ont découvert deux salles pleines de poteries vieilles de 5 000 ans qui nous révèleraient l'existence d’une distribution organisée des vivres chez les Sumériens",
+    "summary": "",
+    "source": "Science et vie",
+    "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQZmdkUTM5andRWURUbWtnc2lqbzRnMDhydDBjTmlCdXhVS0s1RmNnLWpieGNFUkR3UjlDUURkN25IY2lXMXR6WXQ4bzNXZUV6UEFpWHBHNDE1V3cyLWYwM2licGJUNEFNNnp2dHNuTFRyNGtZdnpHaTVfU0xvcTlDVXBqekx2R3A2S1Rfc1VFNDZ5WFRYMHVLYnNKM2xocHBpbFRrSnhPS0Uyc3gxTGhfNTk4bm5QRko1VEs0RWppS2JibnU1dnNVUWdPaERWT2E2Y0ptbTNBeXNMRjZjNTY2NXFoWWg5UDQzMEZjVThmcFB5bFJiUnBqVHp5NFA2UzB2eFprQWdROWJ6Q2JnSDlzanpkTVBBV1RqRmNXcXVuNGEzMDFnS2I0Vlphdkg0Mkhkd0JEZnltdmdBajNIOGZKZXdveDR1Y294NXk3VHRGYk16dUFiZjhjdQ?oc=5",
+    "date": "2026-12-26T20:00:09.000Z"
+   },
+   {
+    "id": "6ip8w6",
+    "title": "En 1990, un astronome a réexaminé des photos vieilles de 9 ans : il y a découvert une lune cachée dans les anneaux de Saturne",
+    "summary": "",
+    "source": "Science et vie",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQdms5OG5vMGJQMHN3ZDhqVzhiVFlwcXRzd3N5NGhUdEZNbk5ubE8tdF9DaElLZUtOX2Y0X3BhTnBJUWU5WUpPUXpyR1E2d0FpZ3RqNnhmZFUzc1dJYng3ODVyOTctZkdGWEdmSFdDR1I3SEZYbzF5X1d0ODhxUF9Pa3ZtNDBHRk40WEY5aV91X2xpOFYycmNHZXFqR2IxbFNpanlvaXkzR2YzVlB6RDFNTnBUb1hxclltNTE3VzBhLTFlZEhTZzZrWm8ybERGUDdGbWZUVnQ5Y3ZmOFpyMEZ6VmJscTVSUWxoM285N3MtSzB2N0hPUGV0UlozOWpyQWd3Q3F2QldTSWs1cTll?oc=5",
+    "date": "2026-12-26T16:20:35.000Z"
+   },
+   {
     "id": "ndq1bt",
     "title": "Technologie française, plus grand miroir jamais envoyé dans l'espace... On vous présente le HWO, le futur télescope de la Nasa en quête de mondes habitables",
     "summary": "",
@@ -985,22 +1001,6 @@
     "source": "magazine GEO",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa0pob1lrMG5oLTZiU3FaQV9qc0NPYjN2eFk3bmFaVkZ3NDNGb2Vtb0MtX2FOWUVnUXpuYXNZeTRnZjJWUWxVWGNSaHN2N1ZxYlhzVFA4VlBlTTd3UWt4dHIyYVhzemZ5ZnpUaEVHRmJ0akFjTU83ZE01MFhhWHJlQmI3ZzFqLV9DYzg0Z3QtMHBCekZ1SXFXT1FUeUw2dWRJNHhubHR4Nk9yb2ZBcjFscFZGU3p2X1RxeUhjcW9tV3g?oc=5",
     "date": "2026-12-22T18:42:00.000Z"
-   },
-   {
-    "id": "1mjw5f4",
-    "title": "« La science de demain ne peut pas se construire à huis clos » : alors qu’Anthropic bride Claude, le français Mistral veut mettre ses IA les plus avancées entre les mains de tous les chercheurs",
-    "summary": "",
-    "source": "Numerama",
-    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPbDlSSy1DeG5rY011QmRqOXRrUVBEbFpHY0ZFTkNmUGNCQ3o2LTJ5TEVqaWQ1Vjh1RnNtUURkX3dXWFZiVm9jZ3NYVXBVY0VUc2t4a2tncVNTZTdsOFE5MUp4RWEzY0M1X3dUYkJzel8zTHN5S19IWnpycUZOU0c1XzJQNVN2dk9ZV1hRdVRpTmJMaUFld012NXRXbEhZdXlqSm1nVUUzVlVUTHBjRTM2b1cxUWxfaDFPR3QweHdRYlVBRm1zV2VHVFFfWkpXU0l0N3dnUmp4Mk1wT1Q2TkNDaXpuczRZRTVjRmRGVUlQQ2dzWHEyTm1lY2J2UWVZU3k2NHlmTmcwUDl6enZhRmRzRmEwaGkxWXY4SHpXVElZNi1kaUMzVDNrTmpBSmZaaXRyZ2ZIRmNJVlNhUEw3RnZuYzRGTQ?oc=5",
-    "date": "2026-12-22T17:47:23.000Z"
-   },
-   {
-    "id": "29b7a1",
-    "title": "Mistral lance une équipe de recherche Discovery pour une IA au service de la science ouverte",
-    "summary": "",
-    "source": "news.lavx.hu",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkZOTmdkTlRqcEI5VkRhVGkxUjlzY3JXbW1uWEJoemh5Z2V3aEdyX1RhSE9fdGpYdzFsakxSWjhTa0hsZ2FBcUVGQzFlcjdKVjRocHhjMzJRMzgwVTNEd2NuSnFsYkFQOWtQZFRtQ3F6UEZ5ZTZ0RlNCNk1jMy1xT0hxVENHVUxFak9vMDcwNHdOOU1tRDBTWnV4UEtxRGl0U1hSc3ZzaDVzdV85a3VZRkx1VU9CaVdWM1NGTzI0LTMtdw?oc=5",
-    "date": "2026-12-22T17:47:18.000Z"
    }
   ],
   "quant": [
@@ -1319,6 +1319,14 @@
     "date": "2026-12-22T06:14:39.000Z"
    },
    {
+    "id": "shvl2y",
+    "title": "Énième report pour Ariane 6, dont la dernière mission de 2026 est décidément pourrie par la météo",
+    "summary": "",
+    "source": "Clubic.com",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0NkdjY2aS11YlNJY05GVS13ekg3dzRiNl9hUTY2V2ZKeWJKUUhBLVRsU3lSVGg4dmhaQThmTFRDMGFXcVhQeC13ZjhLVjRHZlp6WWFEMlQzS2pkdGhoQzNDVEN5a0QtX2luZU9zZFBQUmgxYUtuVjNqSGY0MG9rYmZMb0pGSWIyRHNESWx6UmhEVnpMeHBDd1A0LUdKZjc5NVRDRmY1emJXSXhsRGd0SlMzdDNBRzZpSm5yeFhRelpyTjVxdjRPRFZRa0oxbXV5MVVWRnJ5ZHQ?oc=5",
+    "date": "2026-12-22T06:01:00.000Z"
+   },
+   {
     "id": "125cf1i",
     "title": "Starship franchit une nouvelle étape, se rapprochant du « Saint Graal ».",
     "summary": "",
@@ -1405,14 +1413,6 @@
     "source": "magazine GEO",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEtCS3JJa29jd0EtSXVfSjlfUVNRNHFrYk1NZVA3Nm9XUzd6bEFESTh3TERVeXZnb0tyQUlDOHFxd1pMVEEzcVpEWGlIdEtpQUM2bjZNUEN3MndNdVZ5VF9ybDM4bjc1d1V1X2hCb2NSMFpmZnBYbWFJZTFNQXpvRXhwbmJjUDRHbUtrLXlqNzlnaTgzdGFTaTdnS214UG9sdjNsWnVkTQ?oc=5",
     "date": "2026-12-18T12:23:00.000Z"
-   },
-   {
-    "id": "3erdpt",
-    "title": "Ariane 6 s'apprête à lancer le satellite météo européen Metop-SGB1 depuis Kourou",
-    "summary": "",
-    "source": "Génération NT",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX21CMGtwM1hsdXVYeGhkOUU3a1dtZTVsYUJzR2FobzRIY2I1UC1yVllpTXNBb053RWpoellRaEFXMmx4bmpVWUpDWUpESGozYjJzU3BxM3BlN3J6LVJLRVhidnZ5TzRHZjFycUlmemozUXJlSGpWT2NPX1VieEk3eGtoWnRId2RGN2REdXJjLWNqV1RfWXfSAZsBQVVfeXFMUEZURFdoS1hxZENhN0UzLUdQTnpCNU1QUzJ4UFhOM1NYY1p5RTdlcUJmWG9sNW5aUnlxeVBxSE5EOGFWSm5ybHFPVHFWYWdaMXV6LVhxc05yc1NsM2xqbzh3NVQ4UGtrc0Q1a0hGRnd4ckp5VlpMNnpXcVBPSU95VnNmOHR6Q0l3WTdJQl9YSF9GV2NvWEpRaTdza3M?oc=5",
-    "date": "2026-12-17T16:20:01.000Z"
    }
   ],
   "ciel": [
@@ -1463,6 +1463,14 @@
     "source": "ici.fr",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGg5MnRaYnZvdmtSSGRFcUs0ejBPaE51WElGRy03Z1g3ZmdRa0JkcFFjY0h2V28xZXVaSm14MjNZRGZLcTdaeFVsaTFRS3dKeWZjWUtZZHotMGNva2wtZmFzTXlRUXhHVTRlNFBwcTlSTUZyM0lCY3pKT2hjUjluWFBRdkJGNUpCbTd1Mi1TaTRQOW5ibV9PVk5YdW91RnpnZmI2WHF3VmZFaU5mUGQtcmxqZzdpMU1xdkViek1oRktLdjFNMmdEWQ?oc=5",
     "date": "2026-12-24T08:00:59.000Z"
+   },
+   {
+    "id": "spjtzq",
+    "title": "L’« étoile » brillante près de la Lune : que voit-on à ses côtés ce soir ?",
+    "summary": "",
+    "source": "Star Walk",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd0NZbjV5Q2RZMmJVSDB6QVVlVmZ0Q0c0NDlZdGFJVHpOcWhCbGQyb0xtM3dxc3M2SS1iZGplbVZ4cEpEYUlkMEpBYUxJdFlOVHBNYlRpYW9CaXNpVTZRR2s1cFpxVkVvY1JuTWJDR0E3V1NyMHRRdGFkQ01RVzhvUV9QeU9uWTha?oc=5",
+    "date": "2026-12-24T08:00:00.000Z"
    },
    {
     "id": "y5v09v",
@@ -1566,14 +1574,6 @@
     "summary": "",
     "source": "Star Walk",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OM2t2MTNxMEh3OUZlWXI4QUdOelhCZU4wV0NJNEdKUkJLNVRkOFBBTXNwWWhia2cwdFA1dFBoM3pSZVp5ZmVCRUhodFdWZXQwZ2pKV1RNRUhVTFdDX3JPMzNDMno1Zw?oc=5",
-    "date": "2026-12-21T08:00:00.000Z"
-   },
-   {
-    "id": "spjtzq",
-    "title": "L’« étoile » brillante près de la Lune : que voit-on à ses côtés ce soir ?",
-    "summary": "",
-    "source": "Star Walk",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd0NZbjV5Q2RZMmJVSDB6QVVlVmZ0Q0c0NDlZdGFJVHpOcWhCbGQyb0xtM3dxc3M2SS1iZGplbVZ4cEpEYUlkMEpBYUxJdFlOVHBNYlRpYW9CaXNpVTZRR2s1cFpxVkVvY1JuTWJDR0E3V1NyMHRRdGFkQ01RVzhvUV9QeU9uWTha?oc=5",
     "date": "2026-12-21T08:00:00.000Z"
    },
    {
@@ -2667,20 +2667,20 @@
   ],
   "lois": [
    {
+    "id": "b2zllk",
+    "title": "Mali : un projet de loi pour renforcer la sûreté nucléaire et radiologique",
+    "summary": "",
+    "source": "24 Heure Info",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEZocnEyM3A5NWdlWWpGc0lBb1pndV9PWEh1Yk1jZmhrSE5ZSjZTTmpIdnNEYTJ0MXlUbGFNc2JXWGYtanpXYV9XTjd2MjUyVHh5ejFWNV8tR3BSZ3Q2bC11dzZJZzFaZjRXdi0zajNPZTRkV3I0RFFxX1p0NVRtcW51ZkpwZE9xWFlGbERlQlBIdw?oc=5",
+    "date": "2026-12-26T15:11:32.000Z"
+   },
+   {
     "id": "1xc4cah",
     "title": "Retraites des familles nombreuses : trois mesures à inscrire dans une prochaine réforme",
     "summary": "",
     "source": "Politique Matin",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWG00NXZhTXVXbGRseEY3b19nYUpXb2VKQjZrNnhHVUFWcml1MjJVUThJcUpUNTdVeVMyQkhFWWNlVnpFTmozdmZIbGZzbmd4SHhrYjNrMmtrSmVHdHh3NWpVMVZEYldPUGJMOElKVjltRHdwSU9VaVZ5SjJTSGJBZXdoSkNFOU5nMWFDc3RuX2dVVzI4T291dg?oc=5",
     "date": "2026-12-26T13:19:18.000Z"
-   },
-   {
-    "id": "b2zllk",
-    "title": "Mali : un projet de loi pour renforcer la sûreté nucléaire et radiologique",
-    "summary": "",
-    "source": "24 Heure Info",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEZocnEyM3A5NWdlWWpGc0lBb1pndV9PWEh1Yk1jZmhrSE5ZSjZTTmpIdnNEYTJ0MXlUbGFNc2JXWGYtanpXYV9XTjd2MjUyVHh5ejFWNV8tR3BSZ3Q2bC11dzZJZzFaZjRXdi0zajNPZTRkV3I0RFFxX1p0NVRtcW51ZkpwZE9xWFlGbERlQlBIdw?oc=5",
-    "date": "2026-12-26T12:09:32.000Z"
    },
    {
     "id": "16vmlcg",
