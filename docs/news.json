@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:44:53.118Z",
+ "updated": "2026-12-27T23:51:12.018Z",
  "themes": {
   "objets": [
    {
@@ -1108,7 +1108,7 @@
     "summary": "",
     "source": "AeroMorning.com",
     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQd0ljRDZ2TFlpam1MLTJieFVDNmFwbjBEVVJGV1hfR0o0aXJGNGpmNDJpTU5iM0NrUWVEYkdhcFRPb3QteXowOGUwS0ptTTdaRElSYUJ2VkRna1NKUFRKaHVmM3pWV05zRC1DcWYyQklTcjR4ckpsdGNjZEVRVnF4a1U3aWlxUVVEeS01TzJ3clFTZnpTbEJiYzNpTjJfUXhBUV8xY0cwdVhIRFdtc1ZPMWdTbkpxZ2hPZ2hVdmt2VWNtNEFwS1RURXBybHcyYU5NNHdqWjVvSTQ4TXBkUThZMHFLd0F4ZmRUeThoZWIyMkxVZF9uRUtYamZpVTJaRl9XUUxj?oc=5",
-    "date": "2026-12-27T18:08:00.000Z"
+    "date": "2026-12-27T18:07:42.000Z"
    },
    {
     "id": "sel73",
@@ -1430,7 +1430,7 @@
     "summary": "",
     "source": "Star Walk",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZYmUyWUxfMEx3bTlseWEwakdRY0xIYkNXNFpwc05vVXRHNV8tdW1fR3F5MDhjSVhQQ1gxUzVTS1RWeUMwOWIyU1VNMUc1LUs5VEVFVlc3OFA1amtv?oc=5",
-    "date": "2026-12-27T12:13:28.000Z"
+    "date": "2026-12-27T18:35:44.000Z"
    },
    {
     "id": "5ymv7a",
@@ -2228,7 +2228,7 @@
     "summary": "",
     "source": "Vibration.fr",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWFERlUxQ2hRaE1KdldzYV94REVxb2twVF9rYmRlYkRGVUdMTE1QbHFpNjBVT0NKRmRXSU1SSnlod3BwODltUnhtckV4QmF6OUtiUmo4bHZLMHQ1allpUHJRSWZOazBfRDFtZ3FpTVB4Tk1EV1hPRG5NaUlvSno0VVBsaTdSdzVLb2RIQXlKem02bnFTeVNtZWRxbUh6NmlwQXdOMQ?oc=5",
-    "date": "2026-12-24T05:07:06.000Z"
+    "date": "2026-12-24T05:05:45.000Z"
    },
    {
     "id": "1gei22g",
@@ -2683,6 +2683,22 @@
   ],
   "lois": [
    {
+    "id": "1l679va",
+    "title": "Enfant placé chez l'autre parent par le juge des enfants : faire appel, revenir devant le JAF et récupérer votre enfant",
+    "summary": "",
+    "source": "Hassan KOHEN",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjhKazMzNmpYMktkVk1HUV9zV29SX01iLVVPbDdta0tLcHVXUkhCTEdvUEpjSWZOdnN6SUlISFhacjhGV2NWX0lGSmpIX2N6V2RHTFpiQXEzVm5NOV9Oc3ZocWJESGc2UTlRS1pPdjNucEs3aXNmeG1CQnFWdjkzTlpIYVU4V3R3WmczNkQzS2xCY2N6NE5HVUU3UnZ6elR5czBUdklzUmZ0QQ?oc=5",
+    "date": "2026-12-27T19:02:00.000Z"
+   },
+   {
+    "id": "rvoez6",
+    "title": "Enfants placés : un sénateur propose un accompagnement judiciaire des parents",
+    "summary": "",
+    "source": "Politique Matin",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzdqMFhvd05nNTlFSVQ0eFlrYzQ3Rk9wdmtsR1VjVmlJZGhHeVpBb1BBblhIbFlMRUVJN040Sm1UWS1FSVJaaFVacXVPb1RJSnozbi1BN1BHekdsdnRVSGprTFN5ZTBETHZDem5MbUVLaDRZOUJVbmxwT0F0RFcwbThpcDFaMHdYMnJCRDAtSGotZEFuZWdJMmwtcG44MW8?oc=5",
+    "date": "2026-12-27T14:54:01.000Z"
+   },
+   {
     "id": "1oeiogr",
     "title": "Mali : le gouvernement adopte un projet de loi sur la sûreté du nucléaire civil",
     "summary": "",
@@ -2985,22 +3001,6 @@
     "source": "Lebrief",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbFlsVG11ZTdwQjFLcWVxSXVQcXp0aFpDel8wQXVfY0hHM00ySE9JM3Z0VGRyaDJ0b3VLYVA0WS1KZXBfNnZLaEpQR0JKaEhxTjVPNVd0c1JCcVpYM3BRYnJ4dkpTajdGQ1BBS0JGNDVCNGRXOXpDdkpRZER6UV9nUks5ZGJJWnJfSWluT3F2aG53QlhQclcyUzZSYzdjSk0ybXhvby1zRHV5RUZVQkNkM0Vya0F4MzJpckc1RndzSFFDS21BSU9BMWFFVQ?oc=5",
     "date": "2026-12-23T18:52:00.000Z"
-   },
-   {
-    "id": "9kv1mt",
-    "title": "Le social en 2026 : on rembobine",
-    "summary": "",
-    "source": "Le Media Social",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51aUxxZG9XX3NJRGM4OW83enRodnVRdjh1VEMwWnktcEE3T0ExMjBFOHRGN0tod2VUc1o3dnBzOTQzVUl5cmIydXhlVFFhdVNHSFhHQ3NhbjBfRXN3ZWRPeE5pV1A0Z2twMEZYcUhzbWxZV2RO?oc=5",
-    "date": "2026-12-23T18:25:29.000Z"
-   },
-   {
-    "id": "1d1t794",
-    "title": "Projet de loi sur la protection des enfants : retour en vidéo sur les mesures phares",
-    "summary": "",
-    "source": "Enfance & Jeunesse Infos",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUdSQUJ1Ynk4SF9QQ1NGcmlIV3RCREE3WnY0a0NzaGRqZDlLQWNiLUUzR2UwZERub1dzMGdlaFhLUXJmYVVFeGRGVGlGSVEzMnZza1E4aHNaUlc3VVhCeTdWYjJtMUFPei1aLVdxWGx3OGE0UWs0b0dBcUJOT2djZFBVQ084NDROa3R4a284cXR5NGNmTlA3LVFwSzVmVjRhYlZMRV9FMnViTS1JUnJYSGgxNkM2SFA4SU5Z?oc=5",
-    "date": "2026-12-23T16:34:20.000Z"
    }
   ],
   "archeo": [
