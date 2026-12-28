@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:51:12.018Z",
+ "updated": "2026-12-28T06:26:23.246Z",
  "themes": {
   "objets": [
    {
@@ -675,6 +675,14 @@
   ],
   "science": [
    {
+    "id": "1pkh7cb",
+    "title": "Une horloge nucléaire au thorium-229 améliore la recherche sur la matière noire et les constantes physiques",
+    "summary": "",
+    "source": "KarloBag.eu",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOGNrYi02QjU1LUx3c3lic0lnNDZZM2lxcUROakRjOFgzdGJjRXBkNmNTamtwMnZ4ZVVQeFUtVTkzaXViWDV0aC1RYnRWeVNldDVqM2h5dHMyRUVnVXlJcFF1UnhXQnJCZ2x3RU1fd3hRdmNuX0RCNUFmUmh0aEV1WlJoZzFCa3YxUHlUVDMzY2lQcWNzZFQxdGFNNHdoSFZndFhuVU0wcjJjVDI2d05RN3g0bF82V2w2RXVOWklR?oc=5",
+    "date": "2026-12-27T22:10:02.000Z"
+   },
+   {
     "id": "rlnowi",
     "title": "Élisabeth Giacobino, la face cachée de la lumière",
     "summary": "",
@@ -689,6 +697,14 @@
     "source": "Martin Cid Magazine",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPanIzLVhiUkVKODcxRS0xRjBzUTJLaENtalpsbG1QanU1YUJrdHZfZnQ1aEs4aUUwNGpES2pqUzdseFpGNWRZZUpxemN6UkQxMlh2VVJzOEdmRDc5cFRjZy1DNW1IQVNPSzJHNEdWbWFZTERrRng4TUZfSVVmdWhQb0ZKOFRPUWU2ckp0QndseWpNTVNqNVJnTkRETjZycGliWndJM2JBVQ?oc=5",
     "date": "2026-12-27T11:52:24.000Z"
+   },
+   {
+    "id": "1v0ozdd",
+    "title": "Nécrologie : Alain Gorgues, artisan du développement de la chimie et de la recherche à l’Université d’Angers",
+    "summary": "",
+    "source": "Ouest-France",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNd0h0bHNVdFhOTmt2N1k3MXY4eXBzTVdBZlRHb3A5VG8wem84UHVMVS16QnVFb0prdjRNMzltYzNJTWQzTHc2Tng1SXpldm9WNzVXTDlRWEllZnY1SHRtbDdsTTk1aVd6VGF1anRoRjZBUk5yRTV2ZnBZUi1waE04NmdYUUdrNVotYWYzd1htU04wRHU2ZGtPcU1mMHJXc20xM1RWc2hIaGRBUEVmM19GaWxMb1RuOU9pQ3JsaWEzNWh2SDhFZS04TmxLRGFXbmtfaGs0YUthd01GSEhfeVZabVRjeHZjRzZDc292cXlEUjJiT0g5RVVVTGxsZXJIdmxzZkxMb244T0I1RU5nWTdQTVlOV0pGeWlVcDVrQjdacGlyUXpB?oc=5",
+    "date": "2026-12-27T09:05:00.000Z"
    },
    {
     "id": "1phuyvm",
@@ -785,6 +801,14 @@
     "source": "La Presse de Tunisie",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CNHYtN1J6M3JCWDM1VEwxdXhJR0tCNm9NVDQyYVk4M0E1b1JNTjFtRU1UWVJ5LU53bkpWaUN0c3hGbmV2emZmZUpTejVfQnlJa3RpZER5Z3l1ajJiOVdZMXJFQ3dtZXByQ0tNM0NvTDF6UTFhbkRKQWlXRQ?oc=5",
     "date": "2026-12-26T08:23:21.000Z"
+   },
+   {
+    "id": "ntn5x3",
+    "title": "Gia Lai: Khơi nguồn sáng tạo từ giảng đường, trường học",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmsteWlwV1ZqNXJZeUNMbkVmT0xHVzE3em11cjNYaFhudEpJR2ZzaVVybGNsd09NeEFKQ2x5QVhsRV84UVRqdHpvRFZzaGloN2RVbmp3dGlDUjV6ajNudVVTZlU3YlpJekRWU0hDbUpyaWhMQWxvcmJwYWtWcUlRY010RW9WQQ?oc=5",
+    "date": "2026-12-26T08:00:00.000Z"
    },
    {
     "id": "dwg56j",
@@ -969,33 +993,17 @@
     "source": "Science et vie",
     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONUd6elZWN2gwR3hVNVFvYTlFX1YtZHN5WjBzSktOdHh4dDBjT0g0RWhBYkx2aGpoM09XeEVhcmw3RjBDbUh4bVc3ZEpZaUgxT3Bza0p4WmRnVTg3OXZjdFRjMmV0dW1oZ1hkVGUtaTIzX184cVhYYVlMWDllMk0xekhqcUgxeXBqbXFIanUySFFsUTg3WmVSVUloOEFOMHduMmxubnNtMXJtdHFtR1ZBZm96cXFsa3ZLbjFXT1RtSFNhQUl1M09INC00dUFhTThwNmo5MXA3N0g0c19fRkJvenV0RjR5TWt0NWNyclRaUFRzWFF1WWJOTEdxSUExM1dCRmVDWW1fVmd6RUtI?oc=5",
     "date": "2026-12-23T14:20:54.000Z"
-   },
-   {
-    "id": "1hpraxm",
-    "title": "Cryptographie, trous noirs, mathématiques… « La course à la preuve devient la nouvelle frontière de l'IA",
-    "summary": "",
-    "source": "Les Echos",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRUw4NG9IT0ZLWlI4bDNKcVduWF9JNDRGMVU4dTlPWk9KemVPWGRQM2E2QlNGZDJOOExnS0VEVE1Yb0pEajhmZjJsb2dCZlpRaXRnMUtMcVNFUkQ0ZkktSDdmRW1SSWg3ZmFqcWt0VE9kbDRFbVVCdVo0YXd5YVpiUnJOZUVJcWJKUWtWQm5UenlfTWtxcGVmdjQxd2xJUHR2RlVPZ3ZoN0lqUGdiLUpPTFVNRkpkb3lXUnB5NVJWM3ZPaV93X1U0eTg3WmZBazhIbjU3OHFLUEkwMkdGSHpzRTlfS08?oc=5",
-    "date": "2026-12-23T11:00:08.000Z"
-   },
-   {
-    "id": "1hbg3io",
-    "title": "Dans les années 1960, la CIA a équipé un chat d’un microphone pour espionner des conversations : le projet a échoué faute de pouvoir contrôler l’animal",
-    "summary": "",
-    "source": "Science et vie",
-    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNUlg1cng4QTZWaWtZSFFlSXJaZHZ1UmVETm9xamx4Y3pTWFN2bVJ5WkpwYldVYzhTMGlkV3V6NXdxa1J6dXpjelFaRGF1OUxuclhOdnFad2pzUGlha3RuVHhLQUhjSlFoR2NhSHNIa1p6NzBwa0M1OERILU5mVVFHSkpWTVVZQ0MtT3d6TmxWN2RZUDljb2tmNGdYbTdnZVZfQmVacThlck9RMGpSbjAzVldiV2RnVmdvdkNPb2hiaVpSSWN1dEQ1VmhaUlowSXZVUVhmSHR3N1BvQ3ltY252cnBZeGg0R0M4djJJUEhGYlk5UXdnSmVKX3pYVXp5UUVrUWIzY0JHY0dXblo0SVFiMDRrbDlBYWFtbXRiTjNtamo1NExPbzBUZVJTR19POVZoc0pGemdRbw?oc=5",
-    "date": "2026-12-23T11:00:05.000Z"
-   },
-   {
-    "id": "11q02ty",
-    "title": "Après OpenAI et Anthropic, Mistral AI s'attaque aux découvertes fondamentales",
-    "summary": "",
-    "source": "La Tribune",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaHE3RElRa0w0V0I2b2dJc2UtWU5WRzZYWTlsbGRhc0JLeTBHWEVHZV9Gb2Z1V0JETWFWbU9iQTNBUXFVcnBvR3ZTUHFaZlh1WW81RHdqVmpHbmF3NG9CVUVlWkh0NklydG1RV3FVSkdWcUJiV0ZReUVBQWE3VDVjMmQ5YzdSV1BOdzRBSTlaOVl4RncxVDhwa2cxR3VtUm5XSml3ODJON1hNTkFnS3pIcFZzblA4R3FIcXRQU0pyM3AwQmpaVzBMbXp6aHhBbW5scVl4cnc3MEtDSmJJNTM0OUdqdUtDUFZ4SlJR?oc=5",
-    "date": "2026-12-23T10:57:36.000Z"
    }
   ],
   "quant": [
+   {
+    "id": "1ny5bze",
+    "title": "10 prédictions réalistes concernant la technologie quantique en 2027",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RQTZMY05nNkFZRWs3b3lzQkRGdm5NTWpGdE0zMU1URzB5TWlHRS1QQWk2Ym9uOXk4TnNnMjhyTFlkX0psNktmbGMzdEQxSDg3c1U3QWJ2ZmIwdmJBZGx2cFk1Z2EyZkZfRUFGQWNPTXh1WTZVUC1ELVFPVUJjY3c?oc=5",
+    "date": "2026-12-28T04:53:08.000Z"
+   },
    {
     "id": "okaf0h",
     "title": "Pour la première fois, des étudiants s'affrontent dans l'application de l'IA et des technologies quantiques au domaine de la finance.",
@@ -1430,7 +1438,7 @@
     "summary": "",
     "source": "Star Walk",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZYmUyWUxfMEx3bTlseWEwakdRY0xIYkNXNFpwc05vVXRHNV8tdW1fR3F5MDhjSVhQQ1gxUzVTS1RWeUMwOWIyU1VNMUc1LUs5VEVFVlc3OFA1amtv?oc=5",
-    "date": "2026-12-27T18:35:44.000Z"
+    "date": "2026-12-28T02:12:05.000Z"
    },
    {
     "id": "5ymv7a",
@@ -1852,6 +1860,14 @@
    }
   ],
   "eco": [
+   {
+    "id": "fvbvla",
+    "title": "La loutre d'Europe fait son retour en Alsace, et c'est grâce à ses crottes qu'on le sait",
+    "summary": "",
+    "source": "ici.fr",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXpXY3lVV0YtTDFPM1BZWWFpY2ZyVXpfZDR1TGVHbmF6QU9xLVg3Mm9Ma05sQnN3OEI3ckJ3Y2tIbmhsb1gyM2xiLUJfcjJ6WUpSQWNnWEJoN216di1JZnJzVGZFcDdDRmRYXzZuNi1hMEk1cGdITTdWOHBkU1hITjlVMEVhdGo1RjlUY0hTX3JudU9WOF81QXpJZW1rVXcyM1J3QXhsUWcwNjk1S2tmazRUZ19NUGQzUVJTMjQ4SHBFUQ?oc=5",
+    "date": "2026-12-28T03:17:27.000Z"
+   },
    {
     "id": "131mxhg",
     "title": "Cette nouvelle association prévoit des actions pour protéger la biodiversité près de Dieppe",
@@ -2361,20 +2377,20 @@
   ],
   "soli": [
    {
+    "id": "dd1w0z",
+    "title": "Sauvons et faisons vivre l'Oasis de Noailles dans le coeur de Marseille",
+    "summary": "",
+    "source": "HelloAsso",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUHI4TndPT0dVd0JIMTBqZjBrdXZQLU9IY0tQd3VJbVJUUDQxYV96cXdCNkxfM20zcW9aVUlmTmVDOWMzOXhvMURhRkJPeUlyMlk4bTBEck92cjM0ejNPandVeU9fLTlNeEkwUVRVbmk3VmhMS01DZ3I5QmNFNTVOX0NPeWg1Y2FKOHNqbUl6WDFqcU1MYklfNl8yZ04zZVZCVFo2dF9CeF9ldw?oc=5",
+    "date": "2026-12-27T23:55:36.000Z"
+   },
+   {
     "id": "1kpl9ep",
     "title": "Répandre l'amour dans la commune d'U Minh grâce au programme « Lien printanier - Têt de la compassion »",
     "summary": "",
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVpfSFYtSzd2MklYUGY4Zy1hUDRTbnEyc05CeGxLai1QdXZBWVNxOTNHYmx2MnY1V2p4eG81MDRHZVZTSDZ2cnVmNWV4LWNRdU0zaVFxVmpGTFRpQWtnYy16c1RLM01lR0h4TDZ2bklmenRMOGtYN2FrTDhMSEtIcjlOSGpVWXZ4dGROMjRaUWo2dnlJWGJ5S2s2MzdKb21TV1lmMw?oc=5",
     "date": "2026-12-27T15:15:52.000Z"
-   },
-   {
-    "id": "dd1w0z",
-    "title": "Sauvons et faisons vivre l'Oasis de Noailles dans le coeur de Marseille",
-    "summary": "",
-    "source": "HelloAsso",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUHI4TndPT0dVd0JIMTBqZjBrdXZQLU9IY0tQd3VJbVJUUDQxYV96cXdCNkxfM20zcW9aVUlmTmVDOWMzOXhvMURhRkJPeUlyMlk4bTBEck92cjM0ejNPandVeU9fLTlNeEkwUVRVbmk3VmhMS01DZ3I5QmNFNTVOX0NPeWg1Y2FKOHNqbUl6WDFqcU1MYklfNl8yZ04zZVZCVFo2dF9CeF9ldw?oc=5",
-    "date": "2026-12-27T07:45:54.000Z"
    },
    {
     "id": "864j5q",
@@ -2683,6 +2699,38 @@
   ],
   "lois": [
    {
+    "id": "lvquzm",
+    "title": "Revue de presse | Protection de l'enfance : la loi est adoptée / Autant de RSA que d'allocataires / L'assistante sociale perd le Nord",
+    "summary": "",
+    "source": "Ecrire pour et sur le Travail Social",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTg4RVQ5YVl0dU1UOU9jNldHOUFuYU00RkdzMUxFcWxzR0tySTZobUJudHFIOXJDdGZQeFZ5cV9XT2Y4QW9zZzNUZVduNTg0X0c5cEdkXzFpVUZia0VES3llMnR4QzFWTXNVMnFwYjdQcW54bzk1QTQtTXV3cXF4dDd2RENaWUVqSG1zVVpGOWJ2MDRmeHZwc01tczd0REVLNFBfbmItYjBKYUlrOEdldmxyQV9kaFR5U1VnVTNvZURfZUwzc0RkUnFldHRRalBIcVNFU000dG9Md2l1?oc=5",
+    "date": "2026-12-28T06:00:13.000Z"
+   },
+   {
+    "id": "10c2df5",
+    "title": "Mise en œuvre des politiques de protection de l'environnement : aucun retard n'est toléré.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3BtenBlblpvR2JOVk5Wbi1aZ2t2aDlXZkR5Nnp2UkhzZjNJeVkwcmRCTlFGUlZtR2gzVTE4eEdwT2lUWVllM0pGTW9DWTMyMHVFWXpJenVHcWFZcUVyQVprZDBzUTFLSnZHdDVLNDlMTnBQd19jSjBuenQ5SmtxNW1oSDdsRUlsRkR0R2QtM2dOUE1iWE9NMzU4M3p5WTV4NHJtVE51bXE?oc=5",
+    "date": "2026-12-28T05:42:23.000Z"
+   },
+   {
+    "id": "api9qi",
+    "title": "«Le quinquennat se termine mieux qu’il n’a commencé» : ce que 2026 a vraiment changé pour les animaux en France",
+    "summary": "",
+    "source": "Le Figaro",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTlByYnkxT3Y0OUZmZjNETVo0MjEzTGctdHh2S3F6OVhxMjRtVkdEa1hxaENNRWNMWnhYd21RY0h0X2dJWWVwTHBEUVhlc3FNNzFsLU5DcGhXU1I2aGlUOWR5d0gyOWY3QVd3bTN3MHI5OWhqSXEzZk5WT28waXZ3a1hUSTBpTnEzTTBJenV2RWlvT1A4LU1Db1N3M28zR1N5NGZrY2ctUmZQRHZYUWRIXzNuVllpRFYtTndBQUI3Zk5oOXRzU1p6TFBlenBEbERZbGszdzZETEl0MG5BRkJfcmZB?oc=5",
+    "date": "2026-12-28T05:00:00.000Z"
+   },
+   {
+    "id": "x1mqdi",
+    "title": "Pour garantir à chaque enfant un soutien juridique.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5cF9IUVlTN2pGZ09KN2F4Wmxla1hPemxLNi1hUnoyaFNscG0wd29pUnYtMEk1b1BjRFlIa2tCbHZVZWQzQ0JGWDdFbGZuZXR3REhGVUFtSlptVnlBdmRXdURnYVRkM1poYUVieklZeU8?oc=5",
+    "date": "2026-12-28T02:21:34.000Z"
+   },
+   {
     "id": "1l679va",
     "title": "Enfant placé chez l'autre parent par le juge des enfants : faire appel, revenir devant le JAF et récupérer votre enfant",
     "summary": "",
@@ -2969,38 +3017,6 @@
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdG5keFJHc3p3bS1aaF9QejAza3BNQWF3bXJ4eTFYV2xtNHBENmkzNkNLbTdKUm1LS0hTcVEyT3BUczRIVkZVdUkxQnRNN25HVTg1Ry1HcEJIMmF0REsxV3VoZ2g4Y1BjOUhZbWZCZEI5TC1Xd2d0S0lWdlJrU3MzTlBPbkVoc1pMN3VXaWJhM0FVMG0zeURzUm5yY3pDaEF2dWJR?oc=5",
     "date": "2026-12-24T03:14:08.000Z"
-   },
-   {
-    "id": "wi1iym",
-    "title": "Maroc : la Chambre des représentants adopte la revalorisation des pensions de retraite",
-    "summary": "",
-    "source": "Atlasinfo",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc244UFE1NHE5dWxNeEFXMGpralJEeS16Q2xJV2R5emRXTEVvYVU1cGVSenRtaUZRQ2Z2M1labk1xU0owcGc3dzdYVWZnZVZvaVVJZkMwN0R6RVN2bUdxU3VhMTNOUFd3c1U3RHpCZDFmWnUtY3NxY1lZY2gyTXdEcXdNX3dFaG1OQ3kyNEVhcUpwQ0Y1M2p5R2RXVUl0aUEtNU5ZV1RiZng?oc=5",
-    "date": "2026-12-23T21:30:08.000Z"
-   },
-   {
-    "id": "w92i51",
-    "title": "Destins divergents pour les projets de loi liés à la Corée à l'approche de la fin de la 119e législature du Congrès américain",
-    "summary": "",
-    "source": "재경일보",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwT0lBRE9aNnhobUJ5UmRfcGh4d3JaNUdVUHhNTjduRmhxMldpNTJ6SVVPY2psbldSM240Yi12WGhYTmRSclNLODk2RFZ2eTRHdzdnS3o3YTducVVrdXFXag?oc=5",
-    "date": "2026-12-23T20:20:00.000Z"
-   },
-   {
-    "id": "145ef0g",
-    "title": "La Chambre des représentants adopte à l'unanimité trois projets de loi relatifs à l’amélioration des pensions de retraite et des pensions des ayants droit",
-    "summary": "",
-    "source": "| MapNews",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbHZ4bVpaOWxuUkpWbXVGSzdtTVJhM2w2a3R6THlldExvbkUyMjcxWlZPbnB2WG5wbEJfVlB5MGp1Mm9MajRuRUZNRTNJYnJYbjJ0ZGFDcDAxemV6MVVmVWJlcHlISUZBVUhrUmFnalRhOXFrS09PLVF5TXJZUlFFamN5N29HeXhYZjhhMGFaaUZ2WndOQzlCSTN5OG9Lam5JeU1iUlRGRTZiLU5fWjdnWV9jOHhvakthZkpIY1UtUTJGcGJJa2ZIU1FXbmRMbEEtNXFQd2tUTGt1UWdQZ0FaSnpnemo?oc=5",
-    "date": "2026-12-23T19:16:19.000Z"
-   },
-   {
-    "id": "cndc2k",
-    "title": "Trois projets de loi adoptés à l’unanimité pour améliorer les pensions de retraite et de réversion",
-    "summary": "",
-    "source": "Lebrief",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbFlsVG11ZTdwQjFLcWVxSXVQcXp0aFpDel8wQXVfY0hHM00ySE9JM3Z0VGRyaDJ0b3VLYVA0WS1KZXBfNnZLaEpQR0JKaEhxTjVPNVd0c1JCcVpYM3BRYnJ4dkpTajdGQ1BBS0JGNDVCNGRXOXpDdkpRZER6UV9nUks5ZGJJWnJfSWluT3F2aG53QlhQclcyUzZSYzdjSk0ybXhvby1zRHV5RUZVQkNkM0Vya0F4MzJpckc1RndzSFFDS21BSU9BMWFFVQ?oc=5",
-    "date": "2026-12-23T18:52:00.000Z"
    }
   ],
   "archeo": [
@@ -3095,6 +3111,14 @@
   ],
   "art": [
    {
+    "id": "sk5kib",
+    "title": "À Menton, cinq sites patrimoniaux comptent sur le mécénat pour leur restauration",
+    "summary": "",
+    "source": "horticulture-abadie-pyrenees.com",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XWWdCa213eXhVRVM5MUM0dVRHdzRBUkZRMGc0SzFkdi1fbi1WamgwOHprdno2TmdjZ1Vma1FLWi1UaGR4QlhyVVptbTlheTVweWlkYWFBeGk3YXBHc1dxdlpMTkllY0VNTjExOA?oc=5",
+    "date": "2026-12-27T13:07:50.000Z"
+   },
+   {
     "id": "1jrgo0b",
     "title": "Anould : Mémoire et Patrimoine se projette vers 2027 avec une exposition sur l’eau et un site internet",
     "summary": "",
@@ -3141,14 +3165,6 @@
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5icTFrbXhqNVdYU09VRXlRU0dENkpqeGJ2NG94S0RzczlNczkzRVFxTDZXdnczVlVKcE9zVzJUUzlQb1loSmRKTUF5eTlScFVYYnBIOHZhRWM3SDVheGJLWXhRWkNEU08wdnBpSmhfYw?oc=5",
     "date": "2026-12-25T03:55:02.000Z"
-   },
-   {
-    "id": "sk5kib",
-    "title": "À Menton, cinq sites patrimoniaux comptent sur le mécénat pour leur restauration",
-    "summary": "",
-    "source": "horticulture-abadie-pyrenees.com",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XWWdCa213eXhVRVM5MUM0dVRHdzRBUkZRMGc0SzFkdi1fbi1WamgwOHprdno2TmdjZ1Vma1FLWi1UaGR4QlhyVVptbTlheTVweWlkYWFBeGk3YXBHc1dxdlpMTkllY0VNTjExOA?oc=5",
-    "date": "2026-12-24T14:18:03.000Z"
    },
    {
     "id": "1eqvtg1",
@@ -3416,6 +3432,22 @@
    }
   ],
   "local": [
+   {
+    "id": "qx6r1p",
+    "title": "Silvia Duché honorée à Chamalières : chevalier de l'ordre du Mérite pour son engagement citoyen",
+    "summary": "",
+    "source": "La Montagne",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVlh2WGF0S05kd3RGQm5CS3J4dGdUMVMyRU5EZEoxeEZXcm9tcVo3MkpOamU3TGk0WmRnY0JPX29XR1FvU0JaSGZicFhiUWQ3U29SdlNpSkJqWHZ0R1NpSDhGVWRMQkdSNk1oZFE2SDlvTkR6VGFSNlhnWVpTQVdwOTJybGJNYkd5RVVOWl9vRUpDS0hkTUFpaGlTdnNCLTExSmZfSkpQTEtUenFnM0duWC05US1DSi01aHpvNTNXYjFxTXF1cDZ1WDVZdFZQQkFmYXdXLTRaTGhpbDBPa0YzZXZCLUhya216Z3RJWmRUTQ?oc=5",
+    "date": "2026-12-28T06:02:00.000Z"
+   },
+   {
+    "id": "1rwu0fu",
+    "title": "Chartres : des jeunes créent une fresque du climat pour sensibiliser au dérèglement climatique",
+    "summary": "",
+    "source": "L’Écho Républicain",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX190Y2phQzIxX2tYaFZlZ2RHQTBxdmIyQzduOFZTNmVYN2FKRkdLQzNScTNxUjFxS3BIRWZ4RWRDZG8wVERUZEZBamVFLTVIQ2ZicC11c204NElodVR6d0lmUzM3R0Q1THUtSmhDRmYtclc2SkdhZjJVZVRNMl9xc2s4bGRydXZnRkpyYWktZlVPQWZfQXNLS0pZZGY4Y1p5REtXb1NVWldmVDcybExwODBtZmNoZ3JzOV9LU184MGxJdGFfWWJHajRoTkNsdHlZT3lhSnF5NExrZ3lrTG5ULU1IUWpCSDJvTFBaUnBYNkd1dw?oc=5",
+    "date": "2026-12-28T04:52:00.000Z"
+   },
    {
     "id": "j74rev",
     "title": "Réouverture de la Place CAN et CAF : un nouveau souffle citoyen pour la Commune IV",
@@ -3719,22 +3751,6 @@
     "source": "ACP | Agence Congolaise de Presse",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM080dUFiYVhqM0FxUG9RczdjeDJRRGs1bE1YTWwxX09idjdYcFdTT004SnlseFhvLUlRQl9wZDJiZXBKZGswaW9SOWxLc2pMNVRYVE1feTlVSFh2UTVwUWQ2aGFieGl3SUM4UkJOZzZzUmdfQ2s0a1Zja3RJZGpqNnljdlRFSkgxbDRZTkZWdXpRNHB5cXhfb0xtYUZXRFZZckxudk5XMW5VQm8yNS1R?oc=5",
     "date": "2026-12-17T14:19:29.000Z"
-   },
-   {
-    "id": "ilf5n2",
-    "title": "La commune de Tam Hung lance le projet de restauration et de rénovation de la pagode Thanh Qua.",
-    "summary": "",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2lDQUkxSGFOY0UzQktkZXVOSWlqNGdPVmhQNXA1Rmt5WkkxVkozaDJHQXFVLThCMExHVG5uMUxUaHpxeTBCZ1BOT3Npcm1URDFyYWRmVjRKRTBreVRJZXlzcXZ3MzRMdzFwOFRaOWtRTXhiTUpoV0hpcU9pOF9SdFctVjNxYy1ZSDA1S253YmFaSFdF?oc=5",
-    "date": "2026-12-17T10:44:20.000Z"
-   },
-   {
-    "id": "p62gp0",
-    "title": "Présidentielle 2027 : dans quel but ce candidat fera une escale de son périple à vélo à Vannes ?",
-    "summary": "",
-    "source": "Actu.fr",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR1J0QXNTZl8yR3ZZeUctVWFhdjJXNW53U1d1NkhRdldlZ1VCRUxIZ1RkODVBb09oV2J2SVJQT3JzcHZydXZfNGxvbzZSMTZFRVF4TllNQlpiTlRYcWM5SXNnYVVCZ0tDWU1yeU1mZHBuNnpXeXItWEdUcXhLVnhPTHJNWWRsb3Z0V2V2a0dROFJ6QUUyVmhtSlUzYzE0bXp5cFY0eXI3bUZEZ2k5bU5DZWFBVlFQblVLRF9TWmV1OFZablpXWnJwaHZFZWxfcjNKQzdGaGxHM1FfcEtl?oc=5",
-    "date": "2026-12-17T06:36:59.000Z"
    }
   ],
   "insolite": [
