@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:52:18.009Z",
+ "updated": "2026-12-29T09:31:34.179Z",
  "themes": {
   "objets": [
    {
@@ -675,10 +675,34 @@
   ],
   "science": [
    {
+    "id": "ee1mc3",
+    "title": "Nice met en avant la recherche...",
+    "summary": "",
+    "source": "Paris Côte d'Azur",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONDhWMGVaVUR3RDNtSndrUFU2dlZmMXRTQmlzMm5RaXpMVHc1a2JIZ1AyRDJmSEhxTjJ5T3RReUZhR0tXdGN1cVNpcC1yZjNvRFVmWjl0OXBlVWc4elFFUmRiMWlyZE1xRmh3RmU3ZS1QZUQwemZTSnA2OHRDTDE3Y0Jn?oc=5",
+    "date": "2026-12-29T07:32:08.000Z"
+   },
+   {
+    "id": "fxbxp5",
+    "title": "À la Cité de l’espace, les élèves de la Rouatière partent à la découverte de l’univers",
+    "summary": "",
+    "source": "ladepeche.fr",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlJvTDB6OEdvZG56S21tMXhTbHVDMjFBcWdpUUFTZmpfUDFSbW92R09hMHBwazdZUG9xZDA4dExBclBIb1dnS1JHbHoyeGVtOFBybmVSVllEZnVBczFTZTVaQ0hTN3R5NEJzVU5oSVl1Q3ZsWTh3X3ZUT1dsaDRDempRamFDTzliOVcwTTEtdEw1eVVhdm1yZlNPQncta01RQXJ0dWhvWHFUUWV0TFB3Ni1wQ21zRFBuMHdZWjI4MzhSM0N5cnpiQ2QtNVY?oc=5",
+    "date": "2026-12-29T04:09:00.000Z"
+   },
+   {
+    "id": "n1486d",
+    "title": "Matière noire : nouvelles recherches sur les lentilles gravitationnelles",
+    "summary": "",
+    "source": "KarloBag.eu",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU3c5THBsR3VKSXNlT0lJSkFjUDRwVWJaYVRXWDFhTXpyNkNhMXItaXRSUVNPWUgxM2FOQWEwc19VYkR5d1lBZUc3OWZEWXp0MHF6Vk5PT0RORU52QTFhX0gzMWFhSnViYzdKRjlBWVpsQm00c1JkV1o1ZWU2WG9CQzhULS1SeWllM2NuajlpMkM4VG1HUGNwdkItTURBR2VlbGJtTnhzdEd0b0hvT3c5YkM3YWZwNjhvQTRsMTJxdw?oc=5",
+    "date": "2026-12-28T21:21:39.000Z"
+   },
+   {
     "id": "tjn2hy",
     "title": "Les 5 découvertes qui ont bouleversé la science en 2026",
     "summary": "",
-    "source": "magazine GEO",
+    "source": "Geo.fr",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk4yajl5bnNXSjYyOWpObGhJRWJhaUZBMkV5NkxGeFB0ZjhZaU1nd05nMVZDZ3Zrc0NpN3hBamlSQjNtaDVoVml6ODZzbmw2dEt5UjhMdndGU2FTZmpWRXNDQ0p6bWNHWDFpTjZzYnJDRF9fTThfclRqc3VKcHdNd1JZOXB1VGp2dklDX2RQZzNLdHlo?oc=5",
     "date": "2026-12-28T19:21:00.000Z"
    },
@@ -689,6 +713,14 @@
     "source": "Ouest-France",
     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPeHZDNVdZUEN0SVVVVUVpZlZ4NVlNT3NJbzVkTzZMTElGM01UNFFrNFh4ck9lWTVUYThIeGdGRHNrSy1wNHhhUXhlYzlpQTJIUXlucUhsNV9SZzNlYVY5WDRKUzNqTEZTVUVFTkZsZWxER2J1QmJ0bHZ1Rm52Mk8yU2NVMndIX3RWd19mZHh1Z0ZXbWFlbjlaNjhiLXhJekVSbmFqaXhjd1h2YlhaUDlnUWl0dXg4NnhIdkZ4ZTBmRVY2TmlaM21xN19JeXA0TUtUdTc2Q3dORExVUXAwaEhFS0xyODgweHdKbDZYTWVRQVcwdWp1VXpIQm5SanVQcDJqUGVkSTdfSVpKUHpnLXRsV2dYS0I1WURqSVVmZEt3bTItWmVyQlNvazdUOA?oc=5",
     "date": "2026-12-28T17:50:03.000Z"
+   },
+   {
+    "id": "1mg6h54",
+    "title": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
+    "summary": "",
+    "source": "Le Monde.fr",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONC0xc1NHbWtiQk5IcDZjNWRLa2xkQWJBYkRfbHJtRmRiU3hzVVZuNjhjQm41V3Y0M0NoS0REemhLc0N3akJ4Nnc4RVk2ZUI3RUthcHFrZU9TXy1sYS1DWml4dXU4b09PQXNyaVNJbHR0TkI5LXdaYXRua3pDWkplTE00TDdNa0tLOFRCbmVrT2J6UW51dTRZQ3ZrSzA1c2xFQ0taYTlTM0NYWElBemczbVhwTXpxaUJ6YkRPZlU0V0ZKeXYxNmd3VloyM01sVWRrd3RPSGZaWXI2clNyTGJrMEZCM0Q1dFNlcXFDQkp2YzdUdWg2bGxqNVFVamk1UUxxMkFnakRyci1mYkpWRlgtdGxn?oc=5",
+    "date": "2026-12-28T17:00:07.000Z"
    },
    {
     "id": "qn0nbb",
@@ -721,14 +753,6 @@
     "source": "L'Humanité",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1ZmMlQ1UUg4aDcydkVjcWdlVnZLc3FOZDNmaTNPclUyZGw4RUh0NE9JaHFXREhQNnJkZVFwV3h4MTVkU05hNTBLZVdlNGJNRE11S0dxQ0hUZlN3bWZKb2FncGZWS2xqYks1TTdLUnROUk9NX1BGdzV2b09wdkl5aEdYUDZPX1AybkZjYVJ5Tlc2a21uczNXUVlEejdQYUoySWc?oc=5",
     "date": "2026-12-28T12:30:00.000Z"
-   },
-   {
-    "id": "1mg6h54",
-    "title": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
-    "summary": "",
-    "source": "Le Monde.fr",
-    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONC0xc1NHbWtiQk5IcDZjNWRLa2xkQWJBYkRfbHJtRmRiU3hzVVZuNjhjQm41V3Y0M0NoS0REemhLc0N3akJ4Nnc4RVk2ZUI3RUthcHFrZU9TXy1sYS1DWml4dXU4b09PQXNyaVNJbHR0TkI5LXdaYXRua3pDWkplTE00TDdNa0tLOFRCbmVrT2J6UW51dTRZQ3ZrSzA1c2xFQ0taYTlTM0NYWElBemczbVhwTXpxaUJ6YkRPZlU0V0ZKeXYxNmd3VloyM01sVWRrd3RPSGZaWXI2clNyTGJrMEZCM0Q1dFNlcXFDQkp2YzdUdWg2bGxqNVFVamk1UUxxMkFnakRyci1mYkpWRlgtdGxn?oc=5",
-    "date": "2026-12-28T00:31:20.000Z"
    },
    {
     "id": "1pkh7cb",
@@ -969,30 +993,6 @@
     "source": "Developpez.com",
     "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOMV83SVoxaDFrUzlkN2VqaUFONk8wT29KSnFSWmhPMkR4TWdkaU9yQVVZQmVxdDJSLUhWS2hmQWlZS195Tl9fUWFNa3VJaEhHRk5yTzhndjdwMDloMFdjdnkwYW5FSGFkT19KdUdiQ3ptRWFGMWU2Q1E0Z2E0d1JxQXBrenc0dlZ2Ym03LVdHQnZ6RXhPQzdiMDlZRlNFSDVaV3M4clFGR2Z0VFBJbm1YMzV3X1d2QzdsX3JPSEZFTVkxSnVDNGJUcExDaWJ1NXpqcGg2eGZ3dGNETEdtbHpld1Z1UlpZQ1BNNEhzazlkdzdVQ244TU1CRWxUVjNzaVRTbUx1cF8xXzR0WXRSeFE5dzFsemxDMldEcXJvdkV3SnhoTFBudXBoM29BQVppOFZwbl9WcUZfbEo1Nzk5SjdsNlctcjAyelpaMm9jZEhZUWNFeU5hVkpFb3d0Z2NrVjM2bnNaYms5RjVMckVw0gHyAkFVX3lxTE1KaF9ZM09Fa0FjTTk4aGs3ejF6UlZ3b3FPTXhlX0oyRXEweDdLWFlTa3ZDN21tMjFmTHZuVXNleDl2V2dnd1hPRUI5TV83WEtvRzZLWUNnUjVlOEhKakFYdUF4ZTZQX2RvM1EyZWlhQktLTks4cmhYTTNjME1YeFlvT216bEtDb2xWUlB4a0pRR0tPSXJ4TzJoQWFBZ05FUXZlUGNvLVVsM215cGd5RkxHMXBLN2VfT1JZZ3p0NWhGRjUya2o1cE5tTDAyOUF1eW4yYnVjeFp1QndwSHljSGotbXJVbHBSZW9ZSktSUGJaZUliOXJKWF9iR0gtbzZySDY5ZVdxZDZZMjgxRVhpb2ZzTVJXVDhTTHFuejU4b2pDdlNBTlQtWE5UZWhsUUplUnpBM084VnpudzJZaFh5TGJxWVVfUHFTNC1Gc2NUc2VtXzUtTFg2cXF6Z1NVTDl1N2wtSnp4c2s1V0hNZS1PbWNhZFE?oc=5",
     "date": "2026-12-24T14:21:00.000Z"
-   },
-   {
-    "id": "1gp21k5",
-    "title": "Charles Darwin avait raison : les humains et les animaux partagent certains goûts musicaux",
-    "summary": "",
-    "source": "Science et vie",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcWxJVUZzREtnWXB6aktJc0FNSDh0enBDLU9xQ1RvZDFyWU5aM3RxdjdtZDVtRzUtOXE4azJpSGhnWnlSRXY4eFd1dWNWY3R1cjBnMDlIMUFQQkhQOGQxUmNrY181VjBFRGNSaWQ3M25tNWtVRkF3N1FYX3ZxRjVxVUNtNjRyUll3SmRlQXgtSTJKWjhKcTBseWlVSk5zTVN0YTdpSEtjbmdGMDVKVHVXWWVkNFp1UllQbXU5amRpTW9USnZab1FTY0R1dG5GSVZCTHdZTE5UV2U0d094ajlJSVR5UFRibUplM0NlMk9EVkpKNzRJeW5j?oc=5",
-    "date": "2026-12-24T14:00:15.000Z"
-   },
-   {
-    "id": "zltcbz",
-    "title": "Dune Troisième partie : sur Arrakis, il y aurait 500 000 vers géants, selon une étude menée par des sismologues de l'University College de Londres",
-    "summary": "",
-    "source": "Science et vie",
-    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNeE5sb2VFOXE4QjlGU1pGOEE0OFFGOWxhWEwyQkZVaXpGUW5QM083SUNTOGQ0Q19EYzdtN2N4ejJSMWduMjVONjhZSnJfc0ZKRTAtODU5aHlfY2N5VGVXQm5WTzg0UHJlejdvTlN1ZTM3Ym05MjI1SVVvQno0Q04wU2JsTmwxR1lkcXlLUmUzV1hVWjE0b2NrYzVTZENlR05WSUdzazhLMEl0MHA4SWgyRnJkUDNILUxDcEdabjQ1LVAxY29LUngyQjhzU054S3k2SFo3cTJ0aEhlMWtWMFJIOEUxU1JKMjdpa2ZjYnBTMmMzQkdWamNCeWFhVUZRelp2YU8tUjhDM1dwUVoyOGdFQ2pnRTJRMmo1QTlHaWY1M3B6R3NSMWZ6TmpVdW4zWWFqV1lvOXhjT0NoWVpUREE?oc=5",
-    "date": "2026-12-24T13:30:18.000Z"
-   },
-   {
-    "id": "lpufh4",
-    "title": "La première maison sur la Lune sera construite en Italie (et un peu en France) : les astronautes pourront y vivre jusqu'à 30 jours",
-    "summary": "",
-    "source": "Science et vie",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQa3JHTVVIUGVQeHlnSGp6TjQ2YlM3aUZ3emxIT2RtMU9WbS1FeWJBSUdNVGdqSHJTenFaVmZJc0F1Sk5NTGJRcG5BS1NwMXNOM3VtSmtqYUxUS3JINm5FcGRwUXU5ZV9aaGp4TjUybW92QXdhdGxnOUVBRnJiNzdReU5ocDc3TGY0SG9KazVNREhXUHN4UGdHZ296TXZ5VFVKYVh4dTJHNzlpUXVBX2hDTlVIekJ2aGwtVUJHX3JqX2ZOZzg0Y2g3eG1OSHJPanBpTnBGZkY5WWpRS2xrYmFtcDRXME16QXpnQjZvUkRvVWdhWmc0WkloT0FzV28zR0lVZ3QxYW9xU3FGSU11aDlMTw?oc=5",
-    "date": "2026-12-24T12:30:14.000Z"
    }
   ],
   "quant": [
@@ -1192,7 +1192,7 @@
    },
    {
     "id": "nduwjn",
-    "title": "Vega-C en direct : le décollage de Kourou à revoir",
+    "title": "Vega-C : revoir le direct du lancement réussi à Kourou",
     "summary": "",
     "source": "SpaceX France",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOGQyc0x6MFFac0ljMmktQ3pncEhVV3VHRXlmNnBRVjFsRVkxUVFPUTJwOXlSUVJJaG92ZFNHX1haRERSU2lwY20wajVoSkg2NHJaM2J3MlVHc0QwcExYaFZUNFlFaVFZM3BqM2w5a3BYa3doeURzRlRXMktheVlFeHhBb0toQmExX3U0ZEpQVHo?oc=5",
@@ -1441,12 +1441,28 @@
   ],
   "ciel": [
    {
+    "id": "1nncg8p",
+    "title": "Une pluie d’étoiles filantes attendue dans le ciel dans quelques jours",
+    "summary": "",
+    "source": "BruxellesToday",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9tN3ExNlJURG4zUXlzdFR3eDUzcWtMR3lydzlqVEJpd3FGTV92aGxaMkxmVmdpSkppeUM3bWUtOElSQS1sampEbjN1c3hPRTU3bFRfOE5JUHR4MWh3VjZURWwwSmJwaGRoNlJ5V3VpSjdMbHUwTDNZUE5ha3pFdFVKS3MzSkR6?oc=5",
+    "date": "2026-12-29T08:00:00.000Z"
+   },
+   {
+    "id": "gu4guj",
+    "title": "100 étoiles filantes par heure dans le ciel belge le 4 janvier: voici quand et comment observer les Quadrantides",
+    "summary": "",
+    "source": "L'Avenir",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORl9CMGFhWE4yemxrZEF3US0zNG5Ma2JoNHJyUkNYZ3hLOFZGQkQ5UHhaWHNQRzk3Vk9Fd2lHb2xfYTgyNzhxeF83UVd0QWVnOGM4MzZycUw4N0pGSFFMa0xYUG83WlBJdWlwSmhoN2JpQlRHYnJNRzV3cmJ0UFVoY2NrLUN3RGlaMDFjd0Y4dHN3bUNacUExeDl1MHZxeHk3M3ZBb3hEYTF3UnRTdVFSWFV4WU95S3F3cF9LV3h1enV0Nl9rYjh1N1dSUk93T3c1eW5lS3FEU3BiekM1S0c0amZ5NVp3WXVmbzZ0Mk1sRm40aXJzM1M2bXA5dVJNSG05ZTlCazVaRU9nSzF4RjZvbC0xaTZ6SW8?oc=5",
+    "date": "2026-12-29T07:54:00.000Z"
+   },
+   {
     "id": "sg7l2e",
     "title": "Le ciel de ce soir : les événements astronomiques de la semaine",
     "summary": "",
     "source": "Star Walk",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZYmUyWUxfMEx3bTlseWEwakdRY0xIYkNXNFpwc05vVXRHNV8tdW1fR3F5MDhjSVhQQ1gxUzVTS1RWeUMwOWIyU1VNMUc1LUs5VEVFVlc3OFA1amtv?oc=5",
-    "date": "2026-12-28T22:43:40.000Z"
+    "date": "2026-12-29T07:44:46.000Z"
    },
    {
     "id": "l3r14a",
@@ -1463,6 +1479,14 @@
     "source": "Star Walk",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtUjd3dlNQT3JHeEw0MXhrN0lDVmVWWTZOeGdjN3FMQVFRaFJCR2I2bG10dlRRWjkzNk1OOVNlZkxOMmlSdUlMc1BsbUpJenQ0cVV5cVZUeUtYbGhaQXpMeTlWSGJqVHM4dXQwNEd5aW1vMkpSeVREV1hTUHM3dw?oc=5",
     "date": "2026-12-28T15:02:50.000Z"
+   },
+   {
+    "id": "iy5pyr",
+    "title": "Quadrantides 2027 : une pluie d’étoiles filantes va illuminer la Suisse la nuit du 3 au 4 janvier, voici où l’observer",
+    "summary": "",
+    "source": "Elle.ch",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSXY3enZVYXQtaEF5UlBsUzhOX0xkdlhIcW1xT1NDRFNSYkhQWTdXODBtSUNQS0tyem13cmFiRVlqc3lFeHhINVp1NU5aY29ELUJldlRJRl8zaVRfcEhGUHlRX3dDemNOajhud3czUFdHT1VwdlF5Zk55WVJpSUdyamptc00xRnBmall4OVVpa3hZblVGNF9OeFQ4dFhLUlNqZDJoRVVuaE9vaGQ2cDdBdzNwYVRTMlJwOXRpVHlLcFJrQTROMzZQSFE4a2NYVllaUTdwY0J6T0JOZw?oc=5",
+    "date": "2026-12-28T11:16:59.000Z"
    },
    {
     "id": "5ymv7a",
@@ -1735,30 +1759,6 @@
     "source": "La République des Pyrénées",
     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMUdTY3UzR0hwdkNtQXFnZG9pRlRmR0JuZWdSWXRxaGdVaGNPSEFobHBXdlhwaXFGWkw0NVYzM1dvekE3SVJJNU5HSWYweTlSbjhROS1OYVZJaFlMcGdyd1FBd1MzaHBQVTYwa1JMWkxNNk8zbVluRll3SjlMZ0pIcUtHeWV3VjVIVy1LYWc2eER5RDR1Rm9rMUlfSXhBb3F5MVlxVm55RnoycWc3d2hPRWg2ZXJQUFh0UTBfRXVSaEg4N19MSXA5WHB4QnVkV1pnYjMyWktyRE8tREdqN0JqcFRwQWFSUDBjX0M2Q25JQTRiOFp4eXlROW84ME0?oc=5",
     "date": "2026-12-16T15:53:43.000Z"
-   },
-   {
-    "id": "cgo95z",
-    "title": "« Une belle session » : ce photographe azuréen immortalise une pluie d’étoiles filantes au-dessus des Alpes-Maritimes",
-    "summary": "",
-    "source": "Nice-Matin",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRG9fdkk2M1FUTElEcHZsQkNzRHV5WUhUaU5UanE2YzNxaml0NnNibnJuOC1kQW9hMjVLamttbUktSlMzY3ZnTWJUVXpCdkJjZnFLV25UYlVNMkVCdTJvWjRRdDA0SklBQ0Z2VThBNVFmdFpLeDZKcHdjbmxlSnE5X3VmZXJsMGluZUltSW1xb1d5NEJBbUQ2VTdZQnN1VXp3TklmTURsaVFrcGNjN0ltbmZuVEFVWlJTRWwybjlveDdGdkZ0VWNVblUyZ0R5MGIteF9nWEo4bHZjeDNnR2M5b281Q2pOZWFOalI0TlYwVDRqdw?oc=5",
-    "date": "2026-12-16T14:40:09.000Z"
-   },
-   {
-    "id": "yt1jyc",
-    "title": "Une dernière pluie d’étoiles filantes va traverser le ciel français juste avant Noël : voici quand et comment observer les Ursides",
-    "summary": "",
-    "source": "Paris Secret",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jWjJUTk9CTVNGazBOcFh5b1d1LTJNZEtPaDNDaFlJZXNWaDNXRk9ZalpBOW9HVnVPUGF4YW9WWjV4MzBnTUJCU3JxeGwyX1pwcGs5VVpVV0gyZE9xOURYdWlaMVhHODg?oc=5",
-    "date": "2026-12-16T10:54:18.000Z"
-   },
-   {
-    "id": "e0g9oa",
-    "title": "Guide de la constellation du Lion : comment repérer le Lion dans le ciel ce soir",
-    "summary": "",
-    "source": "Star Walk",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hYTFvV2twOGZjY3RuOHlRbmpYRl9WYXJraElqcHFrWl8yN3BqVlFrZjRQTXE3LUVNQURuRWNfa09UTUZXMzRzUWtGOWlwcTB0Uks0V1htYUU2X3VISXd0MUIyaEU?oc=5",
-    "date": "2026-12-16T08:00:00.000Z"
    }
   ],
   "animaux": [
@@ -1868,6 +1868,22 @@
    }
   ],
   "eco": [
+   {
+    "id": "12tpr0l",
+    "title": "La mobilisation, ça paie : 13 bonnes nouvelles qui ont marqué 2026",
+    "summary": "",
+    "source": "Alternatives économiques",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHZnQ3pwbGFPd09Pc0ZMbmJVS3I0WmlQZUg5Yk9tMDB6Z2hqX1N3b2lrNUZxcDY2NFZwOW02WElKLXk0WGY3bGNsbERLVy03NWprOE0waWVPYl9sRVNCakZwcmI2ZW54dXBBSkdhYm1lLXdCdFk2bXBxTC1GUnZHSFRnRzM0bTBaSFMxekxZOXNfVUVCQ1c3YXJtODhUX3lNMVNOeHcxRzMwbU9FVzRNdmFVMnU?oc=5",
+    "date": "2026-12-29T07:00:00.000Z"
+   },
+   {
+    "id": "oi545q",
+    "title": "Le grand bêtisier écolo de l’année 2026",
+    "summary": "",
+    "source": "Vert Le média",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZSWF1TlJfR1poSlQ4MW04UkY4TWhQNDIzY1FrWVd6NzNVdURZNC0xU3c2WXRqd1NXVVd1ajF5dVhTVWQ2TV9NSEZZMFNQNWVzQ3F3NTlNUzNFZHgyaXEtWllKclZBelNHMnlEUUpyZXc?oc=5",
+    "date": "2026-12-29T06:00:00.000Z"
+   },
    {
     "id": "1atr2qa",
     "title": "« Mission biodiversité » : une nouvelle série éducative pour sensibiliser les élèves au vivant",
@@ -2051,14 +2067,6 @@
     "source": "Vert Le média",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMHZqWFgwZV9GSTB2Q284cWdTOF8zM0JJYk5LN3dNeldHWHZhUi1yYjZJZkhNUlBvNnMxZzVGcXlYTGVST29McUJQY0pWTzlzemszUWhSQ1ZYNGltVzd6N3dnSVZycHlpWDFCN0I3VUpVd2dkQjZYMzZlR2tXaVdScFdFNnNuZUc1TjFpTFdhWlcwbllPMWtzUTBoSThZTlp3MWJrV2FVZTBael9VMUdTZ21LSi14MzJEVkVhaEZMSEJaWTdnbno1ZW5wRnllU1cyQWFEaGxxMU43RUlGUTF5cjVmaw?oc=5",
     "date": "2026-12-08T16:56:29.000Z"
-   },
-   {
-    "id": "5i9bor",
-    "title": "Caylus. Six communes écrivent l’\"Atlas de la biodiversité\"",
-    "summary": "",
-    "source": "ladepeche.fr",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORHpZbXpSRlhpVEZTMnVpMFJra3VaZWMwN1FEMzFEeW1VQ3A3TW1yaGF4UUN4WW9ORlpJVFN6YkJIQ3NOSmVsVWhlRGVQeklEQ2g3LVByNV9CcDBKN1J4U0lXQXEwa24zVWk1SHhHb1hERFBBeHhLblZjTS01dk5VY2JSYWRjbjA3My1mLWtoRkc0TVlRLVNVbHQ0Mlg?oc=5",
-    "date": "2026-12-08T04:13:00.000Z"
    }
   ],
   "sante": [
@@ -2093,6 +2101,14 @@
     "source": "Doctissimo",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWm1YcXdycFZjbUY5VFpMQWJOZ3FSV2hfZjJjYVFYTTZxTkpxaUxXQ2RrUHVVMkZXQllEVVVrUnVyMlpaTHNKTVh6TTVpNXpDMXliZnVWblRXMnlSZUlQQVFRb1o2WVM0RVVuZGtQd1J5b1NDSTFSWlJhak1jYkJjV0NvYjBKNl8yUWVhSjQzZEpfOVUzNUpoOUcyeTF4OEtmSzVvVmlsOWVvcGRkYXExODlHZzgxWElubEN5S1MyVnNUanpibUU1SWQzRGo4LW5SRFIxSVBieE5sUXg4Q29wdElISFI3Nks2dWsxaFBR?oc=5",
     "date": "2026-12-28T10:26:41.000Z"
+   },
+   {
+    "id": "3ukjdc",
+    "title": "12,4 mois contre 6,7 : Rasonque, le comprimé qui change la donne face au cancer du pancréas",
+    "summary": "",
+    "source": "Aladom",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX293YS0yY3VsOEU3Q2xUN1lSOW9vSlFVQmhFQ1NtNE56UWNCODRjRTNJWUwySzhhemNhVDR2WVQyaHRQaGxacFh4ZnBIc1NIbUctQjR3NGJucUJVLXFoRzd5b3JIMUxWeDhBVzRpQnZveTcxVWhpLUtwTXZvTnZ0U3NkbHhqYzVGQkwyWlI3REMzaVRWMnc5NXhxanRkUHF0VWtHMnFfRzJDaThLaERXdkdCbWpqbVB4a3FYbDN5QTAwbG94ckFLbTFsc2djWWgyNVE5Ul9yQ2FPQQ?oc=5",
+    "date": "2026-12-28T08:34:20.000Z"
    },
    {
     "id": "1nlh7o9",
@@ -2373,14 +2389,6 @@
     "source": "Le Monde.fr",
     "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOWkR4dmFZUFhFQkNJU1dldzJhaHQwM3JpSnd0MGxieE9FczlFcWZhUXFGcDhDajM3bkl6N2w0dGlQR3ZTWjNMSHdMc2MycHliNjN6ZUNWM0Vycm9GN3hEd1VNblppQkVsV1ZkX2VtSUNQNm5FMWFZTjROX09YT1hMRVpKSEE1U3djUVVhMmFib2Y0cmNLbzhhaThQM0RBZm8zcUxWY3F2a21YUjM2U3NBajFRMTdPOEVtbUY2dmZpRXhOZjJSOXAwNF9jUFBGOVRDT1hnSUxhTjZDSXhVUTZsaTd6NFRaUE10aFN6ZFdKU2dmMHpaZ3lHdEpJZG1TTjZGMDAwSVVlbDc4R2dVdENFQVQyd0pVdHRxSFc0TC0tZktkTzdrVDM3VXoxZUo3UEg0TTZqOWVVejNjZ0FDR0QwM2dsX3hOZTR5dHBGdTJWZkRBdw?oc=5",
     "date": "2026-12-22T16:40:30.000Z"
-   },
-   {
-    "id": "1rs2gc",
-    "title": "Cancer du pancréas : pourquoi cette patiente attaque le gouvernement en justice",
-    "summary": "",
-    "source": "Pourquoi Docteur",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR1pxOGlEdzF4Rkh3b2hONXUyNTQxWHVfM0I4NS04MlQ5UXIyY1FjbTRTbHFUZkQwc2ZtNnBqako0Q3pxbDNaNmdhVmphMkFjTWdnOGxtNHF0UjhwYk1lMFdEbTFzLUpPQWxFdndfc0xoVW5EM1l6RXpKaUdrNUlKbnpjTHFINVVqWFJnMHEyMTdWenM2ZVQzMDRHcUpRdVZ4M2hrWHlfYV9wNVhRZS1mUGhjUlVfQQ?oc=5",
-    "date": "2026-12-22T13:25:00.000Z"
    }
   ],
   "soli": [
@@ -2707,6 +2715,38 @@
   ],
   "lois": [
    {
+    "id": "8h06lt",
+    "title": "Epargne salariale : vers un déblocage exceptionnel et de nouvelles obligations à la charge de l’employeur",
+    "summary": "",
+    "source": "Editions Tissot",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNS2FQbzlVdm5tU3oyMkVRUXlyVUM3OUF6WFJZbWEtaDdlMS1hWlNBSERKcXlDeXpjU1JxSTNWM1AxLXJQV2EteVhhcFMxU0pOYkhKNVZLX29SMTl1Wko2LUtlZjBDby03MTFURFJGSzFuaXZ4b3ZuUXY2enNmZkVQaXdZU3lfTjR2Y2o0S0d0eVVvRmZDTzRXRG0yb3JMd3ZndHg5eFE5b3U0R0cyRWM0SDZucW9rRkZPZXBLMUpCd181d0RTdy0yTk9Ic2s4UHNoUWZZZEkxNm5VdTJ3Q1RfSlRzeThhelRZRXNJSTRlYk1vdw?oc=5",
+    "date": "2026-12-29T08:30:00.000Z"
+   },
+   {
+    "id": "n44ara",
+    "title": "NIS2 SPST : ce que change la loi résilience votée les 14 et 15 décembre 2026",
+    "summary": "",
+    "source": "dpo partage",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUGpfT3F0Vy15VUxpTTNLU0dJNko1MHU4ejU4ek9PVFhRQkRFSU0yT0RWUFVFZk45ZWJnalVGU0RfSGpua2dWYTN3OGFkNUh0TzdjQzQ3bWl6X19TaEJ1NWl6RDk1d3JtNG1OQ2Jmb29UTjNtbmJQRFUyMEZadFFFVkZWVFdIZ3dnSEt0QQ?oc=5",
+    "date": "2026-12-29T07:17:50.000Z"
+   },
+   {
+    "id": "1buqm0",
+    "title": "Rendre les politiques démographiques accessibles au peuple.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6VTlCVHhQc3hOaUNSakE2YWFpUTdRdlFNb0Z2d0l3VlhwZTRPcTllNmRPdXV3eF9xOVRBWG56bzdSd1hKNktaSnYxUldEajZrVkVXcWZqcUtTdHVtOVhLM1g4YXR0cE93bXotWXkxYjF2SW8?oc=5",
+    "date": "2026-12-29T06:47:40.000Z"
+   },
+   {
+    "id": "1sc7y12",
+    "title": "Élaboration d'un décret fournissant des règlements et des orientations détaillés pour la mise en œuvre de la loi sur les ressources marines et insulaires et l'environnement.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM0l0NmF4QkN5ZzZlMnFzZFY0UmlJYU02dTFyczRfMHpKMmxna0Vab1ZYa01lNlhtWlhwRjFHNnZDM3RST0FBUTNzSjBKX21wUlVUSUpWSklkdG9EdHpiZjV4amdMVlpRaE5iM3hNOWQ5T1RITDFGN2w3ZVBQZmIxczluWm0xUzNTM1YyQ1BBeVNOLVlXRkRrMXk1Z1dPM1VYTllib0FYM3c4X0ltUmY4YmtvRW5OdkotRjRyWDAwWks5Zw?oc=5",
+    "date": "2026-12-29T03:18:44.000Z"
+   },
+   {
     "id": "mg4h29",
     "title": "La première Assemblée nationale a adopté la première loi sur le mariage et la famille.",
     "summary": "",
@@ -2729,6 +2769,14 @@
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeWZHUEdSZDJLQnF6ODVQNkFXMER6RkxKMFVXUjBJeTRNbFFSYXpQWEFYTUZBZWlWS2FBejBCYVBCblhMRi01YjB1MWZfTmtIcG1rUF9hVDRNT012LVFscFJVWmZNZV9mUlhoc01sY1BWc0Z4UEJZdVJPcUp4QXhhNE5kVVlvdzNhSjNvZzlYSEhncmdpU1BFVGR0VnBTN0NjM2c?oc=5",
     "date": "2026-12-28T16:12:27.000Z"
+   },
+   {
+    "id": "bytxny",
+    "title": "Atelier national pour la révision de la loi interdisant les sacs et emballages en plastique",
+    "summary": "",
+    "source": "Cridem",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMUEzenBQbndRYnBiZ2NEMHNJQUVod21OODFpOHZyakhtSFVYTWI4Sk1uTzdmRjl1ZEQwdmVaWEludEpFd1F1U2dfbWpVTTh5ZXoyMGRpN1ZoOGc?oc=5",
+    "date": "2026-12-28T15:27:00.000Z"
    },
    {
     "id": "j19i5f",
@@ -2841,6 +2889,14 @@
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5cF9IUVlTN2pGZ09KN2F4Wmxla1hPemxLNi1hUnoyaFNscG0wd29pUnYtMEk1b1BjRFlIa2tCbHZVZWQzQ0JGWDdFbGZuZXR3REhGVUFtSlptVnlBdmRXdURnYVRkM1poYUVieklZeU8?oc=5",
     "date": "2026-12-28T02:21:34.000Z"
+   },
+   {
+    "id": "yh7l18",
+    "title": "Adoption d'une loi américaine contre les semi-conducteurs chinois : Trump choisit la promulgation tacite plutôt que la signature",
+    "summary": "",
+    "source": "재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4a215RGRVc0RUQUJmbnVHZnFXcEY5eXhuUkNlNjdaNWVoQ1JXYVpLUTZkWS1IN1JpU0dmU0JQUVNoYnJCNFdSdkdzaUhPRDNHaE1IQnBwNi0zZkFKYUhnYQ?oc=5",
+    "date": "2026-12-27T22:30:00.000Z"
    },
    {
     "id": "1l679va",
@@ -2977,54 +3033,6 @@
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSGpBajBDYkJHLVBuWkl2WkcyMFUxWUxtR0JFOUpfNDM5RmhPbmItcjVwenZ2dDh6YURLMG10LUJhdFlBcS01SHNqaWZIWmVSTlBjbGRDc0dsN1VpaWRNVmoteHp1OXRDaHdScmtLX0FPNGJjRDhvVjZuWnVNNGV3NWdrcEpCR29mUGM5Q2pMVngtb0ZENG5HSnhIMWJGOExRUzNDZHZXUUhkeHROZTBIS0xwbDFCekhQUHdKbmNpa184alpKRzI4UA?oc=5",
     "date": "2026-12-25T13:19:01.000Z"
-   },
-   {
-    "id": "1w299o5",
-    "title": "La loi de 2026 sur les ressources marines et insulaires et l'environnement devrait être mise en œuvre prochainement.",
-    "summary": "",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON3J4cGY0M0c3MndOUkZ4dTZ5YkR2dUcwOXc2VjlSNGh3SzVFQ051N0tQeDFEYjVKRFVGXzFMTmhzNEdjenJsREMyS2hLUmpiXzNVTFZVSVRteS0tblhDUUZMaV9OQlJwUFBpdE4zNHpSUnpIU2V6eXpGX01WTjBOTWNRTERzUjVBMlFLX1JCQy1pQVlGdS01U3VIaEJiY2NB?oc=5",
-    "date": "2026-12-25T09:29:16.000Z"
-   },
-   {
-    "id": "17d3ku9",
-    "title": "À peine adoptée, la taxe lapin sur les rendez-vous médicaux est déjà contestée devant le Conseil constitutionnel",
-    "summary": "",
-    "source": "Capital.fr",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMl91TkFaQktLeWdqcUNVdmZEekE1UUlFWUk3enI3MVRSZWMxZHBwZjFqUS1sVnJ4d1prRS1YRkFDZ1ZVaHc0ZlFBOTBQMjVlSDg3cFo1OGxzRDBubThyUFZ3eWI1M0k0U2traFREUWxqVTQwNUQ2SlJSYWdaMDRxUGk5MFNGMHAybE9GVERaWnk0UUREcVdGNm1ZeFB3WTdTcjM0Yy1YTC1QdV81dGpfYjJvMTZobmFEX04yelQ2Y2NLLVZ3Q05BRXFSbDY4Vmo2d3REMnhZVXI2emYzYjhOR0JzT2NnTjVQOUg4M3ZMcGVPMFk?oc=5",
-    "date": "2026-12-25T08:32:15.000Z"
-   },
-   {
-    "id": "tdb0v0",
-    "title": "Les États-Unis adoptent une nouvelle loi sur l'agriculture : un test des priorités politiques.",
-    "summary": "",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjBRTFRWNXRnUzRqcW1iRFIwR0hXRFRFbGFGcTMtY21OR0lBbDFpOE5uOHpsS0drd2Y5dnE2b2dLS3Z3MzFJblBzWWdNaVh5QWg4a0pTRXFndUZPUWh6aHRGMDlDV1BESnVzaWFMRzJpcF9FVER5M0VTN1FJRDU2cXBUTDhtT0JnbTZMbXFCUXpvbU1kLVZieGZCZFlJTjlVd2Jj?oc=5",
-    "date": "2026-12-25T00:45:58.000Z"
-   },
-   {
-    "id": "hv2okw",
-    "title": "Assemblée : deux projets de loi adoptés sur la protection sociale et l’autonomisation économique des femmes",
-    "summary": "",
-    "source": "Xibaaru",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON3hsVUctdElidEJZRnB5aFFnTlFMd1ZJN0djZk5fbkgwdHN0b3pkVlp5WGpISzN1Zll0Z2swRWlmNFNTbW9EVEFUekxYTWFydVhmRmk2ek05d1Z2OFB5c29rT1hSc08zMDBYaW0ta2FMVzNWcmlhUUlBTFNXYTkxX1FzZ0F4THFRM1JTODkzMHNZcXFfQ1VEOWlzOUVIV3FwalNLVk04V1RWQVRPMXI5WXNnSWdvUkt2aThYY19NYmNVcEFoT1Rr?oc=5",
-    "date": "2026-12-24T23:08:20.000Z"
-   },
-   {
-    "id": "164ldhc",
-    "title": "Projets de lois adoptés : Le Pastef ne bloque par la porte au ministère de la Famille",
-    "summary": "",
-    "source": "SeneNews",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY21KZGpfMDRqMUlPSlhabWgyQmx5ck42bWJ6bFpQLU5hUVdjTVp3ZlNJUkRocjJydi05Q2dNbG1uMFdnSkNLVXI3Vk9JbXRSM3A5T25UNkhHamVZQnFoZ2RSQU5KVkp4QWxaSHdHNFdhbWhFMy1jeEFvaU5nN2pjWnJFdHlpT3ZXSkhvX1JxclhKSGJ3bWFlajFiUnh1NUtXeENHVy1fWlFPQXNuX3FXVFEyOGFjWlNsVTRMTVpTcU9GRmRzWU42X25HUQ?oc=5",
-    "date": "2026-12-24T22:29:57.000Z"
-   },
-   {
-    "id": "t3f56",
-    "title": "PROTECTION SOCIALE ET AUTONOMISATION DES FEMMES : L’ASSEMBLÉE NATIONALE ADOPTE DEUX PROJETS DE LOI",
-    "summary": "",
-    "source": "RADIO TELEVISION SENEGALAISE",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3RwNnhmb2FMWC1vdjVSY2VOMzRqb09jcXhrOTNvZmZxbGZXRS1YTk5JTmdEZnczQWFlUGlUVFR5X3dpQnNhRjB6OUE3RkhFX29ESVNlNUhWUzBjNVJqWV9kZXYwWjdMTmQ1VzF1MW40NUpVdEJIdW1qa1RINDlRNURBZndoR0pwLWlVZlZmZG9MV2M5S2FxMVYzejNDblBZdnJiOVVkUXNDUmZuUzYtYzM5Rld5OVlVbEdLSWZNemk3bkxDbE9YenJSYVV4R3drN0kzSHF3QQ?oc=5",
-    "date": "2026-12-24T22:22:48.000Z"
    }
   ],
   "archeo": [
@@ -3441,6 +3449,14 @@
   ],
   "local": [
    {
+    "id": "1hf7vg4",
+    "title": "Côte d'Ivoire : Massala, le Festival « J'aime Dualla-Massala » lancé du 27 au 29 décembre 2026 autour du foncier rural et de l'emploi des jeunes",
+    "summary": "",
+    "source": "Koaci",
+    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQalhtaFJ2aFdkQWxjQXR5MWxnOGZsalhkSm0yY2hyQVVRUS1kNlJ1aWZ0eVNKZ09KZUlrSFF6UVhoX2xmOWNONUs3UzlYQjdjQW1FTF9XWmluME9rUndUSDA3aTc1N19NZzItS1dyUEhjWUFSa2hJZUtud09SRGo1Wk5MYjh0MVdZd3RsTkF0MTFHYkN2SXd5NzVuN2pVVVhPb2RqcEpUTzVHOHRIOFh0NHEwMzd5NWdQdzJHb0s2elp6NUNhUmM4SnowSnRlcnptU1BacnMyNGxzb19MSTZLVWhUMW5lN3hOYzBnUm1VLS1iSWNoV1NZVEFKamNJY25hZnp0aXozV1B2bGt0SDU2eEViR1VLVkxUZ212SVR2cjhVLVg4MDY0R2o0cmZIemxmVHc?oc=5",
+    "date": "2026-12-28T11:31:27.000Z"
+   },
+   {
     "id": "qx6r1p",
     "title": "Silvia Duché honorée à Chamalières : chevalier de l'ordre du Mérite pour son engagement citoyen",
     "summary": "",
@@ -3751,14 +3767,6 @@
     "source": "lanouvellerepublique.fr",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdkk4NXdkV1d5QmpqRWU1aV94Um9FakE4TTdDa0lVTUhlY2pLUGJWXzlfWTh5VURTemR2YXAwUnRzbjh3SEQ2ekYzR3hWSzhTX1U5YkpiVTkzWmZCMWRTRTU3dGgxVk9SZTdoV3BOeGFIcWdqUWxKMGtUNmJ2NGFtYWNxNTJlYlc2R05adXhFRE5TNjVudUlDdFFiVlc3NXptTEhrdm1vVHE0b2hyb24xNW5SRjJVcmNqT2V0NnNMdXItdF9IWHBkdjNjNzVsQnY5RHNvZ3Nn?oc=5",
     "date": "2026-12-17T18:25:47.000Z"
-   },
-   {
-    "id": "1guspij",
-    "title": "Le lancement officiel du programme de bourses d’études ‘’Kesho biso’’ prévu jeudi à Kinshasa",
-    "summary": "",
-    "source": "ACP | Agence Congolaise de Presse",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM080dUFiYVhqM0FxUG9RczdjeDJRRGs1bE1YTWwxX09idjdYcFdTT004SnlseFhvLUlRQl9wZDJiZXBKZGswaW9SOWxLc2pMNVRYVE1feTlVSFh2UTVwUWQ2aGFieGl3SUM4UkJOZzZzUmdfQ2s0a1Zja3RJZGpqNnljdlRFSkgxbDRZTkZWdXpRNHB5cXhfb0xtYUZXRFZZckxudk5XMW5VQm8yNS1R?oc=5",
-    "date": "2026-12-17T14:19:29.000Z"
    }
   ],
   "insolite": [
