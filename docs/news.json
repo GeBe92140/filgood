@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:45:27.502Z",
+ "updated": "2027-01-01T22:44:39.919Z",
  "themes": {
   "objets": [
    {
@@ -109,6 +109,14 @@
   ],
   "rech": [
    {
+    "id": "1gmf792",
+    "title": "Mettre la science et la technologie au service de la croissance.",
+    "summary": "",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BTVI4RklyTG1paEtiNzhBbDJyV3JicE9tdkJQWFptX24wUlR6M05CXzZ1VzBaeExQZVhkWTN1ZGVLc3c5eEZfMUFKM0RITzJ0OVNVM21ueWZlVnF1Q1p0eFgtbFJjMmNyNnVDNGpHZlEzSFFyX3Zfclc0Rko0dw?oc=5",
+    "date": "2027-01-01T14:17:38.000Z"
+   },
+   {
     "id": "121f448",
     "title": "Le CERTE enregistre 21 brevets d’invention en 2026",
     "summary": "",
@@ -122,7 +130,7 @@
     "summary": "",
     "source": "Alwihda Info",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQekNndWhfazE4MmJPMVJLN281Ml9XRU1wZVRxcm5ERHg3MmlRa25pN2lnZjJWbTdibVpmelZKUFNjSDNjaWFyeWoyWXdkaEttdURTU0x1ZG5mWDJHQ0V3WE1ScllwTlozWUZEamhqNFhFRkZBcjM1NURZWTF0Q3g3eWEzR0k3LW9KY3MyelUySWdTSDVXNXc2SDdzTjhiSXEzWERKN0h3THU2M1VJQkEwMVI4eEhINWtKVHlXX0tFczhnOHpoX3VoaDFEeTE2SGo2RVUyMmpn?oc=5",
-    "date": "2027-01-01T00:16:56.000Z"
+    "date": "2027-01-01T09:21:57.000Z"
    },
    {
     "id": "plfs1j",
@@ -419,14 +427,6 @@
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSElHSXl5Zy0wVTFqaUhQWjlRSzRPTkdZWjkyTng2OUJ3YXU1dWE2SndmaG41Mm4yY1lmYzlZNnM2dXhVY1BiNW9tM1RTUkp0MWEtMzVCSk9UWjJ1SjFFbmpUNE85YlJkMTRyM2ltbE9NaGdZMFNLMFJWdHVyVXlDNDJLWGZfZjc3Zm5jTG1Nb1lLVjhyZUF2OHExc0o1QVRsLVBRcG12MTFQUHdReVVaVXgzUnV2d1U?oc=5",
     "date": "2026-12-23T05:57:32.000Z"
-   },
-   {
-    "id": "1aexju1",
-    "title": "[Initiative] 24 décembre : Hommage aux collectifs et individus exceptionnels du mouvement d'émulation « Daily Initiative » du secteur de l'industrie et du commerce.",
-    "summary": "",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMWo4UWFpbDBuUUFxUEdLUUN6dzZoRUFsMXV1bUtFTW9NbEFxcHEwb29XR1lnNGdyaXVqOWhRbmg3cm5KUThDbk5ROUxfX05DMmRrSDdKbjlKT1kxUnN2ZjlvX2NSRGMwQUk1NGNidlVvT2JOQ011WXdTZXEtblQybDJqZDJHMnpMbndfTUNGSmtnZVdVRE9pMTZZTlVfYWZFNTJxaWhHaHUyNkRpVXZyRS02cG56UEhsU2V4NTJaVGtpQlZSSndobVZJRVJqMXE2OExjcm9TSGRKWER0WnBuNFR3?oc=5",
-    "date": "2026-12-23T05:37:36.000Z"
    }
   ],
   "son": [
@@ -675,6 +675,14 @@
   ],
   "science": [
    {
+    "id": "zr2nuj",
+    "title": "Les 15 photos de science les plus marquantes de l’année 2026",
+    "summary": "",
+    "source": "Le Monde.fr",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNE90Ui15R3Nydk1URlg0bXRmcHNLR0laZXJ2QmFheHpOaGExZmVXRVRWd2EwWTJnN0RpWEphOWZvUERUZk9HQ1pKQ0F6N3hacm9oZ1A4SmxZTk9lbU1DNXI0TFFTbmRPdUR0U2cwWHFaSmd3ZnBGNFRRQktiZTNiV3hQN3VWVEJicFh4d3ZLbFNkbnVUdGhXalA1alVybXV0aFFaYUhDb3hPQlFjOWdSSWpNdlZoempJRDJQWVBWTlEyblFJSlhNR2JVcEU?oc=5",
+    "date": "2027-01-01T17:00:03.000Z"
+   },
+   {
     "id": "55fl12",
     "title": "Vie extraterrestre : comment évaluer les preuves",
     "summary": "",
@@ -692,7 +700,7 @@
    },
    {
     "id": "1lycou6",
-    "title": "Galaxies inconnues, planètes naines : comment l’intelligence artificielle révolutionne l’astronomie",
+    "title": "L’IA explore des millions d’images du télescope Hubble pour découvrir l’inconnu",
     "summary": "",
     "source": "Entrevue.fr",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY1MzUGVJNXM4X2drTy1OTUtOSXJrZENnQ3kySTNfT2JYVnRndzhPRDM1S1A5bkRfWjk0anpBbTNWYTdPakRwSVp1NUZLckxxbFpvaEhOQ0RxQzNZY3VBSElLSFBzODNxYTk4UXBBdUhERkJhV3ltNlM1SDBWWVIzRnVxY0ViUEtOWDZONkxtb0lJNlM5R2UzZGszV21kUQ?oc=5",
@@ -985,14 +993,6 @@
     "source": "KarloBag.eu",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU3c5THBsR3VKSXNlT0lJSkFjUDRwVWJaYVRXWDFhTXpyNkNhMXItaXRSUVNPWUgxM2FOQWEwc19VYkR5d1lBZUc3OWZEWXp0MHF6Vk5PT0RORU52QTFhX0gzMWFhSnViYzdKRjlBWVpsQm00c1JkV1o1ZWU2WG9CQzhULS1SeWllM2NuajlpMkM4VG1HUGNwdkItTURBR2VlbGJtTnhzdEd0b0hvT3c5YkM3YWZwNjhvQTRsMTJxdw?oc=5",
     "date": "2026-12-28T21:21:39.000Z"
-   },
-   {
-    "id": "tjn2hy",
-    "title": "Les 5 découvertes qui ont bouleversé la science en 2026",
-    "summary": "",
-    "source": "magazine GEO",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk4yajl5bnNXSjYyOWpObGhJRWJhaUZBMkV5NkxGeFB0ZjhZaU1nd05nMVZDZ3Zrc0NpN3hBamlSQjNtaDVoVml6ODZzbmw2dEt5UjhMdndGU2FTZmpWRXNDQ0p6bWNHWDFpTjZzYnJDRF9fTThfclRqc3VKcHdNd1JZOXB1VGp2dklDX2RQZzNLdHlo?oc=5",
-    "date": "2026-12-28T19:21:00.000Z"
    }
   ],
   "quant": [
@@ -1425,6 +1425,14 @@
   ],
   "ciel": [
    {
+    "id": "5idlh9",
+    "title": "Superlunes, étoiles filantes, éclipses : que nous réserve le ciel calédonien en 2027 ?",
+    "summary": "",
+    "source": "Outre-mer La 1ère",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYmw4NFlLSHdXdHJDemNxNV92bXlZUy1yTFpQQXQ1M3ZPSzhRd1ZleUt6RUctbFF3N1pmdzh4MlVsaWd0encwSVpQUzN6WkFsOENWVURvdDRZWDVrYjhiOEE4SDI5MGJybklQYkpWLThWOUp6V3k3Z1drV2VnenVONHphOWJQMTNkZ0NCREh2dG9WeDBWYkdwWF9LYUlaS0pIRnBoTkViZlZVSkFUd0RVNzNWQXU5dTYyeFlnRTRTTTdvTV8yLW96bFhMYk1oaDh2QWp6bGdMSQ?oc=5",
+    "date": "2027-01-01T20:25:02.000Z"
+   },
+   {
     "id": "sg7l2e",
     "title": "Le ciel de ce soir : les événements astronomiques de la semaine",
     "summary": "",
@@ -1473,6 +1481,14 @@
     "date": "2026-12-30T09:17:00.000Z"
    },
    {
+    "id": "bniubd",
+    "title": "Tout sur Saturne : comment l’observer ce soir",
+    "summary": "",
+    "source": "Star Walk",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ3Y4eW5CM19lb2NtLVRCdFZJd2ozRzByUGFHbE5OSGZuWW45SmEyeTRqMGNPQTAwZmlDVzRYZWhPZmdiWW1UV01oU3RJTXVmaE81bmk3eFoxMTlhODA3NHRKd2wxUm1UZ1B5bjJOWjVKYXdnaWVQaHNzTFVUT1RIMHc2S0RIRFlhMWlj?oc=5",
+    "date": "2026-12-30T08:00:00.000Z"
+   },
+   {
     "id": "npa3cl",
     "title": "Jusqu’à 100 étoiles filantes par heure : les Quadrantides vont embraser le ciel les 3 et 4 janvier prochains, voici comment les observer",
     "summary": "",
@@ -1486,6 +1502,14 @@
     "summary": "",
     "source": "BruxellesToday",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW9tN3ExNlJURG4zUXlzdFR3eDUzcWtMR3lydzlqVEJpd3FGTV92aGxaMkxmVmdpSkppeUM3bWUtOElSQS1sampEbjN1c3hPRTU3bFRfOE5JUHR4MWh3VjZURWwwSmJwaGRoNlJ5V3VpSjdMbHUwTDNZUE5ha3pFdFVKS3MzSkR6?oc=5",
+    "date": "2026-12-29T08:00:00.000Z"
+   },
+   {
+    "id": "e0g9oa",
+    "title": "Guide de la constellation du Lion : comment repérer le Lion dans le ciel ce soir",
+    "summary": "",
+    "source": "Star Walk",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hYTFvV2twOGZjY3RuOHlRbmpYRl9WYXJraElqcHFrWl8yN3BqVlFrZjRQTXE3LUVNQURuRWNfa09UTUZXMzRzUWtGOWlwcTB0Uks0V1htYUU2X3VISXd0MUIyaEU?oc=5",
     "date": "2026-12-29T08:00:00.000Z"
    },
    {
@@ -1601,6 +1625,14 @@
     "date": "2026-12-28T08:00:00.000Z"
    },
    {
+    "id": "1sfkie1",
+    "title": "Orionides de novembre 2027 : quand et comment les observer (pic les 27–28 novembre)",
+    "summary": "",
+    "source": "Star Walk",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdVVQWTUwVXJWdmtaT25DZS1UOGdUMUNHUXNaTkg4SFlJRWliWjNFaHlNVEN6ajJfbV93RGY0WXBYN2I2TU9tLXZfOTExbkNWUXZySzgtZ0loZnF5bDZERkR6bzFMek9OQ2h1VV9RLXJmdndENzF0bWZ3?oc=5",
+    "date": "2026-12-28T08:00:00.000Z"
+   },
+   {
     "id": "316tay",
     "title": "Pluie de météores des Kappa Cygnides 2027 : ne manquez pas les étoiles filantes du 17 août",
     "summary": "",
@@ -1711,41 +1743,17 @@
     "source": "Star Walk",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GMnZPWVI1ZkhpTzdfWk55YXNGTWRQUDIyTnRfU25TWEM1OFREeDNoTzFnWmVhaEY3bWViSDhibENEaXcwbjN5R1hIQWFrQ2xJdkxMUHdZQ0R0dw?oc=5",
     "date": "2026-12-25T08:00:00.000Z"
-   },
-   {
-    "id": "1xfr67",
-    "title": "Etoiles filantes, arc-en-ciel, farfadets : quand le ciel fait surgir le merveilleux",
-    "summary": "",
-    "source": "Corse Matin",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXVMNHpnQTlSSm5KNVJia0F6aDBTZ2lieGJabmptNlE3a2lCMXhKb1JGMFpPbEpwUGpQT3N1RGloT1RhdGJ4R3k1NHZIMUdWVnlBSXFubFJSNDdvY2VzU25jV2xmSWZxeGc5NzBOUVRKSGs3d2dRdkpDT196U0pkUkpleXhDamZDWnNQVmgzTUFtQUZTV3U3RGJkUzBMUE9uQVA2eVdzQUxJYmEzOHpnOGpmS2hpdTVBRUl2dHNieGdnNFBOOUFRQW5XY1k1QnpKaTFnUGVycF96eDFZZ0E?oc=5",
-    "date": "2026-12-24T18:30:02.000Z"
-   },
-   {
-    "id": "skzug9",
-    "title": "VIDÉO. \"C'était super à voir\" : une sublime étoile filante traverse le ciel d'Alès en plein feu d'artifice et émerveille les habitants du Gard",
-    "summary": "",
-    "source": "France 3 Régions",
-    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNZ1VNMkRTWHhxQWdkSVVfa0ktM1VjNzVGOUpVdTBReWlELV9YTEQ1UlFwNWZtUmczT2RueUI0M1R2RmM1TWpIZ0piQ3M0QWZKdEJFZ3lsclVDTkxFWEhNN1plOFcwMkM0Zk9WQW9PWEZSRTU4THhrUkdzd3dCZEgwUUtRQ2k2U01xNGRKS0Z0cWdRSHp3SXlFNnc2WHdYTjBLNWpqdkYzSVhXQzdiVWkyOFhYcktYd2M3MUtpaHRRUExDMWdsTkJnRjY1TWV6N0hXVHU1a0lCTnNXV0NkcnFzTTBGcVFNNGUyNUJOSWhoV2RXZ3RoeXVvZ1MzZS1PeE1YWUFCWlk0eC1XLW9hVWoyWlF0bHI5dEhoU0ZHMllXZnVEbXRNcWVnSkU3amxwdzNnaWlZ?oc=5",
-    "date": "2026-12-24T16:00:03.000Z"
-   },
-   {
-    "id": "irf7zh",
-    "title": "Plus proche et plus brillante: les images de la super lune qui a illuminé le ciel ce 24 décembre",
-    "summary": "",
-    "source": "BFM",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSWlGRVppc0I1c3hZUFF0S3BCQzZHdUZnS2RoTURRWmVOQ1FCVl82dGJDNEVkU2ZEal9wZFdyUW1zY2J6andraUZGUVZmTlRPc0p0YmxHOUlXY2FEZWZleE1VRHRZS0dKU25QYWRKd2JpbDFhcjBWRkY0d1JVMnJPNTNmbVpNb2NQZzVJck8wSXlmOVBEakxkb05ua2RYcEtJLWptMFZaZkViUXVmYkt3T0h0US1Kenh2ajBON3FvZ1BOUXhTVUpzbGhVdTFDQjZucmFjTFpfUlFqN0Ryd3kzeA?oc=5",
-    "date": "2026-12-24T12:28:29.000Z"
-   },
-   {
-    "id": "fx7vgk",
-    "title": "VIDÉO - Une étoile filante s'invite dans le ciel d'Alès pendant le feu d'artifice",
-    "summary": "",
-    "source": "ici.fr",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGg5MnRaYnZvdmtSSGRFcUs0ejBPaE51WElGRy03Z1g3ZmdRa0JkcFFjY0h2V28xZXVaSm14MjNZRGZLcTdaeFVsaTFRS3dKeWZjWUtZZHotMGNva2wtZmFzTXlRUXhHVTRlNFBwcTlSTUZyM0lCY3pKT2hjUjluWFBRdkJGNUpCbTd1Mi1TaTRQOW5ibV9PVk5YdW91RnpnZmI2WHF3VmZFaU5mUGQtcmxqZzdpMU1xdkViek1oRktLdjFNMmdEWQ?oc=5",
-    "date": "2026-12-24T08:00:59.000Z"
    }
   ],
   "animaux": [
+   {
+    "id": "f6tds7",
+    "title": "Une tortue yabotí a traversé à la nage le fleuve Bermejo de Chaco à Formosa et a surpris les scientifiques par son déplacement",
+    "summary": "",
+    "source": "Noticias Ambientales",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUzdQenF5ZDJCOEQ2T1huXzUxd25PQkdSM0VNeGs3WHFXdFk0Y1pVRjlwZmg5a3hnRkd4Ylp6TGNlcWhDdVJfLUUzUTYtN0pjbmVNWmNob09uZG5RSjlUaXowcGVlR0lMTVc4a01vTkVES2o1R21kLTJFYjY0ODcwQmZrWVpUX3RTcWZzQUdvYzBpT2g5QzBYZFZZX1V0ZVk2YWlra0dfT0xFeC1FemtyV2FWalcyNDRma1FIazVkSDVOUnEycGFFUUR6T1NfbEpZVkF6Sms3ZXF4ZVVDRGdkVDZYTS1OQnAzRW96QmZpU1FSWHo0LThaOWN5VUVHcGPSAYQCQVVfeXFMTjdUYV9saEhEaFFOWU5BSHA3cG0yOFBmWldNSEJBOEFDSF81eXJDcTFuZ3hucXZVYmYwNEpuWjVRcDVZRGhRdUVkang0U0VydW41ZmJfNTdXUDRuWXBtSVBIcVlETmRhSklRX3htbEZlVXNSQi1mZlRGZGNXUXJTNHlLZEM1Zml1eUUwT2gzVmVoNW16WWdJUDlLWlE2aktFLTZGVGU5YmVJY3RUZDlmMEJ4WDhURExqaWE0VmJLWWVYeFN3N29ZY0g4NVI0Ull1WnhRLVJFM2E3UTU3NkVqbURKajlVN09Ubi0wNVhqT0tfbWRzR2JfRU5kUGpsNmpGYzU2bmU?oc=5",
+    "date": "2027-01-01T20:06:29.000Z"
+   },
    {
     "id": "18hz5c7",
     "title": "Pairi Daiza réussit deux naissances de perroquets rares",
@@ -1833,14 +1841,6 @@
     "source": "Vietnam.vn",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnX3VhYWUtSmMtdE9ub2ZKTWwydHRRWUVacFhSRjlqc21aRXcyZG1PQ3gzLWNvQjlfM3MzZHM0VGl2cUtDZExhZW5GTC1KWUx1Rl94N3JEQTFjWEpHOGEwUHpzUWkxZWVG?oc=5",
     "date": "2026-12-12T08:00:00.000Z"
-   },
-   {
-    "id": "14xubs3",
-    "title": "Misiones a sauvé 13 animaux lors de 11 opérations dans différentes localités pour protéger la faune sauvage et domestique",
-    "summary": "",
-    "source": "Noticias Ambientales",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcjBtMlVFTFJRc3hDWlF1Vnd6VXRkNDl1RlJCTXJGZ21BbHh4Q3A0WDhLYm9XVXc1ZWhONHFjcTE4X3FYUERmUGlLYWFoUEZyajBwaUNFaERzYWxaZDE2QjVURlpPS21wMHc0Q3dZSU9pcGN1NXVlMFBGdkxzVVd1a2Y2LXoxTjU2VkZGWEZXbWlud0lxWDFTRkFZbXNkWVM0SkdvMWxkUENFaGwxM1RGRG50SjM0eHRBNXpGNVhLQkNkWjJKTUlMaTdTTUtJcWtZd1VzUlNLVHBSOHViRGZycnl1STMwU1lVQzh2dUpGWVhJM2pR0gH6AUFVX3lxTFBwSHZqMW5ZS1l3dXkwMHFNR0NjRDF4dmhuY1lBYXQ1eHN2anlSaUNSa2VKczJFTjMwS3ZlcUlBLWc2OWJFdkZ1T2Jrcmx1VEdnTHhJcDBsNTJjZXNkTmx0aUdtSjUzb3h1bktfSldyZUtRRWhBcXRmNzdqSkFoakdzbTRLOEg3T2JGRmczcXZfQnY2ZzRaQThFZ1N1c2drTTF2aFF5T09QXzdMMGMxTG1NMUZfekZKaW1adkc1REpLUUxpaGZYMW56N256SjJVM19oazd2OTdFUjdzdUFtTU9PejJaN3BVdzVkNW14UjMwNXAweVF4b0lFSEE?oc=5",
-    "date": "2026-12-11T17:05:14.000Z"
    }
   ],
   "eco": [
@@ -2119,6 +2119,14 @@
     "date": "2026-12-30T17:30:15.000Z"
    },
    {
+    "id": "58biys",
+    "title": "Le Rasonque, médicament contre le cancer du pancréas qui prolonge la durée de vie des malades disponible en janvier 2027",
+    "summary": "",
+    "source": "Radio France",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1lCdzhqbF9zUjZ3RDBoeEtSZ1Y4YkhBNUl2ZE9qN3FTSHRIUlhfOFhRLW9LR3JMSE92alVUX2FxVkdBVGNwV1FOb3Awd09kcXoxelFLQlhXZ0k5R0xwZUd3aTNva0JXZUVfZXM3bnNITWx4cGFBYWRoNWNwZ2NTM1BaczMyNzByekc4OXoyUVdERDJUaUxDWTBBX3JkVlJodGJKTVRIZHctVzRNSHVldF9BOGotYVZVbnM2U21rckZYbnROOE9DYXdwTnVUN1Zqd3huWTJJcnZsT1ZlWU9Od0hPWTVkZUs0SFc1UHFoSVJmNXp4b1VPNA?oc=5",
+    "date": "2026-12-30T17:06:00.000Z"
+   },
+   {
     "id": "14y6hps",
     "title": "Cancer du pancréas : quel est ce médicament qui devrait prolonger la survie des milliers de malades français",
     "summary": "",
@@ -2162,7 +2170,7 @@
     "id": "p0ekcb",
     "title": "Prix, disponibilité, espérance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancréas qui vient d'obtenir le feu vert de la Haute Autorité de santé",
     "summary": "",
-    "source": "franceinfo",
+    "source": "Franceinfo",
     "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxONUlwdTBHTENTd05JczBsSHJuNWJVZkRxTFNocDV6V1oxU01CNkZNZDNiNEhmWEVBeDFsaXZYdlVDaDN5dlYzOTl5dEZFVGphWmF1QjRJYzJnbzgyWnM3dmR4RWpkUll5Q0ZwaFJtelBLN1RmTHVWQmtLOEN2RWlLZ05Jc1h1UUFmZjZVSG90dGgyQzQwLUt2WW1GSFgxOFMwT1dsRW5CS2NZYlhJVFZMS0NVVUlJbEs1WjJsd2pfd0NwbWYxMVJtYm02WnZqVUl3ZVE1OVRSRGV4VWRLeFk0QlVENjZ0RmppcDhBSTRLMWJKZDlXV0V3UGxJVkVCZnRraXFqVVh5OEN1M3Y5aEF2eGhRcEdQYjVYcnh4Wmg2MlJFSHV0RThwNnNQUzl2em5FYndFUzdzV1M1TkhmWFphNVdiUmVkU1Bt?oc=5",
     "date": "2026-12-30T14:35:18.000Z"
    },
@@ -2261,6 +2269,22 @@
     "source": "JeChange",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcXhXY2hJU0RoRVNTMDk4ZXkydHFacjRnNGdhUV9aeVNlSUpJYXQ4UzVyZWxQbjlocVBSeWlHMDVtaXpDbjZXb0lfOWJKWXpkUEhMT25MSS0xWlFIUlBkUUxvMDZsZXJxMHFvZmNaZ3NZa2pyQ0pnaVROZnFVcGxwVU5sSFVFaElWWld0YkwtNGNpRmpjWjB0dTZJYS0zOUNBVEwxV3d1T3FWeERITGZyWVk5anZ1NjZhajBLVVA3X2FBQQ?oc=5",
     "date": "2026-12-29T13:38:00.000Z"
+   },
+   {
+    "id": "13q8xtx",
+    "title": "Dr Gérald Kierzek : « Le Foundayo n'est pas un produit de confort », les vérités sur ce nouveau comprimé GLP-1",
+    "summary": "",
+    "source": "Doctissimo",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcndEYmJrRFJWaFBGTC1SMjgtblF5WHlPaE1pZ2VqcDVkeG8yS0FjaWpXSHFySWJ0MWplNzZDLTk2cFFHY0w3azI4R3RHSlJwTXV1U0tORzFuLTBNUDBoVi1mek1vd1VqMWdLQmFuTWY4eC1fRTBoNXBUUnFKVzBtTHl3Z0ZKVndndy1JN2VVVlM1R1Y1bkJicUdtTldYMjF0b3NBeUVObW5lY3c2ZC14Q3Utb3NkenF5LUtLVjV0d2E5OS1rZUdUVm91Wm9ubE8xempHYmdlZTExa2h2Wlh5NU4xMU9zelRqZ1owVm9xM2h6X3AzUUZB?oc=5",
+    "date": "2026-12-29T11:24:38.000Z"
+   },
+   {
+    "id": "2fcd1f",
+    "title": "Pourquoi l’accès au cannabis médical est toujours bloqué, trois ans après son inscription dans le droit commun",
+    "summary": "",
+    "source": "Le Monde.fr",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWnVpYXBpOTNlQzVwdDBkUU81UDJ1cWhqYW8zUjJSbnR3aldIQlVQWi1nSXZUSVRucFJ4bnJ0b1JoclExbW9CNjFBWXZPcTV2c3pxWHczUjRuN1BXOXhFcjdvMmdiVE5LN2FLaDI4UXJNMTdVVHRLQlFScXY1MHdCUktvXzJUenVEUkNvNkRGWF9lX1BrMHA0OUpJWlNnZkxzaTQ0MERqNkpQTVNoWjkwWHFrbUllTm9Nc0FwRGhHUFpCNXFPU3NDbmhmSXF3WEFncGZQWldLOWdITnRwZ3FTLWpndHhaWWo4bG5ydm5RZ04tNWJNR0hEZDgyQzEyamw4cXExdlVpaXc?oc=5",
+    "date": "2026-12-29T08:59:52.000Z"
    },
    {
     "id": "fky3ee",
@@ -2373,30 +2397,6 @@
     "source": "rts.ch",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaS0td1N2M2hMUTJiUDBWbWhCY1BhVFc3THhlTnBXMUIyRHYzUHpyV0daWmFVOEZYWUxCT3dVWVFyU0htakxETWkxU0ItTnJERlVyM2FheDFOSnNYbDVvMXdvMGx1cGVJYlF0NVA5WTc1MHpIdkhfZVFmOFhkcnBtejA0Nm9aQ0U4aC1CbFBrZHBISUJfbFdjVTBMdk1jWXdRZFprVnJmem5RcDM5Q25FMjFoQU0?oc=5",
     "date": "2026-12-25T18:39:42.000Z"
-   },
-   {
-    "id": "19jl9o0",
-    "title": "\"Le plus beau cadeau de Noël\" : le remboursement annoncé du Rasonque, une victoire pour les patients atteints d’un cancer du pancréas",
-    "summary": "",
-    "source": "lanouvellerepublique.fr",
-    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQ29qUEQzUGg5cGdBQ0VpeDQzWERwYWtlOVRTUDUtU3Z4YzQ4eF9fWEVRRVk1bXpzcnlZVmFsRlZJaXZUMUtsZ05xVmNDMjFTUmE4VDY0cUhRR0daOHhzZzFwSnkzcDNKdm5iRTFSYXVzZ2VtaUMzMEQtdjJqMDJKNm5WbGNmLU11Y0M3ZGcyTjgxU0J5enNubnk3VXpHcFRVQ1VrZl92eTNKRFFJYlljbVNUeUpfSkhWOFlpMUhtVGVhWXVsSVpTSFlPR0VIMHRnSG1DNUNqY3ZNZHB6Sk5aMzBtTTVOWmZOOUd6VWtoTldUa3BHRlJGcXFTQWo0TlV1ZVJUZGhPWnJjMTJVTTk1clZR?oc=5",
-    "date": "2026-12-25T17:43:43.000Z"
-   },
-   {
-    "id": "1izhfj7",
-    "title": "Cancer du pancréas : le Rasonque, médicament innovant et très attendu, espéré « dès janvier » pour les patients français",
-    "summary": "",
-    "source": "L'Union",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeE4xSUgxTEl5RFdQSnBkek1pbzkxbHJ2Tl95d1VmR1poeW9JZHdtMEdubWtTZFhPMTRGQmRJWjhPc2luX25Mckkxc1UwUU9SdWtRbzZWUHlrdXZwemZ2QTRmWTVNQUwxYTRvbkZZaVp0TGx0QnVDRWRubFo4TzNYVktXUGFwLW9zOFpQOHJwam5QMm5OT3lzQUMtNkdPMHZZUUN3cDlZeWdQYjBpaE5NMEMxYmlTcXB4dFVPVFQ2bk1nOHRNenc?oc=5",
-    "date": "2026-12-25T16:53:16.000Z"
-   },
-   {
-    "id": "8d3qrq",
-    "title": "Le Rasonque à 40 000 euros par mois remboursé par la Sécurité sociale dès janvier",
-    "summary": "",
-    "source": "Head Topics",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDJDSV9RbzV0RHAzeTUzWjBjX0xUN3hfUDlJS0ktUEpJMVRfY3Nqc3RXSjU3N29UWjN4THZpY2hWbzdDRGF1TDlibWt3MFRlM3drNHBSdXM2elIwTlRYLU5ZQk8zVk00YkVvLUt1RDlycEpLamZyWkVtWTdwUGw0THBGMjdZeU1SREd2UHZEWW9CaERuMFMw?oc=5",
-    "date": "2026-12-25T13:00:00.000Z"
    }
   ],
   "soli": [
@@ -2723,6 +2723,14 @@
   ],
   "lois": [
    {
+    "id": "76ugp4",
+    "title": "Woody Allen et Soon-Yi Previn : a-t-il épousé sa fille adoptive ? Ce qu'il répond ; votre conjoint a une relation avec votre fille : porter plainte, divorcer et être indemnisée, ce que dit la loi",
+    "summary": "",
+    "source": "Hassan KOHEN",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPb28xdk5va0VsNTEtRVR2OWVQWEIwU2ZPMDZ3Q0hqRERBczhRaWZfUVBGVkVGbHNfcDlpLV9qNmxudU9vZWRKUktYT05nRXI4MzcyMTU5MmJKa1FtU0FUcG8tUk1SQWhFOGxKWkxoRkRrLWdlRnJOYlZpWHhkRTN1LWQ3Q05FMWpqZXlydWJVMGJzc3VvV1FhME5fY3Zva0xvdnJBS1dOblJENzdnZGcxaFJVY2wya3dBY1lZUE41WTZpNUhfNGdZWTBheWlPalJUMjgzMDVWRTNPLWJ5VGwyVlJfS2tVeUhTTFY2QjdxSHRZQkVvc0NvZ3k4MmgzMlg5OFplU2lxbHpEcWozQTZONw?oc=5",
+    "date": "2027-01-01T17:55:00.000Z"
+   },
+   {
     "id": "uldpsv",
     "title": "Parlement adopte unanimement une loi-cadre d’orientation agro-sylvo-pastorale et halieutique",
     "summary": "",
@@ -2753,6 +2761,14 @@
     "source": "Hassan KOHEN",
     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPc2phejFvX21BcHkweXVqektTNVhDNXh2S0I4SFZhQlh6cUt3X2lFdHFhWlVWM290VlppczZCV2tudXBPcnplWHdPQ0NoU002aHc2cG5UdGcta0RPTWhmaUhReWRvaGpTcWVad0NRVlV5TTVVVXJ3V2ZON1I5NHJFUFJaNEZMWU9heFNocXJyZ3hDZHctelZlN0FWMkJBZktxQ05oZHpPNlBFZi0wQnlrY0RadnBvOVJmdGpkdF9sWllzS1VhWEhXaXpSUTFhTEZfdkpfd3lVT3d4aWJkbHlESWUzTEdvcmVKcnJzYURDUDdrWThldW5nbnB4UDZSZw?oc=5",
     "date": "2027-01-01T09:56:00.000Z"
+   },
+   {
+    "id": "1peotrp",
+    "title": "Le Monténégro a interdit les réseaux sociaux aux enfants de moins de 13 ans.",
+    "summary": "",
+    "source": "KoSSev",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObTZYZmNzU21lYnI5WXVlOTZLRmd6QzdfYUN3bWlPbE9hTUxhSUpBQ18xOUxBM2hyNFJvRjlaZEdJcUhlYTg3Z0hfWnlOXy1XTDFPUElaRGVWZVhQU1pjamdNdE1RcUpmYTZVZkVGb0dlSTFNRmV3QnpSZ0lLQlcwN2JBZ1B5cXJvS19kcmpSNnQ?oc=5",
+    "date": "2027-01-01T09:00:38.000Z"
    },
    {
     "id": "nll34d",
@@ -2963,14 +2979,6 @@
     "date": "2026-12-30T14:16:00.000Z"
    },
    {
-    "id": "sboy9r",
-    "title": "RETRO. Propriété foncière : l'Assemblée nationale vote une loi pour protéger les propriétaires ultramarins contre les risques de dépossession",
-    "summary": "",
-    "source": "Outre-mer La 1ère",
-    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNa01TNGQyNTROQW8taXluMnU5UHI5bVY0WmZNeHNLWWlwWGlNWlBZMzJSM0xtLTN3ZFBqR25WMEJRcGF1V0Y3bnBteHZPNzBNRHUtMW5pTkpzWjlRenROWnZMNWxWbG51ZlVuRmc5RmZqU1Y3RkxQZWNsdHJwVy1wZ1N4MHIyT1ZPX3ZIVExnOURLQTBrdDRPMlZlWkkzYVpZUW5nalRnV3VWd3c1QlJoUzNORXFLUTNMYk9rN3p3OHBLUjF3eXNWZjhFX3o2UnJ2N1hFb3hqbVNKdG1OTU9NNW03TnI1TjdSNGJIMzIxaU5lUVdqbmhEOTh6cGRVRHBXSWlMRGo3a0lBNTVm?oc=5",
-    "date": "2026-12-30T13:42:33.000Z"
-   },
-   {
     "id": "1qw7nz2",
     "title": "Clôture de la 2è session ordinaire 2026 : Le président de l’Assemblée nationale dresse un bilan de 28 lois adoptées au cours de l’année",
     "summary": "",
@@ -3011,6 +3019,14 @@
     "date": "2026-12-30T08:00:00.000Z"
    },
    {
+    "id": "sboy9r",
+    "title": "RETRO. Propriété foncière : l'Assemblée nationale vote une loi pour protéger les propriétaires ultramarins contre les risques de dépossession",
+    "summary": "",
+    "source": "Outre-mer La 1ère",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNa01TNGQyNTROQW8taXluMnU5UHI5bVY0WmZNeHNLWWlwWGlNWlBZMzJSM0xtLTN3ZFBqR25WMEJRcGF1V0Y3bnBteHZPNzBNRHUtMW5pTkpzWjlRenROWnZMNWxWbG51ZlVuRmc5RmZqU1Y3RkxQZWNsdHJwVy1wZ1N4MHIyT1ZPX3ZIVExnOURLQTBrdDRPMlZlWkkzYVpZUW5nalRnV3VWd3c1QlJoUzNORXFLUTNMYk9rN3p3OHBLUjF3eXNWZjhFX3o2UnJ2N1hFb3hqbVNKdG1OTU9NNW03TnI1TjdSNGJIMzIxaU5lUVdqbmhEOTh6cGRVRHBXSWlMRGo3a0lBNTVm?oc=5",
+    "date": "2026-12-30T08:00:00.000Z"
+   },
+   {
     "id": "168e1ia",
     "title": "Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
     "summary": "",
@@ -3025,22 +3041,6 @@
     "source": "panorapost",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wamJ5Rm9ZSzA1YU5FZEFLQlZuYWtsMHprTUtrek9HMkJiU25pcGFIcTJtTWY0TDJYaGlRbU10d0lZaWVOc003Mnc0YmtpWVZh?oc=5",
     "date": "2026-12-30T08:00:00.000Z"
-   },
-   {
-    "id": "ch5idi",
-    "title": "Salariés en charge d’un enfant atteint d'un handicap lourd ou gravement malade : le déblocage des plans d'épargne retraite est opérationnel",
-    "summary": "",
-    "source": "Revue Fiduciaire",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTmV4R3ZwbE8zWUxEYmFIYlhPMld3TV84cGdQUlBlakxiUjhlMTNjRzBTQWZMNmc4Sk9OZVpqVG1MUkMzT1djeXpUcnc4SEs2VDk3empBUFZXNk9QbkM0V05mc2N0R08zZmxSY01fTmtVQlQ4ZHRCRktxcGtXd0ZWTmlmZVJ6VzNkaTFFTXNfZi1BUGEtVGxtaHBuSEhzMTlsZmFrYy1MZ1o5dUpUTHNLQnlMZFdGbFpVSnpqbXVYbWZJdXJSbmRsczBtRXhwa0dxc0lJM3pFUkc4RGpQb0p1WFFlQ0ZUZ1ZhSnJBai1XS3ZiM2lxVEpIR3pldm1FaENPeFhCNmxsVEY0QjVSNGVqcVlaOEhOTDQ?oc=5",
-    "date": "2026-12-30T07:00:00.000Z"
-   },
-   {
-    "id": "7ilmxf",
-    "title": "Sénat/Clôture de la 2è session ordinaire : Dix projets de loi votés pour renforcer la gouvernance démocratique",
-    "summary": "",
-    "source": "Agence Togolaise de Presse",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR3JISVRNVllCQWllRFJCNFZ2ZnE3Zi1fR2ZrSExkME5xYjlwaVVzNkEtVHZhdGFtb0E0aDhzZUp3eGFYVTVWZG5vTk5vRk9PNW9TYnppZ1lwQmFqR29NUkVpV0x2b0FXZGl1a3VzQW9MN0hseEhhY3hBUmkxekJiU0drUEw0LUVsSXJnWHM2a1hwbW1VMkc2UHFmNElzZzNrR2lsSFdEdGZ0akxyV3dsbGhHWG5PNXhzdFJiWDM0YXE0eTQ?oc=5",
-    "date": "2026-12-30T01:18:18.000Z"
    }
   ],
   "archeo": [
